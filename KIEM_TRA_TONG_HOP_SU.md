@@ -24,7 +24,7 @@
 | Khối | Mã bài | Tên chuyên đề / Bài học nhỏ | Số từ | Tầng Cấp Trường | Tầng Cấp Cụm | Tầng Cấp Tỉnh/TP | Từ khóa & Bẫy | Đánh giá độ đủ ôn thi HSG |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
 | Lớp 11 | 11.1 | Cách mạng tư sản và sự phát triển của Chủ nghĩa tư bản (Từ cận đại đến hiện đại) | 753 | Đủ 4 ý | Đủ 3 ý | Đủ 2 ý | 8 từ khóa / 2 bẫy | Đủ kiến thức nền Cấp Trường & Đủ nâng cao Cấp Cụm/Tỉnh |
-| Lớp 11 | 11.2 | Chủ nghĩa xã hội từ năm 1917 đến nay | 676 | Đủ 4 ý | Đủ 3 ý | Đủ 2 ý | 7 từ khóa / 3 bẫy | Đủ kiến thức nền Cấp Trường & Đủ nâng cao Cấp Cụm/Tỉnh |
+| Lớp 11 | 11.2 | Chủ nghĩa xã hội từ năm 1917 đến nay | 676 | Đủ 4 ý | Đủ 3 ý | Đủ 2 ý | 7 từ khóa / 2 bẫy | Đủ kiến thức nền Cấp Trường & Đủ nâng cao Cấp Cụm/Tỉnh |
 | Lớp 11 | 11.3 | Quá trình giành độc lập dân tộc của các nước Đông Nam Á | 659 | Đủ 4 ý | Đủ 3 ý | Đủ 2 ý | 7 từ khóa / 2 bẫy | Đủ kiến thức nền Cấp Trường & Đủ nâng cao Cấp Cụm/Tỉnh |
 | Lớp 11 | 11.4 | Chiến tranh bảo vệ Tổ quốc và Chiến tranh giải phóng dân tộc trong lịch sử Việt Nam (Thế kỷ X – XVIII) | 671 | Đủ 4 ý | Đủ 3 ý | Đủ 2 ý | 8 từ khóa / 2 bẫy | Đủ kiến thức nền Cấp Trường & Đủ nâng cao Cấp Cụm/Tỉnh |
 | Lớp 11 | 11.5 | Một số cuộc cải cách lớn trong lịch sử Việt Nam (Trước năm 1858) | 669 | Đủ 4 ý | Đủ 3 ý | Đủ 2 ý | 8 từ khóa / 2 bẫy | Đủ kiến thức nền Cấp Trường & Đủ nâng cao Cấp Cụm/Tỉnh |
@@ -33,7 +33,7 @@
 | Lớp 12 | 12.2 | Hiệp hội các quốc gia Đông Nam Á (ASEAN) và Cộng đồng ASEAN | 608 | Đủ 4 ý | Đủ 3 ý | Đủ 2 ý | 8 từ khóa / 2 bẫy | Đủ kiến thức nền Cấp Trường & Đủ nâng cao Cấp Cụm/Tỉnh |
 | Lớp 12 | 12.3 | Cách mạng tháng Tám năm 1945 | 674 | Đủ 4 ý | Đủ 3 ý | Đủ 2 ý | 8 từ khóa / 2 bẫy | Đủ kiến thức nền Cấp Trường & Đủ nâng cao Cấp Cụm/Tỉnh |
 | Lớp 12 | 12.4 | Cuộc kháng chiến chống thực dân Pháp (1945–1954) | 644 | Đủ 4 ý | Đủ 3 ý | Đủ 2 ý | 8 từ khóa / 3 bẫy | Đủ kiến thức nền Cấp Trường & Đủ nâng cao Cấp Cụm/Tỉnh |
-| Lớp 12 | 12.5 | Cuộc kháng chiến chống Mỹ, cứu nước (1954–1975) | 610 | Đủ 4 ý | Đủ 3 ý | Đủ 2 ý | 8 từ khóa / 3 bẫy | Đủ kiến thức nền Cấp Trường & Đủ nâng cao Cấp Cụm/Tỉnh |
+| Lớp 12 | 12.5 | Cuộc kháng chiến chống Mỹ, cứu nước (1954–1975) | 610 | Đủ 4 ý | Đủ 3 ý | Đủ 2 ý | 8 từ khóa / 2 bẫy | Đủ kiến thức nền Cấp Trường & Đủ nâng cao Cấp Cụm/Tỉnh |
 | Lớp 12 | 12.6 | Cuộc đấu tranh bảo vệ Tổ quốc từ sau tháng 4/1975 đến nay | 640 | Đủ 4 ý | Đủ 3 ý | Đủ 2 ý | 8 từ khóa / 2 bẫy | Đủ kiến thức nền Cấp Trường & Đủ nâng cao Cấp Cụm/Tỉnh |
 | Lớp 12 | 12.7 | Công cuộc Đổi mới ở Việt Nam từ năm 1986 đến nay | 626 | Đủ 4 ý | Đủ 3 ý | Đủ 2 ý | 8 từ khóa / 2 bẫy | Đủ kiến thức nền Cấp Trường & Đủ nâng cao Cấp Cụm/Tỉnh |
 | Lớp 12 | 12.8 | Lịch sử đối ngoại Việt Nam thời cận - hiện đại và Tiến trình hội nhập quốc tế | 661 | Đủ 4 ý | Đủ 3 ý | Đủ 2 ý | 8 từ khóa / 2 bẫy | Đủ kiến thức nền Cấp Trường & Đủ nâng cao Cấp Cụm/Tỉnh |
@@ -156,9 +156,8 @@ Chủ nghĩa xã hội trở thành hiện thực từ Cách mạng tháng Mư�
 **5. Từ khóa Barem & Bẫy sai lầm:**
 
 - **Từ khóa vàng:** Tự nguyện - Bình đẳng - Dân tộc tự quyết, Liên bang Xô viết (1922), Hệ thống thế giới, Mô hình tập trung quan liêu bao cấp, Chủ nghĩa xã hội mang đặc sắc Trung Quốc, Kinh tế thị trường định hướng XHCN, Kiên định sự lãnh đạo của Đảng Cộng sản.
-- **Bẫy 1:** Đánh đồng sự sụp đổ của Liên Xô
-- **Bẫy 2:** là sự phá sản của toàn bộ lý luận chủ nghĩa xã hội
-- **Bẫy 3:** Nhầm lẫn Trung Quốc và Việt Nam chấp nhận đa nguyên chính trị, đa đảng khi chuyển sang kinh tế thị trường
+- **Bẫy 1:** Đánh đồng sự sụp đổ của Liên Xô (1991) là sự phá sản của toàn bộ lý luận chủ nghĩa xã hội
+- **Bẫy 2:** Nhầm lẫn Trung Quốc và Việt Nam chấp nhận đa nguyên chính trị, đa đảng khi chuyển sang kinh tế thị trường
 
 ##### Bài 11.3: Quá trình giành độc lập dân tộc của các nước Đông Nam Á (~6 phút đọc | 659 từ)
 
@@ -437,8 +436,7 @@ Sau Hiệp định Giơ-ne-vơ năm 1954, đất nước bị chia cắt làm ha
 
 - **Từ khóa vàng:** Thuộc địa kiểu mới, Hai chiến lược cách mạng đồng thời, Hậu phương lớn - Tiền tuyến lớn, Ba mũi giáp công, Giành thắng lợi từng bước, Vừa đánh vừa đàm, Điện Biên Phủ trên không (1972), Chủ nghĩa thực dân mới.
 - **Bẫy 1:** Đảo ngược vai trò hai miền: miền Bắc là quyết định nhất, miền Nam là quyết định trực tiếp
-- **Bẫy 2:** Nhầm lẫn chiến thắng Ấp Bắc
-- **Bẫy 3:** thuộc "Chiến tranh cục bộ" (thực chất là mở đầu đánh bại "Chiến tranh đặc biệt"; Vạn Tường 1965 mới mở đầu đánh bại "Chiến tranh cục bộ")
+- **Bẫy 2:** Nhầm lẫn chiến thắng Ấp Bắc (1963) thuộc "Chiến tranh cục bộ" (thực chất là mở đầu đánh bại "Chiến tranh đặc biệt"; Vạn Tường 1965 mới mở đầu đánh bại "Chiến tranh cục bộ")
 
 ##### Bài 12.6: Cuộc đấu tranh bảo vệ Tổ quốc từ sau tháng 4/1975 đến nay (~6 phút đọc | 640 từ)
 
@@ -808,7 +806,7 @@ Chuyên đề học tập nâng cao tập trung vào hai trụ cột quản tr�
 | :--- | :--- | :--- |
 | **Hoàn cảnh lịch sử** | Nước ta đang có chính quyền độc lập tự chủ, triều đình vững mạnh. | Nước ta đã mất độc lập, chịu 20 năm đô hộ tàn bạo của nhà Minh. |
 | **Lực lượng lãnh đạo** | Triều đình nhà Trần (các vua Trần, Trần Thủ Độ, Trần Hưng Đạo). | Các hào kiệt địa phương (Lê Lợi, Nguyễn Trãi) phát triển thành toàn quốc. |
-| **Nghệ thuật & Trận đánh** | "Vườn không nhà trống", tránh thế mạnh đánh thế yếu; Bạch Đằng (1288)." | Vây thành diệt viện", "tâm công"; Tốt Động – Chúc Động, Chi Lăng – Xương Giang. |
+| **Nghệ thuật & Trận đánh** | "Vườn không nhà trống", tránh thế mạnh đánh thế yếu; Bạch Đằng (1288). | "Vây thành diệt viện", "tâm công"; Tốt Động – Chúc Động, Chi Lăng – Xương Giang. |
 | **Cách kết thúc chiến tranh** | Dùng sức mạnh quân sự quyết định đập tan hoàn toàn mưu đồ xâm lược. | Chủ động giảng hòa (Hội thề Đông Quan), cấp lương cho địch rút để giữ hòa hiếu. |
 
 **3 nguyên nhân sâu xa của sự khác biệt:**
@@ -875,7 +873,7 @@ Chuyên đề học tập nâng cao tập trung vào hai trụ cột quản tr�
 | Tiêu chí | Chiến dịch Điện Biên Phủ (1954) | Chiến dịch Hồ Chí Minh (1975) |
 | :--- | :--- | :--- |
 | **Đối tượng tác chiến** | Tập đoàn cứ điểm mạnh nhất Đông Dương của thực dân Pháp. | Tập đoàn phòng ngự trung tâm của chính quyền Sài Gòn (Việt Nam Cộng hòa). |
-| **Phương châm tác chiến** | Chuyển từ "đánh nhanh thắng nhanh" sang "Đánh chắc, tiến chắc"." | Thần tốc, táo bạo, bất ngờ, chắc thắng". |
+| **Phương châm tác chiến** | Chuyển từ "đánh nhanh thắng nhanh" sang "Đánh chắc, tiến chắc". | "Thần tốc, táo bạo, bất ngờ, chắc thắng". |
 | **Hợp đồng binh chủng** | Bộ binh kết hợp pháo binh là lực lượng chủ yếu (kéo dài 56 ngày đêm). | Binh chủng hợp thành quy mô lớn (tăng thiết giáp, pháo, không quân; 5 ngày). |
 | **Kết quả & Ý nghĩa** | Chấm dứt chiến tranh xâm lược của Pháp, giải phóng miền Bắc; đòn đánh vào thực dân cũ. | Giải phóng hoàn toàn miền Nam, thống nhất đất nước; đánh bại thực dân mới. |
 

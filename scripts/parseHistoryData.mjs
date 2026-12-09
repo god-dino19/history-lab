@@ -271,7 +271,7 @@ function parseModule4() {
 
     const trapsRaw = getField('Bẫy dễ nhầm:');
     const traps = trapsRaw
-      .split(/\(\d+\)\s*/)
+      .split(/\([1-9]\)\s*/)
       .map((t) => t.replace(/;\s*$/, '').replace(/\.\s*$/, '').trim())
       .filter(Boolean);
 
@@ -364,11 +364,15 @@ const COMPARISON_SPECS = [
 ];
 
 function splitTwoSentences(cellPair) {
-  // Each cell in the source table ends with a period "." (and sometimes quotes before or after period)
-  // Find the boundary between sideA and sideB where a sentence ends with "." immediately followed by an uppercase Vietnamese letter or opening quote
-  const match = cellPair.match(/^(.+?\.)(["”]?)(?=[A-ZĐÀÁẠẢÃÂẦẤẬẨẪĂẰẮẶẲẴÈÉẸẺẼÊỀẾỆỂỄÌÍỊỈĨÒÓỌỎÕÔỒỐỘỔỖƠỜỚỢỞỠÙÚỤỦŨƯỪỨỰỬỮỲÝỴỶỸ"“])/);
+  // Each cell in the source table ends with a period "."
+  // Split at "." followed by an uppercase Vietnamese letter or opening quote, preserving quote balance on sideA
+  const match = cellPair.match(/^(.+?\.)(?=["”]?[A-ZĐÀÁẠẢÃÂẦẤẬẨẪĂẰẮẶẲẴÈÉẸẺẼÊỀẾỆỂỄÌÍỊỈĨÒÓỌỎÕÔỒỐỘỔỖƠỜỚỢỞỠÙÚỤỦŨƯỪỨỰỬỮỲÝỴỶỸ"“])/);
   if (match) {
-    const splitPos = match[1].length + match[2].length;
+    let splitPos = match[1].length;
+    const leftQuotes = (cellPair.slice(0, splitPos).match(/"/g) || []).length;
+    if (leftQuotes % 2 === 1 && cellPair[splitPos] === '"') {
+      splitPos += 1;
+    }
     return [cellPair.slice(0, splitPos).trim(), cellPair.slice(splitPos).trim()];
   }
   return [cellPair, ''];
