@@ -1,0 +1,352 @@
+import { useMemo, useState } from 'react';
+import {
+  CheckSquare,
+  Eye,
+  EyeOff,
+  FileCheck2,
+  Quote,
+  Scale,
+  Square,
+} from 'lucide-react';
+import examBank from '../data/examBank.json';
+import { levelRank } from '../hooks/useHistoryLab';
+
+const LEVEL_LABELS = {
+  CAP_TRUONG: 'Cấp Trường',
+  CAP_CUM: 'Cấp Cụm',
+  CAP_TINH: 'Cấp Tỉnh/TP',
+};
+
+function parseVietnameseScore(ptStr) {
+  if (!ptStr) return 0;
+  const cleaned = ptStr.replace(/đ/g, '').replace(',', '.').trim();
+  const num = Number.parseFloat(cleaned);
+  return Number.isNaN(num) ? 0 : num;
+}
+
+// Highlight quoted terms or prefix labels before ":" as barem keywords
+function renderHighlightedBaremText(text) {
+  const colonIdx = text.indexOf(':');
+  if (colonIdx > 0 && colonIdx < 48) {
+    const head = text.slice(0, colonIdx + 1);
+    const tail = text.slice(colonIdx + 1);
+    return (
+      <>
+        <strong className="barem-pill mr-1 rounded px-1.5 py-0.5 font-semibold">{head}</strong>
+        {tail}
+      </>
+    );
+  }
+  return text;
+}
+
+export default function ExamWorkbenchModule({ level, examDrafts, updateExamDraft }) {
+  const [levelFilter, setLevelFilter] = useState('ALL');
+  const [typeFilter, setTypeFilter] = useState('ALL');
+  const [selectedExamId, setSelectedExamId] = useState(examBank[0]?.id || 'exam-1');
+  const [showBarem, setShowBarem] = useState(false);
+  const [checkedBarem, setCheckedBarem] = useState({});
+
+  const examTypes = useMemo(() => {
+    return [...new Set(examBank.map((q) => q.type))];
+  }, []);
+
+  const filteredQuestions = useMemo(() => {
+    const globalRank = levelRank(level);
+    return examBank.filter((q) => {
+      if (levelFilter === 'GLOBAL' && levelRank(q.level) > globalRank) return false;
+      if (
+        levelFilter !== 'ALL' &&
+        levelFilter !== 'GLOBAL' &&
+        q.level !== levelFilter
+      ) {
+        return false;
+      }
+      if (typeFilter !== 'ALL' && q.type !== typeFilter) return false;
+      return true;
+    });
+  }, [levelFilter, typeFilter, level]);
+
+  const activeExam =
+    filteredQuestions.find((q) => q.id === selectedExamId) ||
+    filteredQuestions[0] ||
+    examBank[0];
+
+  const draft = examDrafts[activeExam.id] || { layer1: '', layer2: '', layer3: '' };
+
+  const selfScore = useMemo(() => {
+    let total = 0;
+    activeExam.baremSections.forEach((sec, sIdx) => {
+      sec.items.forEach((item, iIdx) => {
+        const key = `${activeExam.id}-${sIdx}-${iIdx}`;
+        if (checkedBarem[key]) {
+          total += parseVietnameseScore(item.points);
+        }
+      });
+    });
+    return total;
+  }, [activeExam, checkedBarem]);
+
+  const toggleBaremItem = (key) => {
+    setCheckedBarem((prev) => ({ ...prev, [key]: !prev[key] }));
+  };
+
+  return (
+    <div className="space-y-6">
+      {/* Selector Bar */}
+      <section className="archival-card p-6">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <span className="crimson-pill inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold tracking-wide uppercase">
+              <FileCheck2 className="h-3.5 w-3.5" />
+              Phân hệ 6 • Phòng Luyện đề &amp; Soi Barem 0,25đ
+            </span>
+            <h2 className="font-serif-editorial mt-2.5 text-2xl font-bold md:text-3xl">
+              Ngân hàng 18 đề tự luận chuẩn GDPT 2018
+            </h2>
+          </div>
+
+          <div className="flex flex-wrap gap-2">
+            <select
+              value={levelFilter}
+              onChange={(e) => setLevelFilter(e.target.value)}
+              className="rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)] px-3 py-2 text-xs font-semibold text-[var(--text-primary)]"
+            >
+              <option value="ALL">Tất cả 18 câu</option>
+              <option value="GLOBAL">Phù hợp cấp độ Header ({LEVEL_LABELS[level]})</option>
+              <option value="CAP_TRUONG">Chỉ Cấp Trường</option>
+              <option value="CAP_CUM">Chỉ Cấp Cụm</option>
+              <option value="CAP_TINH">Chỉ Cấp Tỉnh/TP</option>
+            </select>
+
+            <select
+              value={typeFilter}
+              onChange={(e) => setTypeFilter(e.target.value)}
+              className="rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)] px-3 py-2 text-xs font-semibold text-[var(--text-primary)]"
+            >
+              <option value="ALL">Mọi dạng câu hỏi</option>
+              {examTypes.map((t) => (
+                <option key={t} value={t}>
+                  {t}
+                </option>
+              ))}
+            </select>
+          </div>
+        </div>
+
+        {/* Question Chips */}
+        <div className="mt-4 flex flex-wrap gap-1.5">
+          {filteredQuestions.map((q) => {
+            const isSelected = q.id === activeExam.id;
+            return (
+              <button
+                key={q.id}
+                type="button"
+                onClick={() => {
+                  setSelectedExamId(q.id);
+                  setShowBarem(false);
+                }}
+                className={`font-mono-archival cursor-pointer rounded-lg border px-3 py-1.5 text-xs font-bold transition ${
+                  isSelected
+                    ? 'border-[var(--accent-crimson)] bg-[var(--accent-crimson)] text-white'
+                    : 'border-[var(--border-ink)] bg-[var(--bg-subtle)] text-[var(--text-primary)] hover:bg-[var(--bg-hover)]'
+                }`}
+              >
+                Câu {q.number}
+              </button>
+            );
+          })}
+        </div>
+      </section>
+
+      {/* Split-Screen Workbench */}
+      <div className="grid items-start gap-6 lg:grid-cols-12">
+        {/* LEFT: Prompt & Source Excerpt */}
+        <section className="archival-card flex flex-col justify-between p-6 lg:sticky lg:top-28 lg:col-span-5">
+          <div>
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="font-mono-archival rounded bg-[var(--accent-crimson)] px-2.5 py-0.5 text-xs font-bold text-white">
+                Câu {activeExam.number}
+              </span>
+              <span className="barem-pill rounded px-2.5 py-0.5 text-xs font-semibold">
+                {LEVEL_LABELS[activeExam.level]}
+              </span>
+              <span className="font-mono-archival rounded border border-[var(--border-ink)] bg-[var(--bg-subtle)] px-2.5 py-0.5 text-xs font-semibold">
+                {activeExam.maxScore}
+              </span>
+            </div>
+
+            <div className="mt-2 text-xs font-semibold text-[var(--text-muted)]">
+              {activeExam.type}
+            </div>
+
+            {activeExam.sourceExcerpt && (
+              <blockquote className="mt-4 rounded-xl border-l-4 border-[var(--accent-crimson)] bg-[var(--bg-subtle)] p-4">
+                <div className="mb-1.5 flex items-center gap-1.5 text-[11px] font-bold tracking-wide text-[var(--accent-crimson)] uppercase">
+                  <Quote className="h-3.5 w-3.5" />
+                  Đoạn trích tư liệu lịch sử
+                </div>
+                <p className="font-serif-editorial text-sm italic leading-relaxed text-[var(--text-primary)]">
+                  {activeExam.sourceExcerpt}
+                </p>
+              </blockquote>
+            )}
+
+            <div className="mt-4">
+              <div className="text-xs font-bold tracking-wide text-[var(--text-muted)] uppercase">
+                Yêu cầu đề bài
+              </div>
+              <p className="font-serif-editorial mt-2 text-base font-semibold leading-relaxed text-[var(--text-primary)] md:text-lg">
+                {activeExam.questionTask}
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-6 rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)]/60 p-4 text-xs leading-relaxed text-[var(--text-secondary)]">
+            <strong>Quy trình luyện tập khuyến nghị:</strong> Lập dàn ý nhanh theo Khối lập luận 3
+            tầng ở khung bên phải trong 5–8 phút, sau đó bấm{' '}
+            <strong>&ldquo;Mở Barem Chấm Điểm&rdquo;</strong> và tự tích từng ý lẻ{' '}
+            <span className="font-mono-archival font-semibold">0,25đ</span> để đo độ phủ từ khóa.
+          </div>
+        </section>
+
+        {/* RIGHT: 3-Layer Outline + Barem Reveal */}
+        <section className="space-y-5 lg:col-span-7">
+          <div className="archival-card p-6">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h3 className="font-serif-editorial text-lg font-bold">
+                Khung lập dàn ý — Khối lập luận 3 tầng
+              </h3>
+              <span className="text-[11px] text-[var(--text-muted)]">
+                Tự động lưu vào trình duyệt
+              </span>
+            </div>
+
+            <div className="mt-4 space-y-4">
+              {[
+                {
+                  key: 'layer1',
+                  badge: 'Tầng 1',
+                  title: 'Chốt từ khóa bản chất (Mở đoạn diễn dịch)',
+                  placeholder:
+                    'Ghi thẳng các từ khóa định danh & luận điểm chính nằm trong barem...',
+                },
+                {
+                  key: 'layer2',
+                  badge: 'Tầng 2',
+                  title: 'Dẫn chứng sự kiện & Mốc thời gian tiêu biểu',
+                  placeholder:
+                    'Liệt kê 1–2 sự kiện, văn kiện, số liệu hoặc mốc năm chuẩn xác nhất...',
+                },
+                {
+                  key: 'layer3',
+                  badge: 'Tầng 3',
+                  title: 'Ý nghĩa, Quy luật lịch sử & Liên hệ thực tiễn',
+                  placeholder:
+                    'Chốt tác động cục diện, bài học kinh nghiệm hoặc liên hệ giai đoạn 2024–2026...',
+                },
+              ].map((field) => (
+                <div key={field.key}>
+                  <label className="mb-1.5 flex items-center gap-2 text-xs font-bold text-[var(--text-primary)]">
+                    <span className="barem-pill font-mono-archival rounded px-2 py-0.5 text-[11px]">
+                      {field.badge}
+                    </span>
+                    {field.title}
+                  </label>
+                  <textarea
+                    rows={3}
+                    value={draft[field.key] || ''}
+                    onChange={(e) => updateExamDraft(activeExam.id, field.key, e.target.value)}
+                    placeholder={field.placeholder}
+                    className="w-full rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)]/70 p-3 text-sm text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:border-[var(--accent-crimson)] focus:bg-[var(--bg-surface)] focus:outline-none"
+                  />
+                </div>
+              ))}
+            </div>
+
+            <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
+              <button
+                type="button"
+                onClick={() => setShowBarem((s) => !s)}
+                className="inline-flex cursor-pointer items-center gap-2 rounded-xl bg-[var(--accent-crimson)] px-5 py-2.5 text-sm font-bold text-white transition hover:bg-[var(--accent-crimson-hover)]"
+              >
+                {showBarem ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
+                {showBarem ? 'Ẩn Barem Chấm Điểm' : 'Mở Barem Chấm Điểm (0,25đ)'}
+              </button>
+
+              {showBarem && (
+                <div className="barem-pill font-mono-archival inline-flex items-center gap-2 rounded-xl px-3.5 py-2 text-xs font-bold">
+                  <Scale className="h-4 w-4" />
+                  Tự chấm: {selfScore.toFixed(2).replace('.', ',')} / 3,00 điểm
+                </div>
+              )}
+            </div>
+          </div>
+
+          {/* Barem Panel */}
+          {showBarem && (
+            <div className="archival-card border-[var(--accent-bronze-border)] p-6">
+              <div className="flex items-center justify-between border-b border-[var(--border-ink)] pb-3">
+                <h4 className="font-serif-editorial text-lg font-bold text-[var(--accent-crimson)]">
+                  Đáp án chuẩn Barem — Câu {activeExam.number}
+                </h4>
+                <span className="text-xs text-[var(--text-muted)]">
+                  Tích từng ý đạt được để tính điểm
+                </span>
+              </div>
+
+              <div className="mt-4 space-y-5">
+                {activeExam.baremSections.map((sec, sIdx) => (
+                  <div key={sIdx} className="space-y-2">
+                    <div className="flex items-center justify-between">
+                      <h5 className="text-sm font-bold text-[var(--text-primary)]">{sec.title}</h5>
+                      <span className="font-mono-archival rounded bg-[var(--bg-subtle)] px-2 py-0.5 text-xs font-bold text-[var(--accent-crimson)]">
+                        {sec.score}
+                      </span>
+                    </div>
+
+                    <div className="space-y-2">
+                      {sec.items.map((item, iIdx) => {
+                        const key = `${activeExam.id}-${sIdx}-${iIdx}`;
+                        const checked = Boolean(checkedBarem[key]);
+                        return (
+                          <button
+                            key={key}
+                            type="button"
+                            onClick={() => toggleBaremItem(key)}
+                            className={`flex w-full cursor-pointer items-start justify-between gap-3 rounded-xl border p-3.5 text-left transition ${
+                              checked
+                                ? 'border-[var(--accent-emerald)]/50 bg-[var(--accent-emerald-bg)]/45'
+                                : 'border-[var(--border-ink)] bg-[var(--bg-subtle)]/50 hover:bg-[var(--bg-subtle)]'
+                            }`}
+                          >
+                            <div className="flex items-start gap-2.5">
+                              {checked ? (
+                                <CheckSquare className="mt-0.5 h-4 w-4 shrink-0 text-[var(--accent-emerald)]" />
+                              ) : (
+                                <Square className="mt-0.5 h-4 w-4 shrink-0 text-[var(--text-muted)]" />
+                              )}
+                              <span className="text-xs leading-relaxed text-[var(--text-primary)]">
+                                {renderHighlightedBaremText(item.text)}
+                              </span>
+                            </div>
+
+                            {item.points && (
+                              <span className="font-mono-archival shrink-0 rounded bg-[var(--accent-bronze-bg)] px-2 py-0.5 text-xs font-bold text-[var(--accent-bronze)]">
+                                +{item.points}
+                              </span>
+                            )}
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+        </section>
+      </div>
+    </div>
+  );
+}

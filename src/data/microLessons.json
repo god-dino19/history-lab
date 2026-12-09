@@ -1,0 +1,857 @@
+[
+  {
+    "id": "lesson-11-1",
+    "code": "11.1",
+    "grade": "11",
+    "topicId": "topic-11-world",
+    "topicTitle": "Thế giới Cận – Hiện đại & Khu vực Đông Nam Á",
+    "order": 1,
+    "title": "Cách mạng tư sản và sự phát triển của Chủ nghĩa tư bản (Từ cận đại đến hiện đại)",
+    "wordCount": 753,
+    "estimatedMinutes": 7,
+    "step1Overview": "Từ thế kỷ XVI đến XVIII, các cuộc cách mạng tư sản bùng nổ tại Anh, Bắc Mỹ và Pháp nhằm lật đổ chế độ phong kiến hoặc ách thống trị thực dân đang kìm hãm kinh tế mới. Giai cấp tư sản và đồng minh đã dẫn dắt quần chúng thiết lập nhà nước pháp quyền tư sản, mở đường cho chủ nghĩa tư bản phát triển thành hệ thống toàn cầu. Bước sang giai đoạn hiện đại sau năm 1945, chủ nghĩa tư bản chuyển sang hình thái độc quyền nhà nước với sức sản xuất công nghệ cao nhưng vẫn tồn tại mâu thuẫn phân hóa giàu nghèo nội tại.",
+    "step2CoreAxis": {
+      "context": "Kinh tế công thương nghiệp tư bản chủ nghĩa phát triển mạnh nhưng bị chế độ quân chủ chuyên chế (Anh, Pháp) hoặc ách cai trị thực dân (13 thuộc địa Bắc Mỹ) kìm hãm; xã hội phân hóa gay gắt (Đẳng cấp thứ ba ở Pháp bị chèn ép); tư tưởng tiến bộ (Thanh giáo, Triết học Ánh sáng) mở đường.",
+      "policy": "Lật đổ chế độ phong kiến, thực dân cùng tàn tích của nó, thực hiện hai nhiệm vụ dân tộc và dân chủ để xác lập nền thống trị của giai cấp tư sản và đồng minh (quý tộc mới ở Anh, chủ nô ở Bắc Mỹ).",
+      "turningPoint": "Cách mạng tư sản Anh (1640–1689) thiết lập quân chủ lập hiến; Chiến tranh giành độc lập Bắc Mỹ (1775–1783) với Tuyên ngôn Độc lập (1776) lập nên Hợp chúng quốc Hoa Kỳ; Cách mạng tư sản Pháp (1789–1799) tấn công ngục Ba-xti (14/7/1789) và ban hành Tuyên ngôn Nhân quyền và Dân quyền.",
+      "outcome": "Xác lập quan hệ sản xuất tư bản chủ nghĩa ở châu Âu, Bắc Mỹ, sau đó mở rộng qua thống nhất Đức, I-ta-li-a, Duy tân Minh Trị (1868) và Cách mạng Tân Hợi (1911)."
+    },
+    "step3DeepAnalysis": {
+      "capCum": {
+        "nature": "Động lực quyết định mức độ triệt để của cách mạng tư sản chính là sự tham gia của quần chúng nhân dân; Pháp là cuộc cách mạng triệt để nhất vì xóa bỏ tận gốc phong kiến và giải quyết ruộng đất cho nông dân.",
+        "leadershipArt": "Giai cấp tư sản sử dụng linh hoạt các ngọn cờ tư tưởng (tôn giáo cải cách ở Anh, Triết học Ánh sáng ở Pháp) và hình thức đấu tranh (nội chiến, chiến tranh giải phóng dân tộc) để tập hợp quần chúng.",
+        "significance": "Chuyển nhân loại sang thời đại tư bản chủ nghĩa, đặt nền móng cho thể chế dân chủ và quyền con người tư sản, đồng thời thúc đẩy chủ nghĩa đế quốc xâm lược thuộc địa vào cuối thế kỷ XIX – đầu XX."
+      },
+      "capTinh": {
+        "deepAnalysis": "Chủ nghĩa tư bản hiện đại vận hành theo cơ chế kết hợp chặt chẽ giữa các tập đoàn độc quyền xuyên quốc gia (TNCs) với bộ máy nhà nước tư sản thông qua điều tiết tài khóa, tiền tệ và an sinh xã hội nhằm tự thích ứng và giảm thiểu khủng hoảng chu kỳ.",
+        "contemporaryLink": "Dù dẫn đầu Cách mạng công nghiệp 4.0 (AI, IoT, dữ liệu lớn, bán dẫn), chủ nghĩa tư bản hiện đại vẫn không khắc phục được mâu thuẫn cơ bản giữa tính chất xã hội hóa của lực lượng sản xuất với chế độ chiếm hữu tư nhân, dẫn đến bất bình đẳng xã hội, thất nghiệp công nghệ và cạnh tranh chiến lược toàn cầu."
+      }
+    },
+    "step4BaremTraps": {
+      "keywords": [
+        "Tiền đề kinh tế - chính trị - xã hội - tư tưởng",
+        "Quý tộc mới",
+        "Triết học Ánh sáng",
+        "Nhiệm vụ dân tộc và dân chủ",
+        "Cách mạng tư sản triệt để nhất",
+        "CNTB độc quyền nhà nước",
+        "Khả năng tự điều chỉnh",
+        "Mâu thuẫn nội tại bất khả khắc phục"
+      ],
+      "traps": [
+        "Nhầm lẫn chủ nghĩa tư bản hiện đại đã thay đổi bản chất bóc lột nhờ chính sách an sinh xã hội — thực chất đó chỉ là phương thức kỹ thuật để ổn định hệ thống, mục tiêu tối cao vẫn là lợi nhuận",
+        "Quên vai trò quyết định của quần chúng nhân dân khi chỉ kể tên giai cấp lãnh đạo tư sản"
+      ]
+    }
+  },
+  {
+    "id": "lesson-11-2",
+    "code": "11.2",
+    "grade": "11",
+    "topicId": "topic-11-world",
+    "topicTitle": "Thế giới Cận – Hiện đại & Khu vực Đông Nam Á",
+    "order": 2,
+    "title": "Chủ nghĩa xã hội từ năm 1917 đến nay",
+    "wordCount": 676,
+    "estimatedMinutes": 6,
+    "step1Overview": "Chủ nghĩa xã hội trở thành hiện thực từ Cách mạng tháng Mười Nga năm 1917 và bước đại đoàn kết thành lập Liên bang Xô viết năm 1922. Sau năm 1945, hệ thống xã hội chủ nghĩa mở rộng sang Đông Âu, châu Á và Mỹ Latinh nhưng lâm vào sụp đổ ở Liên Xô và Đông Âu (1989–1991) do mô hình bao cấp xơ cứng. Tuy nhiên, công cuộc Cải cách mở cửa ở Trung Quốc (1978) và Đổi mới ở Việt Nam (1986) đã chứng minh sức sống bền bỉ của con đường xã hội chủ nghĩa trong kỷ nguyên mới.",
+    "step2CoreAxis": {
+      "context": "Sau Cách mạng tháng Mười (1917), các nước cộng hòa Xô viết non trẻ phát triển không đồng đều về kinh tế và đứng trước nguy cơ bao vây của chủ nghĩa đế quốc, đòi hỏi sự liên minh chặt chẽ để xây dựng và bảo vệ đất nước.",
+      "policy": "Thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết trên nguyên tắc tự nguyện, bình đẳng và quyền dân tộc tự quyết theo tư tưởng của V.I. Lê-nin.",
+      "turningPoint": "Thành lập Liên Xô (30/12/1922) và thông qua Hiến pháp đầu tiên (1924); sau năm 1945 CNXH mở rộng sang Đông Âu, Trung Quốc (1949), Việt Nam, Cu-ba (1959); giai đoạn 1989–1991 mô hình ở Đông Âu và Liên Xô sụp đổ; Trung Quốc cải cách mở cửa (1978) và Việt Nam Đổi mới (1986).",
+      "outcome": "Tạo sức mạnh tổng hợp giúp Liên Xô đánh bại phát xít; đưa Trung Quốc thành nền kinh tế lớn thứ hai thế giới và Việt Nam thoát khủng hoảng, hội nhập sâu rộng."
+    },
+    "step3DeepAnalysis": {
+      "capCum": {
+        "nature": "Sự thành công của Liên Xô thời kỳ đầu chứng minh tính ưu việt của liên minh các dân tộc bình đẳng, trong khi sự sụp đổ giai đoạn 1989–1991 bắt nguồn từ mô hình kế hoạch hóa tập trung quan liêu bao cấp kéo dài, chậm ứng dụng khoa học kỹ thuật và sai lầm chủ quan duy ý chí khi cải tổ.",
+        "leadershipArt": "Cải cách ở Trung Quốc và Đổi mới ở Việt Nam đều lấy phát triển kinh tế làm trọng tâm, chuyển sang kinh tế thị trường nhưng kiên định vai trò lãnh đạo của Đảng Cộng sản và ổn định chính trị.",
+        "significance": "Khẳng định chủ nghĩa xã hội không bị triệt tiêu mà biết tự đổi mới để thích ứng với quy luật phát triển kinh tế hiện đại."
+      },
+      "capTinh": {
+        "deepAnalysis": "Cần phân biệt rạch ròi sự sụp đổ của một mô hình thể chế cụ thể ở Liên Xô – Đông Âu với bản chất khoa học của học thuyết Mác – Lê-nin. Thực tiễn Trung Quốc, Việt Nam, Cu-ba, Lào giai đoạn 2024–2026 chứng minh tính đa dạng của các mô hình đi lên chủ nghĩa xã hội.",
+        "contemporaryLink": "Bài học từ sự sụp đổ của Liên Xô đòi hỏi Việt Nam hiện nay phải phòng chống suy thoái tư tưởng chính trị, giữ vững vai trò lãnh đạo của Đảng, phát triển kinh tế thị trường định hướng xã hội chủ nghĩa gắn với đột phá công nghệ và an sinh xã hội."
+      }
+    },
+    "step4BaremTraps": {
+      "keywords": [
+        "Tự nguyện - Bình đẳng - Dân tộc tự quyết",
+        "Liên bang Xô viết (1922)",
+        "Hệ thống thế giới",
+        "Mô hình tập trung quan liêu bao cấp",
+        "Chủ nghĩa xã hội mang đặc sắc Trung Quốc",
+        "Kinh tế thị trường định hướng XHCN",
+        "Kiên định sự lãnh đạo của Đảng Cộng sản"
+      ],
+      "traps": [
+        "Đánh đồng sự sụp đổ của Liên Xô",
+        "là sự phá sản của toàn bộ lý luận chủ nghĩa xã hội",
+        "Nhầm lẫn Trung Quốc và Việt Nam chấp nhận đa nguyên chính trị, đa đảng khi chuyển sang kinh tế thị trường"
+      ]
+    }
+  },
+  {
+    "id": "lesson-11-3",
+    "code": "11.3",
+    "grade": "11",
+    "topicId": "topic-11-world",
+    "topicTitle": "Thế giới Cận – Hiện đại & Khu vực Đông Nam Á",
+    "order": 3,
+    "title": "Quá trình giành độc lập dân tộc của các nước Đông Nam Á",
+    "wordCount": 659,
+    "estimatedMinutes": 6,
+    "step1Overview": "Sở hữu vị trí địa – chiến lược huyết mạch và tài nguyên phong phú, hầu hết các quốc gia Đông Nam Á bị thực dân phương Tây xâm lược và biến thành thuộc địa từ thế kỷ XVI đến XIX. Chỉ duy nhất Vương quốc Xiêm giữ được độc lập tương đối nhờ cải cách toàn diện và ngoại giao khôn khéo. Nhân dân khu vực đã kiên cường đấu tranh qua nhiều xu hướng tư tưởng từ phong kiến, tư sản đến vô sản để giành lại độc lập hoàn toàn sau Chiến tranh thế giới thứ hai.",
+    "step2CoreAxis": {
+      "context": "Chủ nghĩa tư bản phương Tây cần nguyên liệu, nhân công và thị trường, trong khi chế độ phong kiến Đông Nam Á lâm vào khủng hoảng. Sau khi thôn tính, thực dân áp dụng chính sách \"chia để trị\", bóc lột kinh tế và ngu dân.",
+      "policy": "Nhân dân các nước đứng lên đấu tranh giành độc lập qua 4 giai đoạn: phong trào yêu nước theo hệ tư tưởng phong kiến (cuối XIX – đầu XX), xu hướng dân chủ tư sản (1900–1920), xu hướng vô sản và chống phát xít Nhật (1920–1945), và hoàn thành giải phóng dân tộc (1945–1975).",
+      "turningPoint": "Cải cách của Rama IV (1851) và Rama V (1868) ở Xiêm; sự ra đời của các Đảng Cộng sản (1920–1930); \"khoảng trống quyền lực\" tháng 8/1945 khi Nhật đầu hàng Đồng minh giúp In-đô-nê-xi-a, Việt Nam, Lào tuyên bố độc lập.",
+      "outcome": "Toàn bộ các nước Đông Nam Á giành được độc lập bằng con đường kháng chiến vũ trang hoặc đàm phán hòa bình, bước vào công cuộc tái thiết quốc gia."
+    },
+    "step3DeepAnalysis": {
+      "capCum": {
+        "nature": "Cuộc đấu tranh giải phóng dân tộc ở Đông Nam Á là quá trình chuyển dịch từ tự phát sang tự giác, từ bế tắc của hệ tư tưởng phong kiến – tư sản sang sự lãnh đạo quyết định của giai cấp vô sản ở nhiều quốc gia.",
+        "leadershipArt": "Trường hợp Xiêm thể hiện nghệ thuật kết hợp cải cách nội trị (xóa nô lệ, hiện đại hóa hành chính – giáo dục) với ngoại giao \"nước đệm\" giữa Anh và Pháp, chấp nhận nhượng địa vùng ven để giữ chủ quyền cốt lõi.",
+        "significance": "Góp phần làm sụp đổ hoàn toàn hệ thống thuộc địa của chủ nghĩa thực dân cũ trên toàn thế giới, mở ra kỷ nguyên độc lập và liên kết khu vực."
+      },
+      "capTinh": {
+        "deepAnalysis": "Cần lý giải sâu sắc tính đa dạng trong phương thức giành độc lập (kháng chiến vũ trang quyết liệt ở Việt Nam, Lào, In-đô-nê-xi-a so với thương lượng hòa bình từng bước ở Phi-líp-pin, Mã Lai, Xin-ga-po) xuất phát từ thái độ của nước chính quốc và tương quan lực lượng nội tại.",
+        "contemporaryLink": "Bài học về đường lối cải cách tự cường và ngoại giao khôn khéo giữa các cường quốc của Xiêm là kinh nghiệm thực tiễn quý báu cho các nước vừa và nhỏ Đông Nam Á trong việc giữ vững tự chủ chiến lược trước cạnh tranh nước lớn hiện nay."
+      }
+    },
+    "step4BaremTraps": {
+      "keywords": [
+        "Vị trí địa - chiến lược",
+        "Chính sách \"chia để trị\"",
+        "Cải cách Rama V",
+        "Ngoại giao nước đệm",
+        "Chuyển dịch xu hướng cứu nước",
+        "Khoảng trống quyền lực (8/1945)",
+        "Kháng chiến vũ trang và Đàm phán hòa bình"
+      ],
+      "traps": [
+        "Quy nguyên nhân giữ độc lập của Xiêm hoàn toàn do vị trí địa lý tự nhiên mà bỏ qua nhân tố chủ quan quyết định là cải cách và ngoại giao",
+        "Khái quát sai rằng mọi nước Đông Nam Á đều giành độc lập bằng đấu tranh vũ trang"
+      ]
+    }
+  },
+  {
+    "id": "lesson-11-4",
+    "code": "11.4",
+    "grade": "11",
+    "topicId": "topic-11-vn",
+    "topicTitle": "Bảo vệ Tổ quốc, Cải cách & Chủ quyền Biển Đông",
+    "order": 4,
+    "title": "Chiến tranh bảo vệ Tổ quốc và Chiến tranh giải phóng dân tộc trong lịch sử Việt Nam (Thế kỷ X – XVIII)",
+    "wordCount": 671,
+    "estimatedMinutes": 6,
+    "step1Overview": "Từ thế kỷ X đến cuối thế kỷ XVIII, dân tộc Việt Nam liên tục đứng trước thử thách sinh tử từ các đại đế quốc xâm lược (Tống, Mông – Nguyên, Minh, Thanh) và ách đô hộ ngoại bang. Dưới sự lãnh đạo của các triều đại Ngô, Lý, Trần và các anh hùng dân tộc Lê Lợi, Nguyễn Trãi, Quang Trung, nhân dân ta đã giành thắng lợi vang dội. Sức mạnh chiến thắng bắt nguồn từ lòng yêu nước, khối đại đoàn kết toàn dân và nghệ thuật quân sự độc đáo \"lấy ít địch nhiều\".",
+    "step2CoreAxis": {
+      "context": "Sau chiến thắng Bạch Đằng (938), quốc gia Đại Việt độc lập thường xuyên đối mặt với tham vọng bành trướng của phong kiến phương Bắc và tập đoàn Xiêm – Thanh thế kỷ XVIII.",
+      "policy": "Kiên quyết huy động sức mạnh toàn dân bảo vệ chủ quyền (khi có độc lập) hoặc tiến hành khởi nghĩa giải phóng dân tộc (khi bị đô hộ như thời thuộc Minh 1407–1427).",
+      "turningPoint": "Kháng chiến chống Tống thời Lý (1075–1077) với phòng tuyến Như Nguyệt; Ba lần chống Mông – Nguyên thời Trần (1258, 1285, 1287–1288) với chiến thắng Bạch Đằng; Khởi nghĩa Lam Sơn (1418–1427) với thắng lợi Chi Lăng – Xương Giang; Phong trào Tây Sơn đánh tan quân Xiêm tại Rạch Gầm – Xoài Mút (1785) và quân Thanh tại Ngọc Hồi – Đống Đa (1789).",
+      "outcome": "Bảo vệ vững chắc nền độc lập, chủ quyền lãnh thổ Đại Việt và đập tan mọi mưu đồ đồng hóa, xâm lược."
+    },
+    "step3DeepAnalysis": {
+      "capCum": {
+        "nature": "Sự kết hợp chặt chẽ giữa tính chính nghĩa của chiến tranh nhân dân với nghệ thuật quân sự sáng tạo: \"tiên phát chế nhân\" (thời Lý), \"vườn không nhà trống\" và \"tránh thế mạnh, đánh thế yếu\" (thời Trần), \"vây thành diệt viện\" và \"tâm công\" (Lam Sơn), \"thần tốc, táo bạo, bất ngờ\" (Tây Sơn).",
+        "leadershipArt": "Biết kết thúc chiến tranh đúng lúc bằng biện pháp ngoại giao hòa hiếu (chủ động giảng hòa thời Lý, Hội thề Đông Quan thời Lê Lợi) để giữ thể diện nước lớn và bảo đảm hòa bình lâu dài.",
+        "significance": "Hun đúc truyền thống yêu nước, bản lĩnh kiên cường và để lại kho tàng nghệ thuật quân sự kinh điển cho các thế hệ sau."
+      },
+      "capTinh": {
+        "deepAnalysis": "Tư tưởng xuyên suốt tạo nên sức mạnh bền vững chính là triết lý \"Khoan thư sức dân để làm kế sâu rễ bền gốc\" (Trần Hưng Đạo) và tư tưởng nhân nghĩa \"Lấy đại nghĩa thắng hung tàn\" (Nguyễn Trãi). Khi nào triều đình xa rời lòng dân (như nhà Hồ năm 1407), cuộc kháng chiến sẽ thất bại.",
+        "contemporaryLink": "Bài học \"giữ nước từ khi nước chưa nguy\", xây dựng thế trận lòng dân và kết hợp sức mạnh quốc phòng với ngoại giao hòa bình tiếp tục là kim chỉ nam trong chiến lược bảo vệ Tổ quốc từ sớm, từ xa hiện nay."
+      }
+    },
+    "step4BaremTraps": {
+      "keywords": [
+        "Tiên phát chế nhân",
+        "Vườn không nhà trống",
+        "Vây thành diệt viện",
+        "Hội thề Đông Quan",
+        "Thần tốc - Táo bạo - Bất ngờ",
+        "Phục kích thủy bộ",
+        "Khoan thư sức dân",
+        "Đại đoàn kết toàn dân"
+      ],
+      "traps": [
+        "Nhầm lẫn giữa \"chiến tranh bảo vệ Tổ quốc\" (khi đang có độc lập: Lý, Trần, Tây Sơn) với \"chiến tranh giải phóng dân tộc\" (khi đã mất nước: Khởi nghĩa Lam Sơn)",
+        "Đồng nhất cơ chế trận thủy chiến Bạch Đằng 1288 (lợi dụng thủy triều và bãi cọc chặn đường rút của địch) với Rạch Gầm – Xoài Mút 1785 (phục kích thủy bộ bằng hỏa lực khi địch đang tiến quân)"
+      ]
+    }
+  },
+  {
+    "id": "lesson-11-5",
+    "code": "11.5",
+    "grade": "11",
+    "topicId": "topic-11-vn",
+    "topicTitle": "Bảo vệ Tổ quốc, Cải cách & Chủ quyền Biển Đông",
+    "order": 5,
+    "title": "Một số cuộc cải cách lớn trong lịch sử Việt Nam (Trước năm 1858)",
+    "wordCount": 669,
+    "estimatedMinutes": 6,
+    "step1Overview": "Lịch sử phong kiến Việt Nam ghi nhận ba cuộc cải cách thể chế tiêu biểu của Hồ Quý Ly (cuối XIV – đầu XV), Lê Thánh Tông (thế kỷ XV) và Minh Mạng (nửa đầu XIX). Các cuộc cải cách này ra đời nhằm giải quyết khủng hoảng xã hội hoặc hoàn thiện bộ máy quản trị quốc gia thống nhất trên các mặt hành chính, kinh tế, pháp luật và giáo dục. Thành công hay thất bại của từng cuộc cải cách để lại những bài học quản trị nhà nước vô giá cho công cuộc Đổi mới hiện đại.",
+    "step2CoreAxis": {
+      "context": "Hồ Quý Ly cải cách khi nhà Trần suy thoái, kinh tế kiệt quệ, nguy cơ giặc Minh; Lê Thánh Tông cải cách khi đất nước thịnh trị nhưng bộ máy cồng kềnh; Minh Mạng cải cách khi lãnh thổ thống nhất nhưng hành chính bị phân quyền (Bắc Thành, Gia Định Thành).",
+      "policy": "Hồ Quý Ly hạn chế thế lực quý tộc Trần và tăng tiềm lực quốc phòng; Lê Thánh Tông tập trung quyền lực tối cao về tay vua và đề cao Nho giáo; Minh Mạng xóa bỏ tổng trấn, thống nhất hành chính toàn quốc.",
+      "turningPoint": "Hồ Quý Ly ban hành Hạn điền, Hạn nô, tiền giấy Thông bảo hội sao; Lê Thánh Tông lập 6 Bộ – 6 Khoa, chia 13 Đạo thừa tuyên, ban hành Quốc triều hình luật (1483); Minh Mạng lập Nội các, Cơ mật viện và chia cả nước thành 30 tỉnh cùng phủ Thừa Thiên (1831–1832).",
+      "outcome": "Hồ Quý Ly thất bại trước quân Minh (1407); Lê Thánh Tông đưa Đại Việt lên đỉnh cao quân chủ chuyên chế; Minh Mạng tạo dựng khung địa giới các tỉnh kéo dài tới ngày nay."
+    },
+    "step3DeepAnalysis": {
+      "capCum": {
+        "nature": "Đây là quá trình vận động hoàn thiện thể chế quân chủ tập quyền Việt Nam, chuyển từ mô hình thân dân quý tộc Lý – Trần sang chuyên chế tập quyền quan liêu Nho giáo.",
+        "leadershipArt": "Lê Thánh Tông thiết lập cơ chế giám sát chéo giữa 6 Bộ và 6 Khoa cùng Đô ty – Thừa ty – Hiến ty tại địa phương để chống lạm quyền; Minh Mạng áp dụng quy chế \"Hồi tỵ\" ngăn chặn tham nhũng, bè phái.",
+        "significance": "Khẳng định tư duy quản trị quốc gia độc lập, sáng tạo và tinh thần thượng tôn pháp luật (tiêu biểu là Luật Hồng Đức bảo vệ quyền lợi phụ nữ và dân thường)."
+      },
+      "capTinh": {
+        "deepAnalysis": "Cần đánh giá khách quan cải cách Hồ Quý Ly theo nguyên tắc lịch sử tính: tư tưởng cải cách rất táo bạo, tiến bộ (đề cao chữ Nôm, cải tổ thi cử) nhưng thất bại do thực hiện quá vội vã, gây xáo trộn thị trường tiền tệ và đánh mất lòng dân.",
+        "contemporaryLink": "Bài học áp dụng vào công cuộc tinh gọn bộ máy hành chính, chuyển đổi số quản trị công, phòng chống tham nhũng (từ quy chế Hồi tỵ và giám sát chéo) và lấy dân làm gốc trong mọi quyết sách cải cách hiện nay."
+      }
+    },
+    "step4BaremTraps": {
+      "keywords": [
+        "Hạn điền - Hạn nô",
+        "Thông bảo hội sao",
+        "13 Đạo thừa tuyên",
+        "Quốc triều hình luật (Luật Hồng Đức)",
+        "Nội các và Cơ mật viện",
+        "30 tỉnh và phủ Thừa Thiên",
+        "Quy chế Hồi tỵ",
+        "Trung ương tập quyền cao độ"
+      ],
+      "traps": [
+        "Phủ nhận sạch trơn giá trị tiến bộ của cải cách Hồ Quý Ly chỉ vì triều Hồ thất bại năm 1407",
+        "Nhầm lẫn mục tiêu cải cách của Lê Thánh Tông (hoàn thiện mô hình tập quyền thời thịnh trị) với Minh Mạng (xóa bỏ phân quyền tổng trấn sau thống nhất lãnh thổ)"
+      ]
+    }
+  },
+  {
+    "id": "lesson-11-6",
+    "code": "11.6",
+    "grade": "11",
+    "topicId": "topic-11-vn",
+    "topicTitle": "Bảo vệ Tổ quốc, Cải cách & Chủ quyền Biển Đông",
+    "order": 6,
+    "title": "Lịch sử bảo vệ chủ quyền, các quyền và lợi ích hợp pháp của Việt Nam ở Biển Đông",
+    "wordCount": 642,
+    "estimatedMinutes": 6,
+    "step1Overview": "Biển Đông là tuyến hàng hải huyết mạch và không gian sinh tồn chiến lược gắn liền với an ninh quốc phòng cùng kinh tế biển của Việt Nam. Lịch sử khẳng định Việt Nam là nhà nước đầu tiên phát hiện, xác lập và thực thi chủ quyền liên tục, hòa bình đối với hai quần đảo Hoàng Sa và Trường Sa từ thế kỷ XVII đến nay. Hiện nay, Việt Nam kiên trì đấu tranh bảo vệ chủ quyền bằng biện pháp hòa bình dựa trên bằng chứng lịch sử và luật pháp quốc tế.",
+    "step2CoreAxis": {
+      "context": "Biển Đông nối liền Ấn Độ Dương và Thái Bình Dương, giàu hải sản và dầu khí, đóng vai trò tuyến phòng thủ hướng biển sống còn của Việt Nam.",
+      "policy": "Xác lập, quản lý liên tục hai quần đảo Hoàng Sa và Trường Sa qua mọi thời đại và giải quyết tranh chấp bằng biện pháp hòa bình.",
+      "turningPoint": "Thế kỷ XVII, Chúa Nguyễn lập Đội Hoàng Sa và Đội Bắc Hải; Thế kỷ XIX, vua Minh Mạng cắm mốc, vẽ bản đồ, dựng miếu, ghi nhận trong Châu bản nhà Nguyễn và Đại Nam thực lục; Thế kỷ XX, chính quyền Pháp, Việt Nam Cộng hòa và Nhà nước CHXHCN Việt Nam tiếp tục quản lý liên tục; Năm 1994 phê chuẩn Công ước UNCLOS 1982 và năm 2012 ban hành Luật Biển Việt Nam.",
+      "outcome": "Xây dựng hệ thống bằng chứng lịch sử và cơ sở pháp lý vững chắc khẳng định chủ quyền không thể chối cãi của Việt Nam."
+    },
+    "step3DeepAnalysis": {
+      "capCum": {
+        "nature": "Việc xác lập chủ quyền của Việt Nam đáp ứng đầy đủ nguyên tắc luật pháp quốc tế về chiếm hữu thực sự, thực thi liên tục, hòa bình và công khai, không phải chỉ là phát hiện địa lý đơn thuần.",
+        "leadershipArt": "Kết hợp chặt chẽ sức mạnh thực thi chủ quyền trên thực địa (kinh tế biển, quốc phòng toàn dân) với đấu tranh pháp lý và ngoại giao đa phương (Tuyên bố DOC, thúc đẩy Bộ Quy tắc COC).",
+        "significance": "Khẳng định trách nhiệm của Việt Nam trong việc duy trì hòa bình, ổn định, an ninh và tự do hàng hải trên Biển Đông."
+      },
+      "capTinh": {
+        "deepAnalysis": "Nắm vững ranh giới pháp lý theo UNCLOS 1982: Nội thủy và Lãnh hải (12 hải lý) thuộc chủ quyền tuyệt đối; Vùng đặc quyền kinh tế - EEZ (200 hải lý) và Thềm lục địa thuộc quyền chủ quyền kinh tế và quyền tài phán, đồng thời tôn trọng quyền tự do hàng hải quốc tế.",
+        "contemporaryLink": "Trước các diễn biến phức tạp trên Biển Đông và cạnh tranh nước lớn, thế hệ trẻ cần trang bị kiến thức pháp lý chuẩn xác để phản bác luận điệu sai trái trên không gian mạng và góp phần phát triển kinh tế biển bền vững."
+      }
+    },
+    "step4BaremTraps": {
+      "keywords": [
+        "Đội Hoàng Sa và Đội Bắc Hải",
+        "Châu bản nhà Nguyễn",
+        "Chiếm hữu thực sự - liên tục - hòa bình",
+        "Công ước UNCLOS 1982",
+        "Luật Biển Việt Nam 2012",
+        "Chủ quyền và Quyền chủ quyền",
+        "Tuyên bố DOC - Bộ Quy tắc COC",
+        "Giải pháp hòa bình"
+      ],
+      "traps": [
+        "Dùng lẫn lộn khái niệm pháp lý \"chủ quyền\" (áp dụng cho lãnh hải 12 hải lý) với \"quyền chủ quyền\" (áp dụng cho vùng đặc quyền kinh tế 200 hải lý)",
+        "Cho rằng việc phát hiện địa lý suông đã đủ tạo nên chủ quyền quốc gia"
+      ]
+    }
+  },
+  {
+    "id": "lesson-12-1",
+    "code": "12.1",
+    "grade": "12",
+    "topicId": "topic-12-world",
+    "topicTitle": "Thế giới sau 1945 & Cộng đồng ASEAN",
+    "order": 7,
+    "title": "Liên hợp quốc và Trật tự thế giới trong & sau Chiến tranh lạnh",
+    "wordCount": 673,
+    "estimatedMinutes": 6,
+    "step1Overview": "Cuối Chiến tranh thế giới thứ hai, các cường quốc Đồng minh lập ra Liên hợp quốc nhằm duy trì hòa bình thế giới, đồng thời xác lập Trật tự hai cực I-an-ta chia thế giới thành hai phe đối lập. Suốt giai đoạn 1947–1989, quan hệ quốc tế bị chi phối bởi cuộc Chiến tranh lạnh căng thẳng giữa Mỹ và Liên Xô. Sau khi Liên Xô sụp đổ năm 1991, thế giới dịch chuyển sang xu thế đa cực, nhiều trung tâm với trọng tâm là phát triển kinh tế và đối thoại hòa bình.",
+    "step2CoreAxis": {
+      "context": "Đầu năm 1945, phe Đồng minh đứng trước yêu cầu cấp bách tiêu diệt tận gốc phát xít, tổ chức lại trật tự thế giới và ngăn chặn chiến tranh thế giới mới. Sau chiến tranh, mâu thuẫn hệ tư tưởng và chiến lược giữa Mỹ và Liên Xô bùng phát.",
+      "policy": "Thành lập Liên hợp quốc dựa trên nguyên tắc bình đẳng chủ quyền, không can thiệp nội bộ, giải quyết tranh chấp hòa bình và sự nhất trí của 5 nước Ủy viên thường trực Hội đồng Bảo an. Trong Chiến tranh lạnh, Mỹ thực hiện chiến lược \"ngăn chặn\" (Kế hoạch Mác-san, NATO), Liên Xô lập SEV và Hiệp ước Vác-xơ-va đối trọng.",
+      "turningPoint": "Hội nghị I-an-ta (2/1945); Hiến chương Liên hợp quốc có hiệu lực (24/10/1945); Thông điệp Tơ-ru-man (1947); Chiến tranh lạnh kết thúc (12/1989) và Liên Xô tan rã (12/1991) mở ra xu thế đa cực.",
+      "outcome": "Trật tự hai cực chấm dứt; Liên hợp quốc tiếp tục là diễn đàn đa phương lớn nhất; Việt Nam gia nhập LHQ ngày 20/9/1977 (thành viên thứ 149)."
+    },
+    "step3DeepAnalysis": {
+      "capCum": {
+        "nature": "Chiến tranh lạnh là cuộc đối đầu không nổ súng trực tiếp giữa hai siêu cường nhờ thế cân bằng răn đe hạt nhân, nhưng lại gây ra các cuộc chiến tranh ủy nhiệm khốc liệt (Triều Tiên, Việt Nam).",
+        "leadershipArt": "Sau năm 1991, các trung tâm quyền lực mới (Trung Quốc, Nga, EU, Ấn Độ, Nhật Bản) vươn lên làm suy giảm sức mạnh tương đối của Mỹ, chuyển cạnh tranh từ chạy đua quân sự sang sức mạnh tổng hợp kinh tế và khoa học – công nghệ.",
+        "significance": "Cho thấy đối đầu phe khối không mang lại an ninh bền vững; nguyên tắc tôn trọng luật pháp quốc tế của Liên hợp quốc là nền tảng duy trì ổn định toàn cầu."
+      },
+      "capTinh": {
+        "deepAnalysis": "Cần nhận diện đúng vai trò của Liên hợp quốc: dù có hạn chế và chưa thể ngăn chặn mọi xung đột cục bộ, tổ chức này vẫn đóng vai trò không thể thay thế trong gìn giữ hòa bình, tái thiết sau xung đột và bảo vệ quyền con người.",
+        "contemporaryLink": "Trong xu thế đa cực và cạnh tranh chiến lược nước lớn hiện nay, Việt Nam vừa tận dụng cơ hội thu hút vốn, công nghệ từ nhiều trung tâm lớn, vừa kiên trì chính sách quốc phòng \"4 không\" và đóng góp tích cực vào lực lượng gìn giữ hòa bình Liên hợp quốc để bảo vệ tự chủ chiến lược."
+      }
+    },
+    "step4BaremTraps": {
+      "keywords": [
+        "Hội nghị I-an-ta (2/1945)",
+        "Trật tự hai cực",
+        "Nguyên tắc nhất trí 5 nước thường trực",
+        "Chiến tranh lạnh",
+        "Chiến tranh ủy nhiệm",
+        "Xu thế đa cực nhiều trung tâm",
+        "Suy giảm sức mạnh tương đối của Mỹ",
+        "Sức mạnh tổng hợp quốc gia"
+      ],
+      "traps": [
+        "Nhầm ngày ký Hiến chương LHQ (26/6/1945) với ngày thành lập chính thức khi Hiến chương có hiệu lực (24/10/1945)",
+        "Hiểu sai \"đa cực\" là Mỹ không còn là cường quốc số 1 — thực chất Mỹ chỉ suy giảm tương đối nhưng vẫn là siêu cường có ảnh hưởng lớn nhất"
+      ]
+    }
+  },
+  {
+    "id": "lesson-12-2",
+    "code": "12.2",
+    "grade": "12",
+    "topicId": "topic-12-world",
+    "topicTitle": "Thế giới sau 1945 & Cộng đồng ASEAN",
+    "order": 8,
+    "title": "Hiệp hội các quốc gia Đông Nam Á (ASEAN) và Cộng đồng ASEAN",
+    "wordCount": 608,
+    "estimatedMinutes": 6,
+    "step1Overview": "Ra đời năm 1967 giữa bối cảnh Chiến tranh lạnh chia rẽ khu vực, ASEAN khởi đầu là một diễn đàn hợp tác lỏng lẻo của 5 nước nhằm tự cường và hạn chế can thiệp từ bên ngoài. Trải qua hơn nửa thế kỷ, ASEAN mở rộng quy tụ toàn bộ Đông Nam Á và chính thức thành lập Cộng đồng ASEAN năm 2015 với ba trụ cột gắn kết. Sự gia nhập của Việt Nam (1995) và Timor-Leste (2025) khẳng định sức sống đoàn kết của một cộng đồng hòa bình, năng động.",
+    "step2CoreAxis": {
+      "context": "Các quốc gia Đông Nam Á sau khi giành độc lập đối mặt với khó khăn kinh tế và nguy cơ bị lôi kéo vào đối đầu của các cường quốc trong Chiến tranh lạnh.",
+      "policy": "Ký Tuyên bố Băng Cốc (8/8/1967) thành lập ASEAN dựa trên mục tiêu hòa bình, ổn định, hợp tác kinh tế – văn hóa và nguyên tắc \"Phương cách ASEAN\" (tôn trọng chủ quyền, không can thiệp nội bộ, đồng thuận).",
+      "turningPoint": "Chia đúng 4 giai đoạn theo GDPT 2018: 1967–1976 (khởi đầu, ký Hiệp ước Ba-li 1976); 1976–1999 (mở rộng ASEAN 10, Việt Nam gia nhập ngày 28/7/1995); 1999–2015 (thông qua Hiến chương ASEAN 2007/2008 và lập Cộng đồng ASEAN ngày 31/12/2015); 2015–nay (phát triển 3 trụ cột và kết nạp Timor-Leste ngày 26/10/2025).",
+      "outcome": "Biến Đông Nam Á từ khu vực xung đột thành không gian hòa bình, thịnh vượng với ba trụ cột: Cộng đồng Chính trị – An ninh (APSC), Cộng đồng Kinh tế (AEC) và Cộng đồng Văn hóa – Xã hội (ASCC)."
+    },
+    "step3DeepAnalysis": {
+      "capCum": {
+        "nature": "Sự kiện Việt Nam gia nhập ASEAN (1995) đóng vai trò đột phá, xóa bỏ hoàn toàn thế đối đầu giữa nhóm nước Đông Dương và ASEAN, hiện thực hóa ý tưởng Đông Nam Á thống nhất.",
+        "leadershipArt": "Duy trì \"Vai trò trung tâm của ASEAN\" (ASEAN Centrality) thông qua cơ chế đối thoại cởi mở và nguyên tắc đồng thuận, giúp cân bằng quan hệ với các cường quốc bên ngoài.",
+        "significance": "Tạo môi trường an ninh thuận lợi và thị trường thống nhất cho các nước thành viên phát triển kinh tế, nâng cao vị thế quốc tế của khu vực."
+      },
+      "capTinh": {
+        "deepAnalysis": "Cần đối chiếu cơ chế hợp tác của Cộng đồng ASEAN với Liên minh châu Âu (EU): ASEAN không phải một siêu nhà nước nhất thể hóa hay liên minh quân sự mà là tổ chức liên chính phủ đề cao chủ quyền quốc gia và đồng thuận.",
+        "contemporaryLink": "Với việc Timor-Leste trở thành thành viên thứ 11 (26/10/2025) và Tầm nhìn Cộng đồng ASEAN 2045, Việt Nam cần phát huy vai trò nòng cốt trong thu hẹp khoảng cách phát triển, ứng phó biến đổi khí hậu và bảo vệ đoàn kết ASEAN trước vấn đề Biển Đông."
+      }
+    },
+    "step4BaremTraps": {
+      "keywords": [
+        "Tuyên bố Băng Cốc (1967)",
+        "Hiệp ước Ba-li (1976)",
+        "Phương cách ASEAN (ASEAN Way)",
+        "Nguyên tắc đồng thuận",
+        "Hiến chương ASEAN",
+        "Ba trụ cột (APSC - AEC - ASCC)",
+        "Vai trò trung tâm của ASEAN",
+        "Thành viên thứ 11 Timor-Leste (2025)"
+      ],
+      "traps": [
+        "Hiểu nhầm Cộng đồng Chính trị – An ninh (APSC) là một liên minh quân sự hay khối phòng thủ chung",
+        "Áp dụng cách phân kỳ giai đoạn cũ thay vì 4 giai đoạn chuẩn của GDPT 2018"
+      ]
+    }
+  },
+  {
+    "id": "lesson-12-3",
+    "code": "12.3",
+    "grade": "12",
+    "topicId": "topic-12-wars",
+    "topicTitle": "Cách mạng tháng Tám & Các cuộc Kháng chiến (1945–nay)",
+    "order": 9,
+    "title": "Cách mạng tháng Tám năm 1945",
+    "wordCount": 674,
+    "estimatedMinutes": 6,
+    "step1Overview": "Cách mạng tháng Tám năm 1945 là bước ngoặt vĩ đại chấm dứt hơn 80 năm đô hộ của thực dân Pháp, ách thống trị của phát xít Nhật và chế độ quân chủ chuyên chế hơn 1000 năm. Dưới sự lãnh đạo của Đảng Cộng sản Đông Dương và Chủ tịch Hồ Chí Minh, nhân dân cả nước đã chớp lấy thời cơ \"ngàn năm có một\" khi Nhật đầu hàng Đồng minh để giành chính quyền nhanh chóng, ít đổ máu. Thắng lợi này khai sinh nước Việt Nam Dân chủ Cộng hòa, mở ra kỷ nguyên độc lập, tự do.",
+    "step2CoreAxis": {
+      "context": "Trong Chiến tranh thế giới thứ hai, nhân dân Việt Nam chịu cảnh \"một cổ hai tròng\" dưới ách thống trị của Pháp và Nhật. Đêm 9/3/1945, Nhật đảo chính Pháp. Tháng 8/1945, phát xít Nhật đầu hàng Đồng minh vô điều kiện, tạo ra \"khoảng trống quyền lực\" ở Đông Dương.",
+      "policy": "Từ Hội nghị Trung ương 8 (5/1941), Đảng đặt nhiệm vụ giải phóng dân tộc lên hàng đầu, thành lập Mặt trận Việt Minh. Tháng 8/1945, Đảng phát động Tổng khởi nghĩa giành chính quyền trước khi quân Đồng minh vào Đông Dương.",
+      "turningPoint": "Chỉ thị \"Nhật – Pháp bắn nhau và hành động của chúng ta\" (12/3/1945) mở đầu cao trào kháng Nhật; Khởi nghĩa thắng lợi ở Bắc Giang, Hải Dương, Hà Tĩnh, Quảng Nam, tiếp đến Hà Nội (19/8), Huế (23/8), Sài Gòn (25/8); Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập ngày 2/9/1945.",
+      "outcome": "Giành chính quyền trọn vẹn trên toàn quốc chỉ trong vòng 15 ngày (14/8–28/8/1945), thành lập Nhà nước Việt Nam Dân chủ Cộng hòa."
+    },
+    "step3DeepAnalysis": {
+      "capCum": {
+        "nature": "Đây là cuộc cách mạng giải phóng dân tộc mang tính chất dân tộc và dân chủ nhân dân, trong đó tính chất dân tộc là điển hình, kết hợp lực lượng chính trị của quần chúng (giữ vai trò quyết định) với lực lượng vũ trang làm nòng cốt.",
+        "leadershipArt": "Nghệ thuật chuẩn bị lực lượng lâu dài (15 năm từ khi thành lập Đảng), tiến từ khởi nghĩa từng phần lên Tổng khởi nghĩa và đặc biệt là nghệ thuật nhận định, chớp đúng thời cơ chiến lược.",
+        "significance": "Phá tan xiềng xích thực dân – phát xít, đưa nhân dân từ thân phận nô lệ lên làm chủ đất nước, đồng thời cổ vũ mạnh mẽ phong trào giải phóng dân tộc thế giới."
+      },
+      "capTinh": {
+        "deepAnalysis": "Thời cơ Cách mạng tháng Tám là \"thời cơ vàng\" tồn tại trong khoảng thời gian cực ngắn (từ khi Nhật đầu hàng Đồng minh ngày 15/8 đến trước khi quân Anh, Tưởng kéo vào Đông Dương đầu tháng 9/1945). Thành công đến từ việc kết hợp nhuần nhuyễn nhân tố chủ quan (sự chuẩn bị chu đáo của Đảng) với điều kiện khách quan thuận lợi.",
+        "contemporaryLink": "Bài học về \"thời cơ\" và \"nguy cơ\" giúp Việt Nam ngày nay chủ động nắm bắt cơ hội từ cuộc Cách mạng công nghiệp 4.0 và chuyển dịch chuỗi cung ứng toàn cầu, đồng thời kiên quyết đẩy lùi nguy cơ tụt hậu kinh tế."
+      }
+    },
+    "step4BaremTraps": {
+      "keywords": [
+        "Hội nghị Trung ương 8 (5/1941)",
+        "Mặt trận Việt Minh",
+        "Khoảng trống quyền lực",
+        "Thời cơ cách mạng chín muồi",
+        "Khởi nghĩa từng phần lên Tổng khởi nghĩa",
+        "Lực lượng chính trị kết hợp vũ trang",
+        "Tính chất dân tộc điển hình",
+        "Kỷ nguyên độc lập tự do"
+      ],
+      "traps": [
+        "Nhầm lẫn Cách mạng tháng Tám là cuộc cách mạng giải quyết triệt để nhiệm vụ ruộng đất cho nông dân — thực chất vấn đề ruộng đất chỉ được giải quyết triệt để sau này trong cải cách ruộng đất",
+        "Xem nhẹ vai trò quyết định của lực lượng chính trị quần chúng"
+      ]
+    }
+  },
+  {
+    "id": "lesson-12-4",
+    "code": "12.4",
+    "grade": "12",
+    "topicId": "topic-12-wars",
+    "topicTitle": "Cách mạng tháng Tám & Các cuộc Kháng chiến (1945–nay)",
+    "order": 10,
+    "title": "Cuộc kháng chiến chống thực dân Pháp (1945–1954)",
+    "wordCount": 644,
+    "estimatedMinutes": 6,
+    "step1Overview": "Ngay sau Cách mạng tháng Tám, nước Việt Nam Dân chủ Cộng hòa non trẻ rơi vào tình thế \"ngàn cân treo sợi tóc\" trước nạn đói, nạn dốt, khó khăn tài chính và âm mưu tái xâm lược của thực dân Pháp. Thực hiện đường lối kháng chiến toàn dân, toàn diện, trường kỳ và tự lực cánh sinh, quân dân ta từng bước làm phá sản kế hoạch của Pháp. Đỉnh cao là chiến thắng Điện Biên Phủ (1954), buộc Pháp ký Hiệp định Giơ-ne-vơ công nhận độc lập và giải phóng miền Bắc.",
+    "step2CoreAxis": {
+      "context": "Pháp núp sau quân Anh nổ súng ở Nam Bộ đêm 22 rạng 23/9/1945; miền Bắc có 20 vạn quân Tưởng. Khi khả năng hòa hoãn không còn, Pháp gửi tối hậu thư (18/12/1946).",
+      "policy": "Trước 19/12/1946 thực hiện sách lược hòa hoãn (\"Hoa – Việt thân thiện\", Hiệp định Sơ bộ 6/3/1946) để đuổi Tưởng và chuẩn bị lực lượng. Từ 19/12/1946, tiến hành kháng chiến toàn dân, toàn diện, lâu dài, dựa vào sức mình là chính và tranh thủ ủng hộ quốc tế.",
+      "turningPoint": "Cuộc chiến đấu ở các đô thị Bắc vĩ tuyến 16 (1946–1947); Chiến dịch Việt Bắc thu – đông 1947; Chiến dịch Biên giới thu – đông 1950; Chiến thắng Điện Biên Phủ (7/5/1954) và Hiệp định Giơ-ne-vơ (21/7/1954).",
+      "outcome": "Đập tan hoàn toàn kế hoạch Na-va, chấm dứt gần một thế kỷ thống trị của thực dân Pháp, giải phóng hoàn toàn miền Bắc."
+    },
+    "step3DeepAnalysis": {
+      "capCum": {
+        "nature": "Cuộc kháng chiến là sự tiếp tục sự nghiệp cách mạng dân tộc dân chủ nhân dân thông qua nhiệm vụ kép \"vừa kháng chiến, vừa kiến quốc\", xây dựng hậu phương vững chắc song song với chiến đấu.",
+        "leadershipArt": "Chuyển hóa cục diện chiến tranh qua từng chiến dịch: Việt Bắc (1947) làm phá sản \"đánh nhanh thắng nhanh\"; Biên giới (1950) khai thông biên giới Việt – Trung và giành thế chủ động trên chiến trường chính Bắc Bộ; Điện Biên Phủ (1954) chuyển phương châm từ \"đánh nhanh thắng nhanh\" sang \"đánh chắc, tiến chắc\".",
+        "significance": "Giáng đòn quyết định làm tan rã hệ thống thuộc địa của chủ nghĩa thực dân cũ trên phạm vi toàn cầu."
+      },
+      "capTinh": {
+        "deepAnalysis": "Cần làm rõ tác động hai chiều từ bàn cờ Chiến tranh lạnh: từ năm 1950, Việt Nam nhận được viện trợ từ Liên Xô, Trung Quốc, đồng thời Mỹ can thiệp sâu vào chiến tranh Đông Dương; thắng lợi quân sự tại Điện Biên Phủ là chỗ dựa quyết định để đấu tranh trên bàn đàm phán Giơ-ne-vơ.",
+        "contemporaryLink": "Sách lược \"dĩ bất biến, ứng vạn biến\" (1945–1946) và bài học xây dựng hậu phương vững mạnh là cơ sở để Việt Nam phát triển nội lực kinh tế – xã hội đi đôi với giữ vững ổn định chính trị hiện nay."
+      }
+    },
+    "step4BaremTraps": {
+      "keywords": [
+        "Tình thế ngàn cân treo sợi tóc",
+        "Vừa kháng chiến vừa kiến quốc",
+        "Toàn dân - Toàn diện - Trường kỳ - Tự lực cánh sinh",
+        "Việt Bắc 1947 (phản công lớn đầu tiên)",
+        "Biên giới 1950 (giành thế chủ động)",
+        "Đánh chắc tiến chắc",
+        "Điện Biên Phủ (7/5/1954)",
+        "Chủ nghĩa thực dân cũ"
+      ],
+      "traps": [
+        "Ghi mốc mở đầu kháng chiến chống Pháp là 1946 theo sách cũ — GDPT 2018 tính chuẩn là 1945–1954 (mở đầu tại Nam Bộ 23/9/1945)",
+        "Đánh tráo ý nghĩa của chiến dịch Việt Bắc 1947 (phản công đầu tiên) với Biên giới 1950 (giành thế chủ động)",
+        "Nhầm Pháp đại diện cho thực dân mới thay vì chủ nghĩa thực dân cũ"
+      ]
+    }
+  },
+  {
+    "id": "lesson-12-5",
+    "code": "12.5",
+    "grade": "12",
+    "topicId": "topic-12-wars",
+    "topicTitle": "Cách mạng tháng Tám & Các cuộc Kháng chiến (1945–nay)",
+    "order": 11,
+    "title": "Cuộc kháng chiến chống Mỹ, cứu nước (1954–1975)",
+    "wordCount": 610,
+    "estimatedMinutes": 6,
+    "step1Overview": "Sau Hiệp định Giơ-ne-vơ năm 1954, đất nước bị chia cắt làm hai miền: miền Bắc xây dựng chủ nghĩa xã hội, còn miền Nam bị Mỹ biến thành thuộc địa kiểu mới và căn cứ quân sự. Dân tộc Việt Nam phải tiến hành đồng thời hai nhiệm vụ chiến lược nhằm giải phóng miền Nam và bảo vệ miền Bắc. Vượt qua bốn chiến lược chiến tranh hiện đại của Mỹ, quân dân ta làm nên Đại thắng mùa Xuân 1975, thu giang sơn về một mối.",
+    "step2CoreAxis": {
+      "context": "Trong cục diện Chiến tranh lạnh, Mỹ hất cẳng Pháp, dựng chính quyền Sài Gòn và phá hoại Hiệp định Giơ-ne-vơ, chia cắt lâu dài Việt Nam.",
+      "policy": "Tiến hành đồng thời hai chiến lược cách mạng: cách mạng XHCN ở miền Bắc (vai trò quyết định nhất) và cách mạng dân tộc dân chủ nhân dân ở miền Nam (vai trò quyết định trực tiếp), kết hợp ba mũi giáp công (quân sự, chính trị, binh vận).",
+      "turningPoint": "Phong trào Đồng khởi (1959–1960); Thắng lợi Ấp Bắc (1963) đánh bại \"Chiến tranh đặc biệt\"; Tổng tiến công Mậu Thân (1968) làm phá sản \"Chiến tranh cục bộ\"; Trận \"Điện Biên Phủ trên không\" (12/1972) buộc Mỹ ký Hiệp định Pa-ri (27/1/1973); Chiến dịch Hồ Chí Minh (30/4/1975) kết thúc toàn thắng.",
+      "outcome": "Giải phóng hoàn toàn miền Nam, thống nhất đất nước, mở ra kỷ nguyên độc lập, thống nhất và đi lên chủ nghĩa xã hội."
+    },
+    "step3DeepAnalysis": {
+      "capCum": {
+        "nature": "Cuộc chiến mang tính thời đại sâu sắc khi Việt Nam trực tiếp đụng độ với siêu cường giàu mạnh nhất thế giới nhằm bảo vệ chân lý \"Không có gì quý hơn độc lập, tự do\".",
+        "leadershipArt": "Nghệ thuật \"giành thắng lợi từng bước, tiến tới giành thắng lợi hoàn toàn\" (đánh lui từng bước, đánh đổ từng bộ phận các chiến lược chiến tranh của Mỹ: Chiến tranh đơn phương, Chiến tranh đặc biệt, Chiến tranh cục bộ, Việt Nam hóa chiến tranh) kết hợp cục diện \"vừa đánh, vừa đàm\" trên mặt trận ngoại giao.",
+        "significance": "Phá sản chiến lược toàn cầu phản cách mạng của Mỹ và làm sụp đổ chủ nghĩa thực dân mới."
+      },
+      "capTinh": {
+        "deepAnalysis": "Mối quan hệ biện chứng giữa Hậu phương lớn miền Bắc và Tiền tuyến lớn miền Nam (tuyến đường Trường Sơn) là nhân tố bảo đảm sức chiến đấu bền bỉ suốt 21 năm, ngay cả khi quan hệ giữa các nước lớn có sự hòa hoãn Đông – Tây đầu thập niên 1970.",
+        "contemporaryLink": "Bài học kết hợp sức mạnh dân tộc với sức mạnh thời đại, giữ vững độc lập tự chủ trong hoạch định đường lối và phát huy vai trò hậu phương kinh tế vững chắc cho quốc phòng an ninh."
+      }
+    },
+    "step4BaremTraps": {
+      "keywords": [
+        "Thuộc địa kiểu mới",
+        "Hai chiến lược cách mạng đồng thời",
+        "Hậu phương lớn - Tiền tuyến lớn",
+        "Ba mũi giáp công",
+        "Giành thắng lợi từng bước",
+        "Vừa đánh vừa đàm",
+        "Điện Biên Phủ trên không (1972)",
+        "Chủ nghĩa thực dân mới"
+      ],
+      "traps": [
+        "Đảo ngược vai trò hai miền: miền Bắc là quyết định nhất, miền Nam là quyết định trực tiếp",
+        "Nhầm lẫn chiến thắng Ấp Bắc",
+        "thuộc \"Chiến tranh cục bộ\" (thực chất là mở đầu đánh bại \"Chiến tranh đặc biệt\"; Vạn Tường 1965 mới mở đầu đánh bại \"Chiến tranh cục bộ\")"
+      ]
+    }
+  },
+  {
+    "id": "lesson-12-6",
+    "code": "12.6",
+    "grade": "12",
+    "topicId": "topic-12-wars",
+    "topicTitle": "Cách mạng tháng Tám & Các cuộc Kháng chiến (1945–nay)",
+    "order": 12,
+    "title": "Cuộc đấu tranh bảo vệ Tổ quốc từ sau tháng 4/1975 đến nay",
+    "wordCount": 640,
+    "estimatedMinutes": 6,
+    "step1Overview": "Sau đại thắng mùa Xuân 1975, dù đất nước đã hòa bình thống nhất nhưng Việt Nam tiếp tục đối mặt với hậu quả chiến tranh nặng nề, chính sách bao vây cấm vận và các cuộc xung đột xâm phạm biên giới, biển đảo. Quân và dân ta đã kiên cường chiến đấu bảo vệ toàn vẹn lãnh thổ trên ba mặt trận: biên giới Tây Nam, biên giới phía Bắc và Biển Đông. Thắng lợi này không chỉ giữ vững chủ quyền thiêng liêng mà còn thể hiện tinh thần nghĩa vụ quốc tế cao cả.",
+    "step2CoreAxis": {
+      "context": "Tập đoàn Pôn Pốt ở Campuchia xâm phạm biên giới Tây Nam và tàn sát dân thường (1975–1978); quan hệ Việt – Trung căng thẳng dẫn tới cuộc tấn công toàn tuyến biên giới phía Bắc (17/2/1979); các hoạt động xâm phạm chủ quyền diễn ra trên Biển Đông.",
+      "policy": "Thực hiện quyền tự vệ chính đáng bảo vệ từng tấc đất Tổ quốc, giúp đỡ nhân dân Campuchia thoát họa diệt chủng và kiên trì giải quyết tranh chấp Biển Đông bằng biện pháp hòa bình.",
+      "turningPoint": "Quân tình nguyện Việt Nam phối hợp giải phóng Phnôm Pênh (07/01/1979); Quân dân 6 tỉnh biên giới phía Bắc đẩy lùi 60 vạn quân đối phương (02–03/1979) và giữ vững mặt trận Vị Xuyên đến 1989; Hải quân Việt Nam anh dũng bảo vệ Gạc Ma, Cô Lin, Len Đao (14/03/1988).",
+      "outcome": "Bảo vệ vững chắc độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ trên đất liền và hải đảo."
+    },
+    "step3DeepAnalysis": {
+      "capCum": {
+        "nature": "Đây là cuộc đấu tranh chính nghĩa nhằm bảo vệ thành quả độc lập dân tộc trong điều kiện đất nước vừa bước ra khỏi chiến tranh và bị cô lập quốc tế.",
+        "leadershipArt": "Phát huy sức mạnh chiến tranh nhân dân ở các tỉnh biên giới, kết hợp phòng thủ kiên quyết với thực thi chủ quyền liên tục về mặt pháp lý trên biển (Tuyên bố lãnh hải 1977, phê chuẩn UNCLOS 1982).",
+        "significance": "Cứu nhân dân Campuchia khỏi thảm họa diệt chủng, khẳng định ý chí bất khuất bảo vệ chủ quyền và để lại bài học kết hợp sức mạnh quân sự với ngoại giao pháp lý."
+      },
+      "capTinh": {
+        "deepAnalysis": "Xâu chuỗi các bài học lịch sử xuyên suốt từ năm 1945 đến nay: (1) Nắm vững ngọn cờ độc lập dân tộc và chủ nghĩa xã hội; (2) Phát huy khối đại đoàn kết toàn dân; (3) Kết hợp sức mạnh dân tộc với sức mạnh thời đại; (4) Nghệ thuật quân sự sáng tạo và giữ vững thế chủ động chiến lược.",
+        "contemporaryLink": "Trong bối cảnh an ninh phi truyền thống và biến động địa – chính trị phức tạp, chiến lược bảo vệ Tổ quốc hiện nay nhấn mạnh giữ vững môi trường hòa bình, hiện đại hóa lực lượng vũ trang và giải quyết mọi bất đồng trên cơ sở luật pháp quốc tế."
+      }
+    },
+    "step4BaremTraps": {
+      "keywords": [
+        "Quyền tự vệ chính đáng",
+        "Biên giới Tây Nam (7/1/1979)",
+        "Nghĩa vụ quốc tế cao cả",
+        "Biên giới phía Bắc (17/2/1979)",
+        "Mặt trận Vị Xuyên",
+        "Chủ quyền Biển Đông",
+        "Gạc Ma - Cô Lin - Len Đao (14/3/1988)",
+        "Chiến tranh nhân dân"
+      ],
+      "traps": [
+        "Xem nhẹ ý nghĩa quốc tế của cuộc chiến đấu biên giới Tây Nam đối với sự hồi sinh của nhân dân Campuchia",
+        "Nhầm lẫn phạm vi chiến sự biên giới phía Bắc chỉ diễn ra trong một tháng (thực chất xung đột lấn chiếm kéo dài từ 1979 đến 1989)"
+      ]
+    }
+  },
+  {
+    "id": "lesson-12-7",
+    "code": "12.7",
+    "grade": "12",
+    "topicId": "topic-12-modern",
+    "topicTitle": "Đổi mới 1986, Đối ngoại & Hồ Chí Minh",
+    "order": 13,
+    "title": "Công cuộc Đổi mới ở Việt Nam từ năm 1986 đến nay",
+    "wordCount": 626,
+    "estimatedMinutes": 6,
+    "step1Overview": "Trước tình trạng khủng hoảng kinh tế – xã hội trầm trọng kéo dài của cơ chế tập trung bao cấp và tác động từ sự chuyển biến của thế giới, Đại hội VI của Đảng (12/1986) đã khởi xướng công cuộc Đổi mới toàn diện. Đường lối Đổi mới chuyển nền kinh tế sang cơ chế thị trường định hướng xã hội chủ nghĩa và mở rộng hội nhập quốc tế. Sau gần 40 năm, Việt Nam đã thoát khỏi khủng hoảng, trở thành nền kinh tế năng động với vị thế quốc tế không ngừng được nâng cao.",
+    "step2CoreAxis": {
+      "context": "Trong nước lâm vào khủng hoảng kinh tế – xã hội, lạm phát phi mã, sản xuất đình đốn và bị bao vây cấm vận; bên ngoài cách mạng khoa học – công nghệ bùng nổ và hệ thống XHCN bắt đầu khủng hoảng.",
+      "policy": "Đổi mới toàn diện và đồng bộ, lấy đổi mới kinh tế làm trọng tâm, từng bước đổi mới chính trị vững chắc; chuyển từ kinh tế bao cấp sang kinh tế hàng hóa nhiều thành phần, kinh tế thị trường định hướng XHCN; đối ngoại rộng mở.",
+      "turningPoint": "Chia đúng 3 giai đoạn theo GDPT 2018: 1986–1995 (khởi đầu Đổi mới tại Đại hội VI 12/1986, Khoán 10 năm 1988 giúp xuất khẩu gạo, phá thế bao vây cấm vận); 1996–2006 (đẩy mạnh công nghiệp hóa, hiện đại hóa); 2006–nay (gia nhập WTO 2007, tham gia các FTA thế hệ mới và chuyển đổi số).",
+      "outcome": "Đưa đất nước thoát khỏi khủng hoảng (1996), đạt tăng trưởng kinh tế cao, nâng cao đời sống nhân dân và mở rộng quan hệ đối ngoại."
+    },
+    "step3DeepAnalysis": {
+      "capCum": {
+        "nature": "Đổi mới không phải là từ bỏ mục tiêu chủ nghĩa xã hội mà là đổi mới tư duy lý luận, tìm kiếm hình thức và bước đi phù hợp để giải phóng sức sản xuất của xã hội.",
+        "leadershipArt": "Kiên trì nguyên tắc \"nhìn thẳng vào sự thật, đánh giá đúng sự thật, nói rõ sự thật\", kết hợp nhuần nhuyễn nội lực trong nước với ngoại lực từ hội nhập quốc tế.",
+        "significance": "Chứng minh tính đúng đắn của con đường phát triển phù hợp quy luật khách quan và thực tiễn Việt Nam."
+      },
+      "capTinh": {
+        "deepAnalysis": "Cần làm rõ mối quan hệ giữa đổi mới kinh tế và đổi mới chính trị: kinh tế đi trước để tạo nền tảng vật chất, còn chính trị đổi mới từng bước vững chắc nhằm xây dựng Nhà nước pháp quyền XHCN, giữ vững ổn định xã hội làm điều kiện tiên quyết cho phát triển.",
+        "contemporaryLink": "Giai đoạn Đổi mới hiện đại bước vào kỷ nguyên đột phá công nghệ và đổi mới sáng tạo theo Nghị quyết 57-NQ/TW (22/12/2024) và Nghị quyết Đại hội XIV (1/2026) nhằm hướng tới mục tiêu kinh tế số đạt tối thiểu 30% GDP vào năm 2030 và trở thành nước phát triển thu nhập cao vào năm 2045."
+      }
+    },
+    "step4BaremTraps": {
+      "keywords": [
+        "Đại hội VI (12/1986)",
+        "Đổi mới toàn diện đồng bộ",
+        "Đổi mới kinh tế làm trọng tâm",
+        "Kinh tế thị trường định hướng XHCN",
+        "Giải phóng sức sản xuất",
+        "Công nghiệp hóa - Hiện đại hóa",
+        "Nghị quyết 57-NQ/TW (2024)",
+        "Lấy dân làm gốc"
+      ],
+      "traps": [
+        "Viết sai rằng Việt Nam \"chỉ đổi mới kinh tế, không đổi mới chính trị\"",
+        "Nhầm lẫn giai đoạn Đổi mới theo sách cũ thay vì 3 giai đoạn chuẩn (1986–1995, 1996–2006, 2006–nay)"
+      ]
+    }
+  },
+  {
+    "id": "lesson-12-8",
+    "code": "12.8",
+    "grade": "12",
+    "topicId": "topic-12-modern",
+    "topicTitle": "Đổi mới 1986, Đối ngoại & Hồ Chí Minh",
+    "order": 14,
+    "title": "Lịch sử đối ngoại Việt Nam thời cận - hiện đại và Tiến trình hội nhập quốc tế",
+    "wordCount": 661,
+    "estimatedMinutes": 6,
+    "step1Overview": "Từ những hoạt động tìm đường cứu nước đơn độc của các sĩ phu yêu nước và Nguyễn Ái Quốc đầu thế kỷ XX, đối ngoại Việt Nam đã trưởng thành thành mặt trận chiến lược phối hợp chặt chẽ với chiến trường trong hai cuộc kháng chiến. Bước vào thời kỳ Đổi mới, Việt Nam phá vỡ thế cô lập bằng đường lối đa phương hóa, đa dạng hóa để hội nhập sâu rộng vào nền kinh tế và thể chế toàn cầu. Đến giai đoạn 2025–2026, mạng lưới đối ngoại Việt Nam đã vươn tới vị thế rộng mở chưa từng có.",
+    "step2CoreAxis": {
+      "context": "Đầu thế kỷ XX, Việt Nam mất nước; từ 1945–1975 phải chống ngoại xâm; sau 1975 bị bao vây cấm vận và đối mặt xu thế toàn cầu hóa mạnh mẽ từ thập niên 1980.",
+      "policy": "Vận hành đồng bộ ba trụ cột: đối ngoại Đảng, ngoại giao Nhà nước và đối ngoại nhân dân; kiên định nguyên tắc độc lập, tự chủ, chuyển từ sách lược \"thêm bạn bớt thù\" sang phương châm \"đa phương hóa, đa dạng hóa\" và chủ động hội nhập quốc tế.",
+      "turningPoint": "Hoạt động của Phan Bội Châu (Đông Du 1905), Phan Châu Trinh tại Pháp (1911) và Nguyễn Ái Quốc (1911–1930); Hiệp định Sơ bộ (1946), thiết lập quan hệ với Trung Quốc – Liên Xô (1950), Hiệp định Giơ-ne-vơ (1954), Hiệp định Pa-ri (1973); Gia nhập LHQ (1977), ASEAN (1995), bình thường hóa với Mỹ (1995), gia nhập WTO (2007), ký CPTPP (2018), EVFTA.",
+      "outcome": "Phá bỏ hoàn toàn cấm vận, mở rộng thị trường xuất khẩu, thu hút vốn FDI và nâng cao vị thế quốc gia."
+    },
+    "step3DeepAnalysis": {
+      "capCum": {
+        "nature": "Đối ngoại luôn gắn chặt với thực lực bên trong và chiến trường: trong chiến tranh là cục diện \"vừa đánh, vừa đàm\", trong hòa bình là kết hợp nội lực dân tộc với ngoại lực thời đại.",
+        "leadershipArt": "Trường phái ngoại giao \"Dĩ bất biến, ứng vạn biến\" — kiên định nguyên tắc tối cao về độc lập, chủ quyền, lợi ích quốc gia nhưng cực kỳ mềm dẻo, linh hoạt về sách lược.",
+        "significance": "Góp phần tạo lập và giữ vững môi trường hòa bình, bảo vệ Tổ quốc từ sớm, từ xa bằng biện pháp hòa bình."
+      },
+      "capTinh": {
+        "deepAnalysis": "Cần phân tích tác động hai mặt của hội nhập quốc tế: bên cạnh cơ hội tiếp thu công nghệ, cải cách thể chế và tăng trưởng, Việt Nam đối mặt áp lực cạnh tranh gay gắt, nguy cơ xói mòn bản sắc văn hóa, phụ thuộc thị trường và thách thức an ninh phi truyền thống.",
+        "contemporaryLink": "Cập nhật thành tựu đối ngoại nổi bật đến 2025–2026: Việt Nam đã thiết lập quan hệ ngoại giao với 195 quốc gia (bao gồm toàn bộ 193/193 nước thành viên Liên hợp quốc) và xây dựng mạng lưới 16 Đối tác Chiến lược Toàn diện (hoàn tất toàn bộ 5 nước Ủy viên thường trực Hội đồng Bảo an LHQ và EU)."
+      }
+    },
+    "step4BaremTraps": {
+      "keywords": [
+        "Ba trụ cột đối ngoại",
+        "Độc lập tự chủ",
+        "Vừa đánh vừa đàm",
+        "Dĩ bất biến ứng vạn biến",
+        "Đa phương hóa - Đa dạng hóa",
+        "Chủ động tích cực hội nhập quốc tế",
+        "195 quốc gia - 16 Đối tác Chiến lược Toàn diện",
+        "Cơ hội và Thách thức"
+      ],
+      "traps": [
+        "Tách rời mặt trận ngoại giao khỏi thắng lợi quân sự trên chiến trường khi phân tích Hiệp định Giơ-ne-vơ và Pa-ri",
+        "Chỉ liệt kê lợi ích khi hỏi về hội nhập mà bỏ sót các thách thức về văn hóa, cạnh tranh và an ninh mạng"
+      ]
+    }
+  },
+  {
+    "id": "lesson-12-9",
+    "code": "12.9",
+    "grade": "12",
+    "topicId": "topic-12-modern",
+    "topicTitle": "Đổi mới 1986, Đối ngoại & Hồ Chí Minh",
+    "order": 15,
+    "title": "Hồ Chí Minh trong lịch sử Việt Nam",
+    "wordCount": 646,
+    "estimatedMinutes": 6,
+    "step1Overview": "Cuộc đời và sự nghiệp của Chủ tịch Hồ Chí Minh (1890–1969) gắn liền với những bước ngoặt vĩ đại nhất của dân tộc Việt Nam trong thế kỷ XX. Người đã tìm ra con đường cứu nước đúng đắn, sáng lập Đảng Cộng sản Việt Nam, lãnh đạo Cách mạng tháng Tám thành công và hai cuộc kháng chiến trường kỳ. Năm 1987, UNESCO đã tôn vinh Người là \"Anh hùng giải phóng dân tộc, Nhà văn hóa kiệt xuất của Việt Nam\".",
+    "step2CoreAxis": {
+      "context": "Cuối thế kỷ XIX – đầu XX, các phong trào cứu nước theo hệ tư tưởng phong kiến và dân chủ tư sản đều thất bại, cách mạng Việt Nam lâm vào khủng hoảng sâu sắc về đường lối và giai cấp lãnh đạo.",
+      "policy": "Tìm đường cứu nước ở phương Tây, tiếp thu chủ nghĩa Mác – Lê-nin và truyền bá vào phong trào công nhân – yêu nước Việt Nam để thành lập chính đảng cách mạng.",
+      "turningPoint": "Rời bến Nhà Rồng (05/06/1911); Gửi Bản Yêu sách của nhân dân An Nam (1919); Đọc Luận cương của Lê-nin (7/1920) tìm ra con đường cách mạng vô sản; Lập Hội Việt Nam Cách mạng Thanh niên (1925); Hợp nhất lập Đảng Cộng sản Việt Nam và soạn Cương lĩnh chính trị đầu tiên (1930); Lập Mặt trận Việt Minh (1941) và đọc Tuyên ngôn Độc lập (2/9/1945).",
+      "outcome": "Giải quyết triệt để cuộc khủng hoảng đường lối cứu nước, đưa dân tộc bước vào kỷ nguyên độc lập, tự do và chủ nghĩa xã hội."
+    },
+    "step3DeepAnalysis": {
+      "capCum": {
+        "nature": "Giá trị cốt lõi trong tư tưởng Hồ Chí Minh là sự vận dụng sáng tạo chủ nghĩa Mác – Lê-nin vào điều kiện một nước thuộc địa nửa phong kiến: đặt nhiệm vụ giải phóng dân tộc lên hàng đầu và coi trọng khối đại đoàn kết toàn dân.",
+        "leadershipArt": "Luôn chuẩn bị chu đáo về tư tưởng, chính trị và tổ chức (từ Thanh niên 1925 đến Đảng 1930, Việt Minh 1941), biết kết hợp sức mạnh dân tộc với sức mạnh thời đại.",
+        "significance": "Là ngọn đuốc soi đường cho mọi thắng lợi của cách mạng Việt Nam và để lại di sản tinh thần vô giá về đạo đức, phong cách sống khiêm tốn, nhân văn."
+      },
+      "capTinh": {
+        "deepAnalysis": "Cần làm rõ sự phát triển tư duy nhân quyền trong Tuyên ngôn Độc lập (1945): từ quyền con người cá nhân (trong Tuyên ngôn Mỹ 1776 và Pháp 1789), Hồ Chí Minh đã nâng tầm thành quyền bình đẳng và quyền tự quyết của tất cả các dân tộc trên thế giới.",
+        "contemporaryLink": "Học tập và làm theo tư tưởng, đạo đức, phong cách Hồ Chí Minh gắn với tinh thần tự lực tự cường, đổi mới sáng tạo và xây dựng khối đại đoàn kết dân tộc trong sự nghiệp công nghiệp hóa, hiện đại hóa hiện nay."
+      }
+    },
+    "step4BaremTraps": {
+      "keywords": [
+        "Khủng hoảng đường lối cứu nước",
+        "Con đường cách mạng vô sản",
+        "Luận cương về vấn đề dân tộc và thuộc địa",
+        "Cương lĩnh chính trị đầu tiên",
+        "Mặt trận Việt Minh",
+        "Nâng tầm quyền con người lên quyền dân tộc",
+        "Anh hùng giải phóng dân tộc",
+        "Nhà văn hóa kiệt xuất (UNESCO 1987)"
+      ],
+      "traps": [
+        "Nhầm mốc tìm thấy con đường cứu nước (7/1920 khi đọc Luận cương Lê-nin) với mốc tham gia sáng lập Đảng Cộng sản Pháp (12/1920)",
+        "Quên khía cạnh \"Nhà văn hóa kiệt xuất\" khi chỉ phân tích vai trò chính trị – quân sự của Người"
+      ]
+    }
+  },
+  {
+    "id": "lesson-10-1",
+    "code": "10.1",
+    "grade": "10",
+    "topicId": "topic-10-vn",
+    "topicTitle": "Văn minh Đại Việt & Cộng đồng các Dân tộc",
+    "order": 16,
+    "title": "Văn minh Đại Việt (Và nền tảng Văn minh Cổ trên đất nước Việt Nam)",
+    "wordCount": 665,
+    "estimatedMinutes": 6,
+    "step1Overview": "Trên nền tảng văn minh Văn Lang – Âu Lạc (biểu tượng trống đồng Đông Sơn) cùng văn minh Chăm-pa và Phù Nam, Văn minh Đại Việt phát triển rực rỡ suốt gần một thiên niên kỷ độc lập từ thế kỷ X đến giữa thế kỷ XIX. Nền văn minh này kết hợp hài hòa giữa nông nghiệp lúa nước làng xã với thể chế nhà nước tập quyền, giáo dục khoa cử và tiếp biến văn hóa ngoại lai. Đây chính là cốt lõi tạo nên bản sắc văn hóa Việt Nam trường tồn.",
+    "step2CoreAxis": {
+      "context": "Sau chiến thắng Bạch Đằng năm 938 chấm dứt hơn 1000 năm Bắc thuộc, các triều đại Ngô, Đinh, Tiền Lê, Lý, Trần, Hồ, Lê sơ, Mạc, Tây Sơn, Nguyễn đứng trước yêu cầu củng cố chủ quyền và khôi phục văn hóa bản địa.",
+      "policy": "Kế thừa tinh hoa Văn Lang – Âu Lạc, giữ vững độc lập tự chủ và tiếp thu có chọn lọc thành tựu từ Trung Quốc, Ấn Độ và phương Tây.",
+      "turningPoint": "Định hình thế kỷ X (Ngô – Đinh – Tiền Lê); Phát triển rực rỡ thế kỷ XI–XV (Lý – Trần – Hồ với đặc trưng \"Tam giáo đồng tồn\", Lê sơ với Nho giáo độc tôn và dựng bia Tiến sĩ Văn Miếu); Mở rộng thế kỷ XVI–XIX (giao thương Vân Đồn, Phố Hiến, Hội An, sáng tạo chữ Nôm và chữ Quốc ngữ).",
+      "outcome": "Tạo dựng hệ thống di sản đồ sộ về chính trị – pháp luật (Hình thư, Luật Hồng Đức), kinh tế nông nghiệp – thương nghiệp, giáo dục khoa cử và văn học yêu nước (Nam quốc sơn hà, Bình Ngô đại cáo)."
+    },
+    "step3DeepAnalysis": {
+      "capCum": {
+        "nature": "Văn minh Đại Việt mang ba đặc trưng bao trùm: tính dân tộc sâu sắc, tính kế thừa liên tục từ văn minh sông Hồng và tính tiếp biến văn hóa (hòa nhập yếu tố ngoại lai mà không bị đồng hóa).",
+        "leadershipArt": "Các triều đại biết dung hợp tín ngưỡng bản địa (thờ tổ tiên, Thành hoàng) với Tam giáo (Nho – Phật – Đạo) để ổn định xã hội và huy động sức dân khi có ngoại xâm.",
+        "significance": "Là chứng tích cho sức sống bền bỉ, trí tuệ sáng tạo của dân tộc và là bệ đỡ tinh thần giúp bảo vệ vững chắc chủ quyền lãnh thổ."
+      },
+      "capTinh": {
+        "deepAnalysis": "Cần đặt Văn minh Đại Việt trong mối quan hệ với sử học và bảo tồn di sản văn hóa (vật thể và phi vật thể được UNESCO ghi danh): sử học cung cấp tri thức xác thực để trùng tu nguyên gốc di tích, còn du lịch tạo nguồn lực kinh tế tái đầu tư cho bảo tồn di sản.",
+        "contemporaryLink": "Thực hiện tinh thần \"Văn hóa là hồn cốt của dân tộc, văn hóa còn thì dân tộc còn\", thế hệ trẻ cần chủ động số hóa di sản, \"hòa nhập nhưng không hòa tan\" trước làn sóng toàn cầu hóa."
+      }
+    },
+    "step4BaremTraps": {
+      "keywords": [
+        "Nền độc lập tự chủ (cơ sở quyết định)",
+        "Kế thừa Văn Lang - Âu Lạc",
+        "Tam giáo đồng tồn",
+        "Nho giáo độc tôn",
+        "Tiếp biến văn hóa",
+        "Tư tưởng thân dân",
+        "Bia Tiến sĩ Văn Miếu",
+        "Hòa nhập không hòa tan"
+      ],
+      "traps": [
+        "Nhầm lẫn yếu tố tiếp thu văn hóa Trung Hoa là cơ sở quan trọng nhất — thực chất nền độc lập, tự chủ mới là cơ sở giữ vai trò quyết định",
+        "Nhầm lẫn đặc điểm kinh tế thương mại biển của Chăm-pa và Phù Nam (cảng thị Óc Eo) với kinh tế nông nghiệp lúa nước chủ đạo của Văn Lang – Âu Lạc"
+      ]
+    }
+  },
+  {
+    "id": "lesson-10-2",
+    "code": "10.2",
+    "grade": "10",
+    "topicId": "topic-10-vn",
+    "topicTitle": "Văn minh Đại Việt & Cộng đồng các Dân tộc",
+    "order": 17,
+    "title": "Cộng đồng các dân tộc Việt Nam và Truyền thống đại đoàn kết",
+    "wordCount": 590,
+    "estimatedMinutes": 5,
+    "step1Overview": "Việt Nam là ngôi nhà chung của 54 dân tộc anh em phân bố từ vùng núi phía Bắc, Trường Sơn – Tây Nguyên đến đồng bằng và ven biển. Tuy đa dạng về dân số, 5 ngữ hệ và đời sống văn hóa, các dân tộc có đặc điểm cư trú xen kẽ và gắn bó mật thiết trong quá trình trị thủy, chống ngoại xâm. Chính sách dân tộc nhất quán của Nhà nước cùng truyền thống đại đoàn kết là sức mạnh nội sinh giúp dân tộc vượt qua mọi thử thách lịch sử.",
+    "step2CoreAxis": {
+      "context": "Địa hình đa dạng và vị trí giao thoa Đông Nam Á cùng yêu cầu thường xuyên chống thiên tai, ngoại xâm đã thúc đẩy sự liên kết giữa các tộc người trên lãnh thổ Việt Nam.",
+      "policy": "Thực hiện nhất quán chính sách dân tộc theo nguyên tắc: \"Bình đẳng, đoàn kết, tôn trọng, giúp đỡ nhau cùng phát triển\".",
+      "turningPoint": "Từ cộng đồng xóm làng thời Văn Lang – Âu Lạc, qua 1000 năm đấu tranh chống Bắc thuộc, hội nghị Diên Hồng thời Trần, đến năm 1930 khi Đảng Cộng sản Việt Nam ra đời đã nâng truyền thống đại đoàn kết thành chiến lược cách mạng (Mặt trận Việt Minh 1941).",
+      "outcome": "Xây dựng khối đại đoàn kết 54 dân tộc bền vững (dân tộc Kinh chiếm khoảng 85,3%, các dân tộc thiểu số chiếm 14,7% thuộc 5 ngữ hệ: Nam Á, Nam Đảo, H'mông – Dao, Thái – Ka-đai, Hán – Tạng)."
+    },
+    "step3DeepAnalysis": {
+      "capCum": {
+        "nature": "Văn hóa cộng đồng các dân tộc Việt Nam mang đặc trưng \"thống nhất trong đa dạng\", thể hiện qua hình thức cư trú xen kẽ và các đơn vị tự quản cơ sở (làng, bản/chiềng/chạ, buôn, phum/sóc).",
+        "leadershipArt": "Đảng và Nhà nước ưu tiên đầu tư cơ sở hạ tầng, giáo dục, y tế vùng miền núi, đồng thời bảo tồn lễ hội, tiếng nói và chữ viết truyền thống của từng dân tộc.",
+        "significance": "Là bức tường thành vững chắc đánh bại mọi âm mưu chia rẽ dân tộc của các thế lực thù địch và tạo động lực phát triển bền vững."
+      },
+      "capTinh": {
+        "deepAnalysis": "Đại đoàn kết dân tộc không chỉ dừng ở 54 dân tộc trong nước mà còn mở rộng ra cộng đồng người Việt Nam ở nước ngoài như một bộ phận máu thịt của dân tộc.",
+        "contemporaryLink": "Trước thách thức biến đổi khí hậu và âm mưu kích động chia rẽ trên không gian mạng, việc giữ vững bình đẳng cơ hội phát triển kinh tế – chuyển đổi số cho vùng đồng bào dân tộc thiểu số là nhiệm vụ chiến lược hàng đầu."
+      }
+    },
+    "step4BaremTraps": {
+      "keywords": [
+        "Cộng đồng 54 dân tộc",
+        "Cư trú xen kẽ",
+        "5 ngữ hệ chính",
+        "Làng - Bản - Buôn - Phum/Sóc",
+        "Thống nhất trong đa dạng",
+        "Bình đẳng - Đoàn kết - Tôn trọng - Giúp đỡ",
+        "Sức mạnh nội sinh"
+      ],
+      "traps": [
+        "Nhầm lẫn các dân tộc cư trú tách biệt hoàn toàn theo từng tỉnh — thực chất đặc điểm nổi bật là cư trú xen kẽ",
+        "Xếp nhầm tiếng Việt vào ngữ hệ Hán – Tạng (tiếng Việt thuộc nhóm Việt – Mường trong ngữ hệ Nam Á)"
+      ]
+    }
+  },
+  {
+    "id": "lesson-10-3",
+    "code": "10.3",
+    "grade": "10",
+    "topicId": "topic-10-adv",
+    "topicTitle": "Cách mạng Công nghiệp & Chuyên đề Nâng cao",
+    "order": 18,
+    "title": "Các cuộc Cách mạng công nghiệp trong lịch sử",
+    "wordCount": 596,
+    "estimatedMinutes": 5,
+    "step1Overview": "Từ nửa sau thế kỷ XVIII đến nay, nhân loại đã trải qua bốn cuộc Cách mạng công nghiệp, chuyển đổi phương thức sản xuất từ thủ công sang cơ khí hóa, điện khí hóa, tự động hóa và kỷ nguyên số 4.0. Mỗi cuộc cách mạng đều tạo ra bước nhảy vọt về năng suất lao động nhưng đồng thời đặt ra nhiều thách thức về việc làm, khoảng cách giàu nghèo và môi trường. Việc nắm bắt Cách mạng công nghiệp 4.0 là chìa khóa giúp các quốc gia đang phát triển bứt phá.",
+    "step2CoreAxis": {
+      "context": "Nhu cầu mở rộng sản xuất, tăng năng suất lao động và tối ưu hóa nguồn lực trong nền kinh tế thị trường toàn cầu.",
+      "policy": "Ứng dụng các phát minh khoa học – kỹ thuật đột phá vào sản xuất công nghiệp, giao thông vận tải và quản trị xã hội.",
+      "turningPoint": "CMCN lần 1 (nửa sau XVIII, máy hơi nước, cơ khí hóa); CMCN lần 2 (nửa sau XIX, động cơ điện, động cơ đốt trong, dây chuyền sản xuất); CMCN lần 3 (nửa sau XX, máy tính điện tử, Internet, tự động hóa); CMCN lần 4 (đầu XXI, hội tụ Trí tuệ nhân tạo AI, IoT, Dữ liệu lớn Big Data, in 3D, công nghệ sinh học).",
+      "outcome": "Đưa nhân loại từ nền văn minh nông nghiệp sang văn minh công nghiệp, văn minh thông tin và kinh tế tri thức."
+    },
+    "step3DeepAnalysis": {
+      "capCum": {
+        "nature": "Khoa học – công nghệ trực tiếp trở thành lực lượng sản xuất hàng đầu, làm thay đổi cấu trúc giai cấp xã hội và rút ngắn khoảng cách phát triển giữa các quốc gia nếu biết đón đầu.",
+        "leadershipArt": "CMCN 4.0 mang tính liên ngành cao, kết nối ba trụ cột Kỹ thuật số – Vật lý – Sinh học để tạo ra các nhà máy thông minh và thương mại điện tử toàn cầu.",
+        "significance": "Giải phóng sức lao động nặng nhọc cho con người, nâng cao chất lượng cuộc sống và thúc đẩy toàn cầu hóa."
+      },
+      "capTinh": {
+        "deepAnalysis": "Cần phân tích tác động hai mặt của CMCN 4.0: song hành với tăng trưởng năng suất là nguy cơ thất nghiệp đối với lao động phổ thông, nới rộng khoảng cách giàu nghèo, rủi ro an ninh mạng, bảo mật dữ liệu và nguy cơ \"lai căng\" văn hóa.",
+        "contemporaryLink": "Việt Nam cụ thể hóa chiến lược đón đầu CMCN 4.0 qua Nghị quyết 57-NQ/TW (22/12/2024), tập trung làm chủ công nghệ chiến lược (AI, bán dẫn, 5G) để kinh tế số đạt 30% GDP vào năm 2030 và tháo gỡ điểm nghẽn thương mại hóa nghiên cứu khoa học tại doanh nghiệp."
+      }
+    },
+    "step4BaremTraps": {
+      "keywords": [
+        "Cơ khí hóa (lần 1)",
+        "Điện khí hóa (lần 2)",
+        "Tự động hóa - Văn minh thông tin (lần 3)",
+        "AI - IoT - Dữ liệu lớn (lần 4)",
+        "Lực lượng sản xuất trực tiếp",
+        "Kinh tế tri thức - Kinh tế số",
+        "Tác động hai mặt",
+        "An ninh mạng và Thất nghiệp"
+      ],
+      "traps": [
+        "Nhầm lẫn thành tựu máy tính điện tử và Internet (của CMCN lần 3) sang CMCN lần 4 (nền tảng kết nối vạn vật và AI)",
+        "Chỉ nêu mặt tích cực mà quên phân tích các thách thức xã hội và an ninh phi truyền thống"
+      ]
+    }
+  },
+  {
+    "id": "lesson-nc",
+    "code": "NC",
+    "grade": "10",
+    "topicId": "topic-10-adv",
+    "topicTitle": "Cách mạng Công nghiệp & Chuyên đề Nâng cao",
+    "order": 19,
+    "title": "Nhà nước, Pháp luật và Danh nhân trong lịch sử Việt Nam",
+    "wordCount": 595,
+    "estimatedMinutes": 5,
+    "step1Overview": "Chuyên đề học tập nâng cao tập trung vào hai trụ cột quản trị và trí tuệ của dân tộc: sự tiến hóa của mô hình Nhà nước – Pháp luật từ sơ khai đến Nhà nước pháp quyền xã hội chủ nghĩa, cùng những đóng góp của các danh nhân kiệt xuất. Qua các bộ luật kinh điển (Hình thư, Luật Hồng Đức, Hoàng Việt luật lệ, Hiến pháp 1946–2013) và tấm gương các danh nhân quân sự, văn hóa, khoa học, người học rút ra triết lý \"Hiền tài là nguyên khí quốc gia\".",
+    "step2CoreAxis": {
+      "context": "Yêu cầu tổ chức quản lý xã hội, trị thủy nông nghiệp và tiến hành chiến tranh bảo vệ Tổ quốc qua hàng ngàn năm.",
+      "policy": "Hoàn thiện bộ máy nhà nước và ban hành pháp luật thành văn để giữ vững kỷ cương, đồng thời trọng dụng nhân tài trên mọi lĩnh vực.",
+      "turningPoint": "Bộ luật Hình thư thời Lý (1042); Quốc triều hình luật (Luật Hồng Đức) thời Lê sơ (722 điều); Hoàng Việt luật lệ thời Nguyễn (398 điều); các bản Hiến pháp (1946, 1959, 1980, 1992, 2013). Hệ thống danh nhân tiêu biểu: Trần Hưng Đạo, Nguyễn Trãi, Quang Trung, Chu Văn An (Thất trảm sớ), Tuệ Tĩnh, Hải Thượng Lãn Ông, Lê Quý Đôn, Phan Huy Chú.",
+      "outcome": "Hình thành truyền thống quản trị quốc gia kết hợp giữa pháp trị nghiêm minh với tư tưởng nhân văn, thân dân."
+    },
+    "step3DeepAnalysis": {
+      "capCum": {
+        "nature": "Nhà nước phong kiến Việt Nam tiến hóa từ mô hình quân chủ tập quyền thân dân (Lý – Trần) lên quân chủ chuyên chế tập quyền (Lê sơ, Nguyễn), sau năm 1945 chuyển hẳn sang Nhà nước pháp quyền XHCN của dân, do dân, vì dân.",
+        "leadershipArt": "Luật Hồng Đức đạt đỉnh cao lập pháp phong kiến nhờ tính dân tộc sâu sắc (bảo vệ quyền lợi phụ nữ, hôn nhân gia đình và người yếu thế), khác biệt với tính hà khắc thuần túy của Hoàng Việt luật lệ.",
+        "significance": "Hun đúc truyền thống tôn sư trọng đạo, tinh thần trách nhiệm của trí thức (tấm gương Chu Văn An) và nguyên tắc thượng tôn pháp luật."
+      },
+      "capTinh": {
+        "deepAnalysis": "Sự kế thừa tinh hoa lập pháp truyền thống (tư tưởng thân dân, bảo vệ công bằng xã hội trong Luật Hồng Đức) đóng vai trò nền tảng văn hóa – pháp lý cho công cuộc hoàn thiện Nhà nước pháp quyền XHCN và cải cách tư pháp hiện nay.",
+        "contemporaryLink": "Quán triệt quan điểm \"Hiền tài là nguyên khí quốc gia\", bồi dưỡng nhân lực chất lượng cao và thực hành liêm chính công vụ trong bộ máy hành chính nhà nước hiện đại."
+      }
+    },
+    "step4BaremTraps": {
+      "keywords": [
+        "Quân chủ tập quyền thân dân",
+        "Quân chủ chuyên chế tập quyền",
+        "Hình thư (1042)",
+        "Quốc triều hình luật (Luật Hồng Đức)",
+        "Hoàng Việt luật lệ",
+        "Hiến pháp 1946",
+        "Nhà nước pháp quyền XHCN",
+        "Hiền tài là nguyên khí quốc gia"
+      ],
+      "traps": [
+        "Nhầm bộ luật thành văn đầu tiên của Việt Nam là Luật Hồng Đức (thực chất là Hình thư thời Lý năm 1042)",
+        "Đánh đồng tính chất nhân văn dân tộc của Luật Hồng Đức với tính bảo vệ chuyên chế nghiêm ngặt của Hoàng Việt luật lệ"
+      ]
+    }
+  }
+]

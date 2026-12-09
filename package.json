@@ -1,5 +1,5 @@
 {
-  "name": "core-hub",
+  "name": "history-lab",
   "private": true,
   "version": "1.0.0",
   "type": "module",
@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "parse-data": "node scripts/parseHistoryData.mjs"
   },
   "dependencies": {
     "highlight.js": "^11.12.0",

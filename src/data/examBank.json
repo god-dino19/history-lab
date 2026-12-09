@@ -1,0 +1,946 @@
+[
+  {
+    "id": "exam-1",
+    "number": 1,
+    "level": "CAP_TRUONG",
+    "type": "Dạng Phân tích – Hệ thống hóa",
+    "maxScore": "3,0 điểm",
+    "fullPrompt": "Trình bày cơ sở hình thành và những nét đặc trưng bao trùm của Văn minh Đại Việt (từ thế kỷ X đến giữa thế kỷ XIX).",
+    "sourceExcerpt": "",
+    "questionTask": "Trình bày cơ sở hình thành và những nét đặc trưng bao trùm của Văn minh Đại Việt (từ thế kỷ X đến giữa thế kỷ XIX).",
+    "baremSections": [
+      {
+        "title": "Cơ sở hình thành",
+        "score": "1,5 điểm",
+        "items": [
+          {
+            "text": "Kế thừa trực tiếp tinh hoa của nền văn minh Văn Lang – Âu Lạc và truyền thống đấu tranh hơn 1000 năm chống Bắc thuộc.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Nền độc lập, tự chủ quốc gia (từ sau chiến thắng Bạch Đằng năm 938) — đây là cơ sở quan trọng nhất, giữ vai trò quyết định.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Điều kiện tự nhiên đồng bằng sông nước nhiệt đới gió mùa và sự tiếp thu có chọn lọc thành tựu văn minh Trung Hoa, Ấn Độ, phương Tây.",
+            "points": "0,5đ"
+          }
+        ]
+      },
+      {
+        "title": "Đặc trưng bao trùm",
+        "score": "1,5 điểm",
+        "items": [
+          {
+            "text": "Tính dân tộc sâu sắc: Luôn lấy ý thức độc lập, tự chủ và tinh thần yêu nước làm kim chỉ nam cho mọi sáng tạo văn hóa.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Tính kế thừa và phát triển liên tục: Mạch nguồn văn hóa sông Hồng được bảo tồn xuyên suốt từ Lý – Trần đến Lê – Nguyễn.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Tính đa dạng và tiếp biến văn hóa: Dung hợp hài hòa các yếu tố ngoại lai (Tam giáo đồng tồn) vào dòng chảy bản địa mà không bị đồng hóa.",
+            "points": "0,5đ"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-2",
+    "number": 2,
+    "level": "CAP_CUM",
+    "type": "Dạng Khai thác tư liệu",
+    "maxScore": "3,0 điểm",
+    "fullPrompt": "Đọc đoạn tư liệu: \"Di sản văn hóa phi vật thể là sản phẩm tinh thần có giá trị lịch sử, văn hóa, khoa học, được lưu giữ bằng trí nhớ, chữ viết... Di sản văn hóa vật thể là sản phẩm vật chất có giá trị lịch sử, văn hóa, khoa học, bao gồm các di tích lịch sử - văn hóa, danh lam thắng cảnh, di vật, cổ vật, bảo vật quốc gia.\" (Luật Di sản văn hóa). Hãy phân tích mối quan hệ tương hỗ giữa Sử học và ngành Du lịch trong việc bảo tồn các di sản đó, đồng thời nêu ví dụ 2 di sản văn hóa Việt Nam được UNESCO ghi danh.",
+    "sourceExcerpt": "\"Di sản văn hóa phi vật thể là sản phẩm tinh thần có giá trị lịch sử, văn hóa, khoa học, được lưu giữ bằng trí nhớ, chữ viết... Di sản văn hóa vật thể là sản phẩm vật chất có giá trị lịch sử, văn hóa, khoa học, bao gồm các di tích lịch sử - văn hóa, danh lam thắng cảnh, di vật, cổ vật, bảo vật quốc gia.\" (Luật Di sản văn hóa).",
+    "questionTask": "Hãy phân tích mối quan hệ tương hỗ giữa Sử học và ngành Du lịch trong việc bảo tồn các di sản đó, đồng thời nêu ví dụ 2 di sản văn hóa Việt Nam được UNESCO ghi danh.",
+    "baremSections": [
+      {
+        "title": "Tác động của Sử học đối với Du lịch",
+        "score": "1,0 điểm",
+        "items": [
+          {
+            "text": "Sử học cung cấp tri thức lịch sử xác thực, làm nguyên liệu cốt lõi để xây dựng sản phẩm du lịch văn hóa hấp dẫn.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Định hướng công tác quy hoạch, khôi phục và tôn tạo di tích đảm bảo tính nguyên gốc và giá trị chân xác.",
+            "points": "0,5đ"
+          }
+        ]
+      },
+      {
+        "title": "Tác động của Du lịch đối với Sử học và Di sản",
+        "score": "1,0 điểm",
+        "items": [
+          {
+            "text": "Mang lại nguồn kinh phí tái đầu tư trực tiếp cho việc tu bổ di tích và nghiên cứu sử học.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Quảng bá tri thức lịch sử rộng rãi, thúc đẩy xã hội hóa công tác bảo tồn di sản trong cộng đồng.",
+            "points": "0,5đ"
+          }
+        ]
+      },
+      {
+        "title": "Liên hệ ví dụ di sản UNESCO",
+        "score": "1,0 điểm",
+        "items": [
+          {
+            "text": "Kể đúng 2 di sản vật thể (ví dụ: Hoàng thành Thăng Long, Quần thể di tích Cố đô Huế).",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Kể đúng 2 di sản phi vật thể (ví dụ: Nhã nhạc cung đình Huế, Không gian văn hóa Cồng chiêng Tây Nguyên).",
+            "points": "0,5đ"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-3",
+    "number": 3,
+    "level": "CAP_TINH",
+    "type": "Dạng Liên hệ thực tiễn",
+    "maxScore": "3,0 điểm",
+    "fullPrompt": "Phân tích thành tựu cốt lõi và tác động hai mặt của Cách mạng công nghiệp lần thứ tư (4.0). Liên hệ với chủ trương đột phá phát triển khoa học, công nghệ và chuyển đổi số của Việt Nam giai đoạn 2024–2026.",
+    "sourceExcerpt": "",
+    "questionTask": "Phân tích thành tựu cốt lõi và tác động hai mặt của Cách mạng công nghiệp lần thứ tư (4.0). Liên hệ với chủ trương đột phá phát triển khoa học, công nghệ và chuyển đổi số của Việt Nam giai đoạn 2024–2026.",
+    "baremSections": [
+      {
+        "title": "Thành tựu cốt lõi",
+        "score": "1,0 điểm",
+        "items": [
+          {
+            "text": "Hội tụ ba trụ cột Kỹ thuật số – Vật lý – Sinh học.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Các công nghệ trung tâm: Trí tuệ nhân tạo (AI), Internet vạn vật (IoT), Dữ liệu lớn (Big Data), công nghệ robot và in 3D.",
+            "points": "0,5đ"
+          }
+        ]
+      },
+      {
+        "title": "Tác động hai mặt",
+        "score": "1,0 điểm",
+        "items": [
+          {
+            "text": "Tích cực: Đột phá năng suất lao động, thúc đẩy kinh tế số, thương mại điện tử và giải phóng sức lao động nặng nhọc.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Tiêu cực: Nguy cơ thất nghiệp lao động phổ thông, nới rộng khoảng cách giàu nghèo và rủi ro an ninh mạng, bảo mật dữ liệu.",
+            "points": "0,5đ"
+          }
+        ]
+      },
+      {
+        "title": "Liên hệ Việt Nam 2024–2026",
+        "score": "1,0 điểm",
+        "items": [
+          {
+            "text": "Bộ Chính trị ban hành Nghị quyết 57-NQ/TW (22/12/2024) và được khẳng định tại Đại hội XIV (1/2026) về đột phá khoa học công nghệ, đổi mới sáng tạo và chuyển đổi số.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Mục tiêu lượng hóa: đến năm 2030 quy mô kinh tế số đạt tối thiểu 30% GDP, R&D đạt 2% GDP và hướng tới 50% GDP vào năm 2045.",
+            "points": "0,5đ"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-4",
+    "number": 4,
+    "level": "CAP_TRUONG",
+    "type": "Dạng Phân tích – Hệ thống hóa",
+    "maxScore": "3,0 điểm",
+    "fullPrompt": "Phân tích các tiền đề dẫn tới sự bùng nổ của Cách mạng tư sản Pháp cuối thế kỷ XVIII. Vì sao nói đây là cuộc cách mạng tư sản triệt để nhất thời cận đại?",
+    "sourceExcerpt": "",
+    "questionTask": "Phân tích các tiền đề dẫn tới sự bùng nổ của Cách mạng tư sản Pháp cuối thế kỷ XVIII. Vì sao nói đây là cuộc cách mạng tư sản triệt để nhất thời cận đại?",
+    "baremSections": [
+      {
+        "title": "Các tiền đề bùng nổ",
+        "score": "1,5 điểm",
+        "items": [
+          {
+            "text": "Kinh tế: Công thương nghiệp tư bản phát triển nhưng bị chế độ phong kiến chuyên chế kìm hãm; nông nghiệp lạc hậu.",
+            "points": "0,375đ"
+          },
+          {
+            "text": "Chính trị: Vua Lu-i XVI nắm quyền lực tuyệt đối, cai trị độc đoán.",
+            "points": "0,375đ"
+          },
+          {
+            "text": "Xã hội: Phân hóa Ba đẳng cấp; Tăng lữ và Quý tộc giữ đặc quyền, Đẳng cấp thứ ba chịu mọi thuế khóa nhưng không có quyền lực.",
+            "points": "0,375đ"
+          },
+          {
+            "text": "Tư tưởng: Trào lưu Triết học Ánh sáng (Vôn-te, Rút-xô, Mông-tes-ki-ơ) đả phá gay gắt chế độ cũ.",
+            "points": "0,375đ"
+          }
+        ]
+      },
+      {
+        "title": "Chứng minh tính chất \"triệt để nhất\"",
+        "score": "1,5 điểm",
+        "items": [
+          {
+            "text": "Xóa bỏ tận gốc chế độ quân chủ chuyên chế và mọi tàn tích phong kiến.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Giải quyết vấn đề ruộng đất cho nông dân — lực lượng đông đảo nhất.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Khẳng định quyền tự do, bình đẳng qua Tuyên ngôn Nhân quyền và Dân quyền (1789), mở đường cho chủ nghĩa tư bản toàn châu Âu.",
+            "points": "0,5đ"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-5",
+    "number": 5,
+    "level": "CAP_CUM",
+    "type": "Dạng So sánh đa chiều",
+    "maxScore": "3,0 điểm",
+    "fullPrompt": "So sánh sự khác biệt về hình thức, tính chất và nghệ thuật kết thúc chiến tranh giữa Kháng chiến chống Mông – Nguyên (1258–1288) và Khởi nghĩa Lam Sơn (1418–1427). Lý giải nguyên nhân của sự khác biệt đó.",
+    "sourceExcerpt": "",
+    "questionTask": "So sánh sự khác biệt về hình thức, tính chất và nghệ thuật kết thúc chiến tranh giữa Kháng chiến chống Mông – Nguyên (1258–1288) và Khởi nghĩa Lam Sơn (1418–1427). Lý giải nguyên nhân của sự khác biệt đó.",
+    "baremSections": [
+      {
+        "title": "Điểm giống nhau",
+        "score": "0,5 điểm",
+        "items": [
+          {
+            "text": "Đều là cuộc đấu tranh chính nghĩa chống giặc phương Bắc, huy động đại đoàn kết toàn dân và vận dụng nghệ thuật quân sự sáng tạo.",
+            "points": "0,5đ"
+          }
+        ]
+      },
+      {
+        "title": "Điểm khác nhau qua bảng so sánh ngang",
+        "score": "1,5 điểm",
+        "items": [
+          {
+            "text": "Tính chất & Hình thức: Chống Mông – Nguyên là chiến tranh bảo vệ Tổ quốc (khi có độc lập); Lam Sơn là chiến tranh giải phóng dân tộc (khi đã mất nước).",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Nghệ thuật tác chiến: Thời Trần dùng \"vườn không nhà trống\" và phản công Bạch Đằng; Lam Sơn dùng \"vây thành diệt viện\" (Chi Lăng – Xương Giang).",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Kết thúc chiến tranh: Thời Trần đập tan quân xâm lược trên chiến trường; Lam Sơn chủ động giảng hòa (Hội thề Đông Quan) giữ hòa hiếu.",
+            "points": "0,5đ"
+          }
+        ]
+      },
+      {
+        "title": "Nguyên nhân khác biệt",
+        "score": "1,0 điểm",
+        "items": [
+          {
+            "text": "Xuất phát từ hoàn cảnh lịch sử và vị thế chính quyền (nhà Trần có quân đội chính quy, Lam Sơn khởi từ tay trắng).",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Khác biệt về đặc điểm tác chiến của đối phương (kỵ binh cơ động Mông – Nguyên so với quân Minh cố thủ thành lũy) và tư tưởng nhân nghĩa thời Lê Lợi – Nguyễn Trãi.",
+            "points": "0,5đ"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-6",
+    "number": 6,
+    "level": "CAP_CUM",
+    "type": "Dạng Phân tích – Hệ thống hóa",
+    "maxScore": "3,0 điểm",
+    "fullPrompt": "Giải thích vì sao Vương quốc Xiêm là quốc gia duy nhất ở Đông Nam Á giữ được nền độc lập tương đối trước làn sóng xâm lược của thực dân phương Tây thế kỷ XIX.",
+    "sourceExcerpt": "",
+    "questionTask": "Giải thích vì sao Vương quốc Xiêm là quốc gia duy nhất ở Đông Nam Á giữ được nền độc lập tương đối trước làn sóng xâm lược của thực dân phương Tây thế kỷ XIX.",
+    "baremSections": [
+      {
+        "title": "Hoàn cảnh khách quan",
+        "score": "0,5 điểm",
+        "items": [
+          {
+            "text": "Giữa thế kỷ XIX, Xiêm đứng trước nguy cơ bị cả thực dân Anh (từ Miến Điện, Mã Lai) và Pháp (từ Đông Dương) xâm lược.",
+            "points": "0,5đ"
+          }
+        ]
+      },
+      {
+        "title": "Nhân tố chủ quan quyết định — Cải cách toàn diện",
+        "score": "1,5 điểm",
+        "items": [
+          {
+            "text": "Các vua Rama IV (1851) và Rama V (1868) tiến hành cải cách sâu rộng theo mô hình phương Tây.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Nội dung: xóa bỏ chế độ nô lệ, cải tổ bộ máy hành chính, phát triển kinh tế tư bản, giao thông và giáo dục, tạo nên thực lực quốc gia.",
+            "points": "1,0đ"
+          }
+        ]
+      },
+      {
+        "title": "Nghệ thuật ngoại giao khôn khéo",
+        "score": "1,0 điểm",
+        "items": [
+          {
+            "text": "Lợi dụng mâu thuẫn giữa Anh và Pháp để biến Xiêm thành \"nước đệm\" (vùng đệm chiến lược).",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Chấp nhận nhượng bộ một số vùng đất phụ thuộc ở vùng ven để bảo vệ vững chắc chủ quyền cốt lõi của vương triều.",
+            "points": "0,5đ"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-7",
+    "number": 7,
+    "level": "CAP_TINH",
+    "type": "Dạng Khai thác tư liệu & Liên hệ",
+    "maxScore": "3,0 điểm",
+    "fullPrompt": "Đọc đoạn nhận định: \"Sự sụp đổ của chế độ xã hội chủ nghĩa ở Liên Xô và Đông Âu cuối thế kỷ XX không phải là sự cáo chung của lý tưởng xã hội chủ nghĩa.\" Bằng kiến thức lịch sử về chủ nghĩa xã hội từ năm 1917 đến nay, hãy chứng minh nhận định trên và rút ra bài học cho Việt Nam hiện nay.",
+    "sourceExcerpt": "",
+    "questionTask": "Đọc đoạn nhận định: \"Sự sụp đổ của chế độ xã hội chủ nghĩa ở Liên Xô và Đông Âu cuối thế kỷ XX không phải là sự cáo chung của lý tưởng xã hội chủ nghĩa.\" Bằng kiến thức lịch sử về chủ nghĩa xã hội từ năm 1917 đến nay, hãy chứng minh nhận định trên và rút ra bài học cho Việt Nam hiện nay.",
+    "baremSections": [
+      {
+        "title": "Phân tích bản chất sự sụp đổ ở Liên Xô – Đông Âu",
+        "score": "1,0 điểm",
+        "items": [
+          {
+            "text": "Đó chỉ là sự sụp đổ của một mô hình thể chế cụ thể (mô hình kế hoạch hóa tập trung, quan liêu, bao cấp xơ cứng).",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Nguyên nhân do chậm ứng dụng khoa học kỹ thuật và sai lầm chủ quan duy ý chí trong cải tổ, chứ không phải sai lầm của học thuyết Mác – Lê-nin.",
+            "points": "0,5đ"
+          }
+        ]
+      },
+      {
+        "title": "Chứng minh sức sống của CNXH qua thực tiễn cải cách",
+        "score": "1,0 điểm",
+        "items": [
+          {
+            "text": "Cải cách mở cửa ở Trung Quốc (từ 1978): Xây dựng kinh tế thị trường XHCN mang đặc sắc Trung Quốc, vươn lên nền kinh tế lớn thứ hai thế giới.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Công cuộc Đổi mới ở Việt Nam (từ 1986): Phát triển kinh tế thị trường định hướng XHCN, thoát khủng hoảng và hội nhập quốc tế sâu rộng.",
+            "points": "0,5đ"
+          }
+        ]
+      },
+      {
+        "title": "Bài học cho Việt Nam hiện nay",
+        "score": "1,0 điểm",
+        "items": [
+          {
+            "text": "Giữ vững sự lãnh đạo tuyệt đối của Đảng Cộng sản, phòng chống suy thoái tư tưởng chính trị và \"diễn biến hòa bình\".",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Không ngừng đổi mới mô hình tăng trưởng, gắn kết kinh tế với tiến bộ công bằng xã hội và đột phá công nghệ.",
+            "points": "0,5đ"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-8",
+    "number": 8,
+    "level": "CAP_TINH",
+    "type": "Dạng Liên hệ thực tiễn",
+    "maxScore": "3,0 điểm",
+    "fullPrompt": "Chứng minh quá trình xác lập và thực thi chủ quyền liên tục, hòa bình của Việt Nam đối với hai quần đảo Hoàng Sa và Trường Sa qua các thời kỳ lịch sử. Từ đó, phân biệt \"chủ quyền\" và \"quyền chủ quyền\" theo Công ước UNCLOS 1982.",
+    "sourceExcerpt": "",
+    "questionTask": "Chứng minh quá trình xác lập và thực thi chủ quyền liên tục, hòa bình của Việt Nam đối với hai quần đảo Hoàng Sa và Trường Sa qua các thời kỳ lịch sử. Từ đó, phân biệt \"chủ quyền\" và \"quyền chủ quyền\" theo Công ước UNCLOS 1982.",
+    "baremSections": [
+      {
+        "title": "Chứng minh quá trình xác lập, thực thi chủ quyền liên tục",
+        "score": "1,5 điểm",
+        "items": [
+          {
+            "text": "Thế kỷ XVII (Chúa Nguyễn): Lập Đội Hoàng Sa và Đội Bắc Hải thực hiện khai thác, đo đạc và cắm mốc định kỳ.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Thế kỷ XIX (Triều Nguyễn): Vua Minh Mạng cử thủy quân ra vẽ bản đồ, dựng miếu, trồng cây; ghi nhận chính thức trong Châu bản nhà Nguyễn và Đại Nam thực lục.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Thế kỷ XX – nay: Chính quyền bảo hộ Pháp, Việt Nam Cộng hòa và Nhà nước CHXHCN Việt Nam quản lý hành chính liên tục, ban hành Luật Biển Việt Nam (2012).",
+            "points": "0,5đ"
+          }
+        ]
+      },
+      {
+        "title": "Phân biệt pháp lý theo UNCLOS 1982",
+        "score": "1,5 điểm",
+        "items": [
+          {
+            "text": "Chủ quyền (Sovereignty): Mang tính tuyệt đối, áp dụng cho vùng Nội thủy và Lãnh hải (12 hải lý) tương tự lãnh thổ đất liền.",
+            "points": "0,75đ"
+          },
+          {
+            "text": "Quyền chủ quyền (Sovereign rights): Áp dụng cho Vùng đặc quyền kinh tế - EEZ (200 hải lý) và Thềm lục địa, nơi quốc gia ven biển độc quyền khai thác tài nguyên nhưng tôn trọng quyền tự do hàng hải quốc tế.",
+            "points": "0,75đ"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-9",
+    "number": 9,
+    "level": "CAP_TINH",
+    "type": "Dạng So sánh & Liên hệ",
+    "maxScore": "3,0 điểm",
+    "fullPrompt": "So sánh cải cách hành chính của vua Lê Thánh Tông (thế kỷ XV) và vua Minh Mạng (nửa đầu thế kỷ XIX). Rút ra 2 bài học kinh nghiệm vận dụng vào cải cách bộ máy hành chính Việt Nam hiện nay.",
+    "sourceExcerpt": "",
+    "questionTask": "So sánh cải cách hành chính của vua Lê Thánh Tông (thế kỷ XV) và vua Minh Mạng (nửa đầu thế kỷ XIX). Rút ra 2 bài học kinh nghiệm vận dụng vào cải cách bộ máy hành chính Việt Nam hiện nay.",
+    "baremSections": [
+      {
+        "title": "Điểm giống nhau",
+        "score": "0,5 điểm",
+        "items": [
+          {
+            "text": "Đều nhằm củng cố mô hình trung ương tập quyền, tinh gọn bộ máy và tăng cường hiệu lực quản lý từ trung ương xuống địa phương.",
+            "points": "0,5đ"
+          }
+        ]
+      },
+      {
+        "title": "Điểm khác nhau",
+        "score": "1,5 điểm",
+        "items": [
+          {
+            "text": "Cơ quan trung ương: Lê Thánh Tông bãi bỏ Tể tướng, lập 6 Bộ – 6 Khoa; Minh Mạng lập Nội các và Cơ mật viện.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Đơn vị địa phương: Lê Thánh Tông chia 13 Đạo thừa tuyên; Minh Mạng xóa tổng trấn, chia 30 tỉnh và phủ Thừa Thiên.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Cơ chế chống lạm quyền: Lê Thánh Tông phân quyền giám sát chéo (Đô – Thừa – Hiến ty); Minh Mạng áp dụng quy chế Hồi tỵ.",
+            "points": "0,5đ"
+          }
+        ]
+      },
+      {
+        "title": "Bài học cho hiện nay",
+        "score": "1,0 điểm",
+        "items": [
+          {
+            "text": "Tinh gọn bộ máy hành chính, phân định rõ ràng chức năng, nhiệm vụ để tránh chồng chéo và giám sát quyền lực hiệu quả.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Thực hiện công tác cán bộ liêm chính, phòng chống tham nhũng, cục bộ địa phương (kế thừa tinh thần quy chế Hồi tỵ) và trọng dụng người có đức, có tài.",
+            "points": "0,5đ"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-10",
+    "number": 10,
+    "level": "CAP_TRUONG",
+    "type": "Dạng Phân tích – Hệ thống hóa",
+    "maxScore": "3,0 điểm",
+    "fullPrompt": "Phân tích quá trình hình thành, đặc trưng cốt lõi và nguyên nhân sụp đổ của Trật tự thế giới hai cực I-an-ta (1945–1991).",
+    "sourceExcerpt": "",
+    "questionTask": "Phân tích quá trình hình thành, đặc trưng cốt lõi và nguyên nhân sụp đổ của Trật tự thế giới hai cực I-an-ta (1945–1991).",
+    "baremSections": [
+      {
+        "title": "Sự hình thành",
+        "score": "1,0 điểm",
+        "items": [
+          {
+            "text": "Quyết định phân chia phạm vi ảnh hưởng châu Âu – châu Á tại Hội nghị I-an-ta (2/1945) cùng Hội nghị Pốt-xđam (7/1945) tạo nên khuôn khổ trật tự mới.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Sự thành lập Liên hợp quốc (10/1945) đóng vai trò cơ chế đa phương toàn cầu.",
+            "points": "0,5đ"
+          }
+        ]
+      },
+      {
+        "title": "Đặc trưng cốt lõi",
+        "score": "1,0 điểm",
+        "items": [
+          {
+            "text": "Thế giới phân chia thành hai phe đối lập (TBCN và XHCN) do hai siêu cường Mỹ và Liên Xô đứng đầu.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Tình trạng Chiến tranh lạnh chi phối toàn bộ quan hệ quốc tế qua chạy đua vũ trang và chiến tranh ủy nhiệm.",
+            "points": "0,5đ"
+          }
+        ]
+      },
+      {
+        "title": "Nguyên nhân sụp đổ",
+        "score": "1,0 điểm",
+        "items": [
+          {
+            "text": "Cuộc chạy đua vũ trang kéo dài làm suy giảm thế mạnh kinh tế của cả Mỹ và Liên Xô; sự vươn lên của Tây Âu, Nhật Bản, Trung Quốc.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Thắng lợi của phong trào giải phóng dân tộc làm xói mòn trật tự và quyết định nhất là sự khủng hoảng, tan rã của Liên Xô (1991).",
+            "points": "0,5đ"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-11",
+    "number": 11,
+    "level": "CAP_TRUONG",
+    "type": "Dạng Phân tích – Hệ thống hóa",
+    "maxScore": "3,0 điểm",
+    "fullPrompt": "Trình bày các bước ngoặt lớn trong tiến trình phát triển của ASEAN từ năm 1967 đến năm 2025 và nêu nội dung cơ bản của ba trụ cột Cộng đồng ASEAN.",
+    "sourceExcerpt": "",
+    "questionTask": "Trình bày các bước ngoặt lớn trong tiến trình phát triển của ASEAN từ năm 1967 đến năm 2025 và nêu nội dung cơ bản của ba trụ cột Cộng đồng ASEAN.",
+    "baremSections": [
+      {
+        "title": "Các bước ngoặt lịch sử",
+        "score": "1,5 điểm",
+        "items": [
+          {
+            "text": "08/08/1967: Ký Tuyên bố Băng Cốc thành lập ASEAN (5 nước sáng lập).",
+            "points": "0,25đ"
+          },
+          {
+            "text": "1976: Ký Hiệp ước Ba-li, xác lập quy chuẩn ứng xử hòa bình khu vực.",
+            "points": "0,25đ"
+          },
+          {
+            "text": "28/07/1995: Việt Nam gia nhập ASEAN, xóa bỏ đối đầu Đông Dương – ASEAN, tiến tới ASEAN 10 (1999).",
+            "points": "0,5đ"
+          },
+          {
+            "text": "31/12/2015 & 26/10/2025: Thành lập Cộng đồng ASEAN dựa trên Hiến chương ASEAN và kết nạp Timor-Leste làm thành viên thứ 11.",
+            "points": "0,5đ"
+          }
+        ]
+      },
+      {
+        "title": "Ba trụ cột Cộng đồng ASEAN",
+        "score": "1,5 điểm",
+        "items": [
+          {
+            "text": "Cộng đồng Chính trị – An ninh (APSC): Duy trì môi trường hòa bình, ổn định, giải quyết tranh chấp bằng biện pháp hòa bình (không phải liên minh quân sự).",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Cộng đồng Kinh tế (AEC): Xây dựng thị trường và cơ sở sản xuất thống nhất, tự do lưu chuyển hàng hóa, vốn, lao động.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Cộng đồng Văn hóa – Xã hội (ASCC): Lấy con người làm trung tâm, nâng cao chất lượng sống, bảo vệ môi trường và bản sắc ASEAN.",
+            "points": "0,5đ"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-12",
+    "number": 12,
+    "level": "CAP_CUM",
+    "type": "Dạng Phân tích – Hệ thống hóa",
+    "maxScore": "3,0 điểm",
+    "fullPrompt": "Phân tích vai trò mang tính quyết định của Lãnh tụ Nguyễn Ái Quốc – Hồ Chí Minh đối với thắng lợi của Cách mạng tháng Tám năm 1945.",
+    "sourceExcerpt": "",
+    "questionTask": "Phân tích vai trò mang tính quyết định của Lãnh tụ Nguyễn Ái Quốc – Hồ Chí Minh đối với thắng lợi của Cách mạng tháng Tám năm 1945.",
+    "baremSections": [
+      {
+        "title": "Chuẩn bị đường lối và thành lập Đảng",
+        "score": "1,0 điểm",
+        "items": [
+          {
+            "text": "Tìm ra con đường cách mạng vô sản (7/1920), thành lập Hội Việt Nam Cách mạng Thanh niên (1925).",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Chủ trì thành lập Đảng Cộng sản Việt Nam (1930) và soạn thảo Cương lĩnh chính trị đầu tiên, chấm dứt khủng hoảng đường lối.",
+            "points": "0,5đ"
+          }
+        ]
+      },
+      {
+        "title": "Chuyển hướng chiến lược và chuẩn bị lực lượng",
+        "score": "1,0 điểm",
+        "items": [
+          {
+            "text": "Về nước trực tiếp lãnh đạo (1941), chủ trì Hội nghị Trung ương 8 (5/1941) đặt nhiệm vụ giải phóng dân tộc lên hàng đầu.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Thành lập Mặt trận Việt Minh, xây dựng căn cứ địa Việt Bắc và lực lượng vũ trang (Việt Nam Tuyên truyền Giải phóng quân).",
+            "points": "0,5đ"
+          }
+        ]
+      },
+      {
+        "title": "Chớp thời cơ và khai sinh Nhà nước mới",
+        "score": "1,0 điểm",
+        "items": [
+          {
+            "text": "Nhận định chính xác thời cơ chín muồi khi Nhật đầu hàng Đồng minh (8/1945), kiên quyết phát động Tổng khởi nghĩa.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Soạn thảo và đọc bản Tuyên ngôn Độc lập (2/9/1945), nâng tầm quyền con người lên quyền dân tộc và khai sinh nước Việt Nam Dân chủ Cộng hòa.",
+            "points": "0,5đ"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-13",
+    "number": 13,
+    "level": "CAP_CUM",
+    "type": "Dạng Khai thác tư liệu",
+    "maxScore": "3,0 điểm",
+    "fullPrompt": "Đọc đoạn tư liệu: \"Chúng ta muốn hòa bình, chúng ta phải nhân nhượng. Nhưng chúng ta càng nhân nhượng, thực dân Pháp càng lấn tới, vì chúng quyết tâm cướp nước ta lần nữa! Không! Chúng ta thà hi sinh tất cả chứ nhất định không chịu mất nước, nhất định không chịu làm nô lệ.\" (Hồ Chí Minh, Lời kêu gọi toàn quốc kháng chiến, 19/12/1946). Hãy giải mã bối cảnh ra đời của tư liệu trên và phân tích nghệ thuật chỉ đạo chiến tranh của Đảng trong giai đoạn 1945–1950.",
+    "sourceExcerpt": "\"Chúng ta muốn hòa bình, chúng ta phải nhân nhượng. Nhưng chúng ta càng nhân nhượng, thực dân Pháp càng lấn tới, vì chúng quyết tâm cướp nước ta lần nữa! Không! Chúng ta thà hi sinh tất cả chứ nhất định không chịu mất nước, nhất định không chịu làm nô lệ.\" (Hồ Chí Minh, Lời kêu gọi toàn quốc kháng chiến, 19/12/1946).",
+    "questionTask": "Hãy giải mã bối cảnh ra đời của tư liệu trên và phân tích nghệ thuật chỉ đạo chiến tranh của Đảng trong giai đoạn 1945–1950.",
+    "baremSections": [
+      {
+        "title": "Giải mã bối cảnh tư liệu",
+        "score": "1,25 điểm",
+        "items": [
+          {
+            "text": "Sau 2/9/1945, Việt Nam đối mặt tình thế \"ngàn cân treo sợi tóc\", thực dân Pháp bội ước sau Hiệp định Sơ bộ (6/3/1946) và Tạm ước (14/9/1946).",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Ngày 18/12/1946, Pháp gửi tối hậu thư đòi tước vũ khí lực lượng tự vệ Hà Nội.",
+            "points": "0,25đ"
+          },
+          {
+            "text": "Tư liệu khẳng định thiện chí hòa bình của Việt Nam nhưng kiên quyết phát động toàn quốc kháng chiến khi quyền độc lập bị xâm phạm.",
+            "points": "0,5đ"
+          }
+        ]
+      },
+      {
+        "title": "Nghệ thuật chỉ đạo chiến tranh giai đoạn 1945–1950",
+        "score": "1,75 điểm",
+        "items": [
+          {
+            "text": "Thực hiện đường lối toàn dân, toàn diện, trường kỳ, tự lực cánh sinh, vừa kháng chiến vừa kiến quốc.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Giữ chân địch ở đô thị Bắc vĩ tuyến 16 để bảo vệ cơ quan đầu não và chuyển đất nước vào thời chiến.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Chiến dịch Việt Bắc (1947): Phản công lớn đầu tiên làm phá sản hoàn toàn kế hoạch \"đánh nhanh, thắng nhanh\".",
+            "points": "0,375đ"
+          },
+          {
+            "text": "Chiến dịch Biên giới (1950): Khai thông biên giới Việt – Trung và giành thế chủ động trên chiến trường chính Bắc Bộ.",
+            "points": "0,375đ"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-14",
+    "number": 14,
+    "level": "CAP_CUM",
+    "type": "Dạng So sánh đa chiều",
+    "maxScore": "3,0 điểm",
+    "fullPrompt": "So sánh Chiến dịch Điện Biên Phủ (1954) và Chiến dịch Hồ Chí Minh (1975) về đối tượng tác chiến, phương châm tác chiến, lực lượng hợp đồng binh chủng và ý nghĩa lịch sử. Lý giải vì sao có sự thay đổi về phương châm tác chiến.",
+    "sourceExcerpt": "",
+    "questionTask": "So sánh Chiến dịch Điện Biên Phủ (1954) và Chiến dịch Hồ Chí Minh (1975) về đối tượng tác chiến, phương châm tác chiến, lực lượng hợp đồng binh chủng và ý nghĩa lịch sử. Lý giải vì sao có sự thay đổi về phương châm tác chiến.",
+    "baremSections": [
+      {
+        "title": "Điểm giống nhau",
+        "score": "0,5 điểm",
+        "items": [
+          {
+            "text": "Đều là trận quyết chiến chiến lược đập tan cơ quan đầu não quân sự của đối phương để kết thúc chiến tranh.",
+            "points": "0,5đ"
+          }
+        ]
+      },
+      {
+        "title": "Bảng so sánh ngang",
+        "score": "1,5 điểm",
+        "items": [
+          {
+            "text": "Đối tượng: Tập đoàn cứ điểm của Thực dân Pháp (1954) vs Tập đoàn phòng ngự của Chính quyền Sài Gòn (1975).",
+            "points": "0,375đ"
+          },
+          {
+            "text": "Phương châm: Chuyển sang \"Đánh chắc, tiến chắc\" (1954) vs \"Thần tốc, táo bạo, bất ngờ, chắc thắng\" (1975).",
+            "points": "0,375đ"
+          },
+          {
+            "text": "Hợp đồng binh chủng: Bộ binh và pháo binh là chủ yếu (1954) vs Binh chủng hợp thành quy mô lớn gồm tăng thiết giáp, pháo, không quân (1975).",
+            "points": "0,375đ"
+          },
+          {
+            "text": "Ý nghĩa: Chấm dứt ách thống trị của chủ nghĩa thực dân cũ (1954) vs Đánh bại chủ nghĩa thực dân mới, thống nhất đất nước (1975).",
+            "points": "0,375đ"
+          }
+        ]
+      },
+      {
+        "title": "Lý giải sự thay đổi phương châm",
+        "score": "1,0 điểm",
+        "items": [
+          {
+            "text": "Năm 1954 quân ta mới trưởng thành từ du kích lên chính quy, hỏa lực hạn chế nên phải đánh chắc từng bước để bảo đảm thắng lợi.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Năm 1975 quân đội ta có sức mạnh binh chủng hợp thành vượt trội, hậu phương miền Bắc chi viện mạnh mẽ, trong khi quân Sài Gòn suy sụp sau khi Mỹ rút quân nên phải đánh thần tốc để chớp thời cơ.",
+            "points": "0,5đ"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-15",
+    "number": 15,
+    "level": "CAP_TINH",
+    "type": "Dạng Khai thác tư liệu",
+    "maxScore": "3,0 điểm",
+    "fullPrompt": "Đọc đoạn tư liệu: \"Đối với các dân tộc bị áp bức ở châu Á, châu Phi và châu Mỹ Latinh, cuộc kháng chiến chính nghĩa thắng lợi của nhân dân Việt Nam đã thức tỉnh, cổ vũ hàng trăm triệu người đứng lên dũng cảm đấu tranh chống chủ nghĩa thực dân cũ và mới... làm phá sản một bước quan trọng chiến lược toàn cầu phản cách mạng của chúng.\" (Ban Chỉ đạo tổng kết chiến tranh trực thuộc Bộ Chính trị). Hãy phân tích tầm vóc quốc tế của hai cuộc kháng chiến (1945–1975) và làm rõ mối quan hệ biện chứng giữa Hậu phương lớn miền Bắc và Tiền tuyến lớn miền Nam.",
+    "sourceExcerpt": "\"Đối với các dân tộc bị áp bức ở châu Á, châu Phi và châu Mỹ Latinh, cuộc kháng chiến chính nghĩa thắng lợi của nhân dân Việt Nam đã thức tỉnh, cổ vũ hàng trăm triệu người đứng lên dũng cảm đấu tranh chống chủ nghĩa thực dân cũ và mới... làm phá sản một bước quan trọng chiến lược toàn cầu phản cách mạng của chúng.\" (Ban Chỉ đạo tổng kết chiến tranh trực thuộc Bộ Chính trị).",
+    "questionTask": "Hãy phân tích tầm vóc quốc tế của hai cuộc kháng chiến (1945–1975) và làm rõ mối quan hệ biện chứng giữa Hậu phương lớn miền Bắc và Tiền tuyến lớn miền Nam.",
+    "baremSections": [
+      {
+        "title": "Phân tích tầm vóc quốc tế",
+        "score": "1,5 điểm",
+        "items": [
+          {
+            "text": "Kháng chiến chống Pháp góp phần làm tan rã hệ thống thuộc địa của chủ nghĩa thực dân cũ.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Kháng chiến chống Mỹ làm phá sản chiến lược toàn cầu phản cách mạng của Mỹ và góp phần làm sụp đổ chủ nghĩa thực dân mới.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Cổ vũ mạnh mẽ phong trào giải phóng dân tộc tại Á, Phi, Mỹ Latinh và phong trào Không liên kết, trở thành chiến công vĩ đại của thế kỷ XX.",
+            "points": "0,5đ"
+          }
+        ]
+      },
+      {
+        "title": "Mối quan hệ Hậu phương lớn – Tiền tuyến lớn",
+        "score": "1,5 điểm",
+        "items": [
+          {
+            "text": "Miền Bắc (Hậu phương lớn): Giữ vai trò quyết định nhất, xây dựng CNXH, bảo vệ miền Bắc trước chiến tranh phá hoại và chi viện sức người, sức của qua đường Trường Sơn.",
+            "points": "0,75đ"
+          },
+          {
+            "text": "Miền Nam (Tiền tuyến lớn): Giữ vai trò quyết định trực tiếp, trực tiếp đánh bại bốn chiến lược chiến tranh của Mỹ và bảo vệ hậu phương miền Bắc.",
+            "points": "0,75đ"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-16",
+    "number": 16,
+    "level": "CAP_TINH",
+    "type": "Dạng So sánh đa chiều",
+    "maxScore": "3,0 điểm",
+    "fullPrompt": "So sánh đường lối Đổi mới ở Việt Nam (từ 1986) với công cuộc Cải cách mở cửa ở Trung Quốc (từ 1978). Phân tích ý nghĩa của hai công cuộc này đối với nhận thức về con đường đi lên chủ nghĩa xã hội.",
+    "sourceExcerpt": "",
+    "questionTask": "So sánh đường lối Đổi mới ở Việt Nam (từ 1986) với công cuộc Cải cách mở cửa ở Trung Quốc (từ 1978). Phân tích ý nghĩa của hai công cuộc này đối với nhận thức về con đường đi lên chủ nghĩa xã hội.",
+    "baremSections": [
+      {
+        "title": "Điểm giống nhau",
+        "score": "0,75 điểm",
+        "items": [
+          {
+            "text": "Đều xuất phát từ khủng hoảng của cơ chế tập trung bao cấp; kiên định con đường XHCN và sự lãnh đạo của Đảng Cộng sản; lấy phát triển kinh tế làm trọng tâm và mở cửa hội nhập quốc tế.",
+            "points": "0,75đ"
+          }
+        ]
+      },
+      {
+        "title": "Điểm khác nhau qua bảng so sánh ngang",
+        "score": "1,25 điểm",
+        "items": [
+          {
+            "text": "Thời điểm mở đầu: Trung Quốc (12/1978, Hội nghị TW 3 khóa XI) sớm hơn Việt Nam (12/1986, Đại hội VI).",
+            "points": "0,375đ"
+          },
+          {
+            "text": "Mô hình kinh tế: Kinh tế thị trường XHCN mang đặc sắc Trung Quốc vs Kinh tế thị trường định hướng XHCN ở Việt Nam.",
+            "points": "0,375đ"
+          },
+          {
+            "text": "Trình tự & Bối cảnh: Trung Quốc ưu tiên lập đặc khu kinh tế với thị trường nội địa lớn; Việt Nam tiến hành đổi mới toàn diện đồng bộ, từng bước đổi mới chính trị giữa bối cảnh khắc phục hậu quả chiến tranh và cấm vận.",
+            "points": "0,5đ"
+          }
+        ]
+      },
+      {
+        "title": "Ý nghĩa nhận thức về CNXH",
+        "score": "1,0 điểm",
+        "items": [
+          {
+            "text": "Chứng minh tính đúng đắn của việc vận dụng sáng tạo chủ nghĩa Mác – Lê-nin vào đặc thù thực tiễn từng dân tộc.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Làm phong phú kho tàng lý luận về chủ nghĩa xã hội hiện đại khi kết hợp thành công cơ chế thị trường với định hướng công bằng xã hội.",
+            "points": "0,5đ"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-17",
+    "number": 17,
+    "level": "CAP_TINH",
+    "type": "Dạng Liên hệ thực tiễn",
+    "maxScore": "3,0 điểm",
+    "fullPrompt": "Phân tích vị trí địa – chiến lược của Biển Đông đối với Việt Nam. Hãy nêu bài học lịch sử về giải quyết tranh chấp quốc tế bằng biện pháp hòa bình và liên hệ trách nhiệm của thế hệ trẻ trong giai đoạn 2024–2026.",
+    "sourceExcerpt": "",
+    "questionTask": "Phân tích vị trí địa – chiến lược của Biển Đông đối với Việt Nam. Hãy nêu bài học lịch sử về giải quyết tranh chấp quốc tế bằng biện pháp hòa bình và liên hệ trách nhiệm của thế hệ trẻ trong giai đoạn 2024–2026.",
+    "baremSections": [
+      {
+        "title": "Vị trí địa – chiến lược của Biển Đông",
+        "score": "1,0 điểm",
+        "items": [
+          {
+            "text": "Kinh tế: Nằm trên tuyến hàng hải quốc tế huyết mạch nối Ấn Độ Dương và Thái Bình Dương, sở hữu tài nguyên hải sản, dầu khí, băng cháy dồi dào.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Quốc phòng – An ninh: Tạo tuyến phòng thủ hướng biển sống còn, bảo vệ không gian sinh tồn của quốc gia.",
+            "points": "0,5đ"
+          }
+        ]
+      },
+      {
+        "title": "Bài học giải quyết tranh chấp bằng biện pháp hòa bình",
+        "score": "1,0 điểm",
+        "items": [
+          {
+            "text": "Kiên trì nguyên tắc giải quyết bất đồng bằng biện pháp hòa bình, không sử dụng hoặc đe dọa sử dụng vũ lực.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Thượng tôn luật pháp quốc tế (UNCLOS 1982), thực hiện đầy đủ Tuyên bố DOC và thúc đẩy Bộ Quy tắc ứng xử COC hiệu lực, hiệu quả.",
+            "points": "0,5đ"
+          }
+        ]
+      },
+      {
+        "title": "Liên hệ trách nhiệm thế hệ trẻ 2024–2026",
+        "score": "1,0 điểm",
+        "items": [
+          {
+            "text": "Trang bị tri thức lịch sử và căn cứ pháp lý chuẩn xác về chủ quyền Hoàng Sa, Trường Sa để đấu tranh phản bác thông tin sai lệch trên không gian mạng.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Tích cực học tập công nghệ, tham gia bảo tồn di sản văn hóa biển đảo và đóng góp vào phát triển kinh tế biển bền vững.",
+            "points": "0,5đ"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exam-18",
+    "number": 18,
+    "level": "CAP_TINH",
+    "type": "Dạng Phân tích & Liên hệ thực tiễn",
+    "maxScore": "3,0 điểm",
+    "fullPrompt": "Phân tích bản chất đường lối đối ngoại độc lập, tự chủ, đa phương hóa, đa dạng hóa của Việt Nam từ năm 1986 đến năm 2026. Đánh giá những cơ hội và thách thức đặt ra đối với Việt Nam trong cục diện thế giới đa cực hiện nay.",
+    "sourceExcerpt": "",
+    "questionTask": "Phân tích bản chất đường lối đối ngoại độc lập, tự chủ, đa phương hóa, đa dạng hóa của Việt Nam từ năm 1986 đến năm 2026. Đánh giá những cơ hội và thách thức đặt ra đối với Việt Nam trong cục diện thế giới đa cực hiện nay.",
+    "baremSections": [
+      {
+        "title": "Bản chất đường lối đối ngoại thời kỳ Đổi mới",
+        "score": "1,25 điểm",
+        "items": [
+          {
+            "text": "Triển khai đồng bộ ba trụ cột: đối ngoại Đảng, ngoại giao Nhà nước và đối ngoại nhân dân.",
+            "points": "0,25đ"
+          },
+          {
+            "text": "Kiên định nguyên tắc độc lập, tự chủ, kết hợp nhuần nhuyễn nội lực với ngoại lực theo triết lý \"Dĩ bất biến, ứng vạn biến\".",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Phương châm \"đa phương hóa, đa dạng hóa\", không lệ thuộc vào một thị trường hay đối tác duy nhất, góp phần đưa Việt Nam thiết lập quan hệ ngoại giao với 195 quốc gia và 16 Đối tác Chiến lược Toàn diện đến năm 2026.",
+            "points": "0,5đ"
+          }
+        ]
+      },
+      {
+        "title": "Cơ hội trong xu thế đa cực",
+        "score": "0,875 điểm",
+        "items": [
+          {
+            "text": "Mở rộng không gian phát triển, thu hút vốn FDI, chuyển giao công nghệ cao (AI, bán dẫn) và tham gia các hiệp định thương mại tự do thế hệ mới (CPTPP, EVFTA).",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Tăng cường quyền tự chủ chiến lược và nâng cao vị thế quốc tế tại Liên hợp quốc, ASEAN.",
+            "points": "0,375đ"
+          }
+        ]
+      },
+      {
+        "title": "Thách thức trong xu thế đa cực",
+        "score": "0,875 điểm",
+        "items": [
+          {
+            "text": "Nguy cơ bị lôi kéo, chịu sức ép cạnh tranh chiến lược giữa các cường quốc.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Áp lực cạnh tranh kinh tế, nguy cơ xói mòn bản sắc văn hóa và thách thức an ninh phi truyền thống (an ninh mạng, biến đổi khí hậu).",
+            "points": "0,375đ"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,98 @@
+{
+  "intro": "Từ năm học 2024–2025, khi Chương trình GDPT 2018 được triển khai đồng bộ ở cả ba khối lớp THPT, kỳ thi chọn Học sinh giỏi (HSG) môn Lịch sử không còn là cuộc đua học thuộc lòng niên biểu hay viết văn kể lể dài dòng. Giám khảo chấm bài tự luận theo từng ý thành phần (chia lẻ đến 0,25 điểm hoặc 0,125 điểm) dựa trên sự xuất hiện của các cụm từ khóa bản chất và tư duy lập luận biện chứng. Với người học xuất phát từ con số 0, đặc biệt là học sinh khối Tự nhiên hoặc Tin học có quỹ thời gian hạn chế và chữ viết tay chưa đẹp, chiến lược tối ưu là chuyển hóa tư duy hệ thống thành cấu trúc bài làm chuẩn hóa.",
+  "roadmap": {
+    "title": "1.1. Lộ trình ôn tập 3 chặng (12 tuần, 45–60 phút/ngày)",
+    "intro": "Thay vì đọc dàn trải toàn bộ 19 chủ đề cốt lõi và 9 chuyên đề học tập từ đầu đến cuối, người học nên tập trung theo tỷ trọng khảo thí phổ biến: 70% Lịch sử Việt Nam và 30% Lịch sử Thế giới, ưu tiên trọng số cao nhất cho Lớp 12, tiếp đến là Lớp 11 và Lớp 10. Quỹ thời gian 45–60 phút mỗi ngày trong 12 tuần (tương đương 84 ngày) được chia thành 3 chặng khép kín.",
+    "stages": [
+      {
+        "stage": "Chặng 1: Nạp khung nền",
+        "duration": "Tuần 1–4 (28 ngày)",
+        "coreGoal": "Nắm chắc trục thời gian, khung sự kiện lõi và bản chất; bỏ qua tiểu tiết vụn vặt.",
+        "focus": "Tuần 1: Lớp 12 (Liên hợp quốc, Trật tự I-an-ta, Đa cực, ASEAN). Tuần 2: Lớp 12 (Cách mạng tháng Tám, Chống Pháp, Chống Mỹ, Bảo vệ Tổ quốc sau 1975). Tuần 3: Lớp 12 (Đổi mới 1986, Đối ngoại, Hồ Chí Minh). Tuần 4: Lớp 11 (Chiến tranh BVTQ–GPDT, 3 cuộc cải cách, Biển Đông) và Lớp 10 (CMCN, Văn minh Đại Việt, Cộng đồng dân tộc). Mỗi ngày 20 phút lọc từ khóa, 20 phút nén thành bảng 3 cột, 10 phút tự truy xuất.",
+        "output": "12–15 tờ sơ đồ khung (tối đa 1–2 mặt A4/chủ đề)."
+      },
+      {
+        "stage": "Chặng 2: Ghép ý nâng cao",
+        "duration": "Tuần 5–8 (28 ngày)",
+        "coreGoal": "Chuyển từ nhớ sự kiện sang phân tích bản chất, so sánh đa chiều, đọc hiểu tư liệu và nạp Chuyên đề học tập.",
+        "focus": "Tuần 5: Dạng Phân tích & mở rộng Lớp 11 (CNTB, CNXH). Tuần 6: Dạng So sánh đa chiều (8 cặp kinh điển + 3 nguyên nhân khác biệt). Tuần 7: Dạng Khai thác tư liệu (văn kiện, số liệu, nhận định). Tuần 8: Dạng Liên hệ thực tiễn & Chuyên đề (Nhà nước – Pháp luật, Danh nhân, Hội nhập). Mỗi ngày 15 phút ôn truy xuất cũ, 30 phút lập dàn ý có gắn điểm, 15 phút viết 1 đoạn 3 tầng.",
+        "output": "Sổ tay 25–30 khung dàn ý xương sống phủ trọn 4 dạng câu hỏi."
+      },
+      {
+        "stage": "Chặng 3: Luyện đề & Phản xạ tư liệu",
+        "duration": "Tuần 9–12 (28 ngày)",
+        "coreGoal": "Rèn tốc độ viết tay, quản trị quỹ giờ 150–180 phút, xử lý câu hỏi lạ và chuẩn hóa trình bày giấy thi.",
+        "focus": "Tuần 9–10: Luyện đề tách câu theo bộ đề Sở/Cụm 2024–2026 (bấm giờ chặt 25–30 phút/câu). Tuần 11: Thi thử toàn phần cuối tuần đúng thời lượng thật trên giấy A3 gập đôi. Tuần 12: Rà soát sổ tay từ khóa, ổn định tốc độ viết tách nét và kiểm tra bút. Ngày thường 30 phút viết tay + 20 phút tự đối chiếu barem.",
+        "output": "Tối thiểu 3 bài thi thử hoàn chỉnh và phản xạ phân tích lệnh hỏi trong 60 giây."
+      }
+    ]
+  },
+  "argumentFormula": {
+    "title": "1.2. Công thức Khối lập luận 3 tầng ([Chốt từ khóa] -> [Dẫn chứng] -> [Ý nghĩa])",
+    "intro": "Để khắc phục lối viết kể chuyện dài dòng nhưng thiếu điểm, mỗi đoạn văn triển khai một luận điểm trong bài thi tự luận phải giới hạn gọn trong khoảng 8–12 dòng giấy thi và tổ chức theo mô hình Khối lập luận 3 tầng (tương đương cấu trúc Claim – Evidence – Impact):",
+    "layers": [
+      {
+        "title": "Tầng 1 — Chốt từ khóa (1–2 câu mở đoạn theo lối diễn dịch)",
+        "detail": "Đưa thẳng từ khóa bản chất nằm trong barem chấm ra ngay câu đầu tiên, không rào đón vòng vo. Tầng này giúp giám khảo nhận diện ngay luận điểm cần cho điểm."
+      },
+      {
+        "title": "Tầng 2 — Dẫn chứng sự kiện ngắn (2–4 câu thân đoạn)",
+        "detail": "Chỉ chọn 1–2 sự kiện, mốc thời gian hoặc cứ liệu tiêu biểu, chính xác nhất để chứng minh cho luận điểm vừa nêu. Tuyệt đối tránh kể lan man diễn biến chiến dịch vì vừa tốn thời gian vừa dễ sai chi tiết."
+      },
+      {
+        "title": "Tầng 3 — Ý nghĩa và chốt quy luật (1–2 câu kết đoạn theo lối quy nạp)",
+        "detail": "Giải thích tác động trực tiếp, bước ngoặt cục diện hoặc quy luật lịch sử rút ra từ dẫn chứng. Đây là tầng tạo ra sự phân hóa điểm số giữa cấp Trường và cấp Tỉnh."
+      }
+    ]
+  },
+  "examPaperUIUX": {
+    "title": "1.3. Quy chuẩn \"UI/UX giấy thi\" cho người chữ xấu",
+    "intro": "Giám khảo tự luận môn Lịch sử phải chấm số lượng lớn bài thi trong thời gian ngắn nên thường đọc lướt để quét các cụm từ khóa định danh. Một bài viết có chữ tay không đẹp vẫn đạt điểm cao nếu tuân thủ nghiêm ngặt bộ quy tắc trình bày sau:",
+    "rules": [
+      {
+        "id": "rule-1",
+        "title": "Quy tắc nới khoảng cách chữ và chống dính nét",
+        "detail": "Giữ thân chữ đứng thẳng hơn, phóng kích cỡ chữ cao khoảng một nửa đến hai phần ba chiều cao dòng kẻ và chủ động tăng khoảng cách giữa hai từ rộng hơn thói quen thường ngày để tránh các nét chữ dính bết vào nhau."
+      },
+      {
+        "id": "rule-2",
+        "title": "Quy tắc giãn dòng bằng \"Dòng trống phân vùng\"",
+        "detail": "Chủ động để trống một dòng trắng hoàn toàn giữa các phần chuyển ý lớn: giữa câu này với câu kia, giữa ý nhỏ a) và b), giữa Mở bài – Thân bài – Kết bài, cũng như trước và sau mỗi bảng so sánh."
+      },
+      {
+        "id": "rule-3",
+        "title": "Quy tắc trần 12 dòng/đoạn và phân cấp 4 tầng",
+        "detail": "Không viết khối văn đặc kín trang giấy; mỗi đoạn luận điểm không quá 12 dòng. Sử dụng thống nhất hệ thống ký hiệu phân tầng: Cấp 1 (Câu 1:, Câu 2: sát lề trái) → Cấp 2 (a), b) hoặc 1., 2.) → Cấp 3 (gạch đầu dòng - thụt lề ~1,5 cm) → Cấp 4 (dấu cộng + thụt sâu hơn khi tách sự kiện con)."
+      },
+      {
+        "id": "rule-4",
+        "title": "Quy tắc \"Tiêu đề hóa luận điểm\" bằng chữ thường",
+        "detail": "Do quy chế cấm dùng hai màu mực hoặc ký hiệu trang trí riêng, hãy đặt cụm từ khóa định danh ngay đầu đoạn trước dấu hai chấm (ví dụ: 1. Về mặt chính trị và đường lối lãnh đạo: ...) để giám khảo rà dọc lề trái là thu đủ ý."
+      },
+      {
+        "id": "rule-5",
+        "title": "Quy tắc kẻ bảng bằng chính bút mực viết bài",
+        "detail": "Mang theo thước kẻ nhựa trong suốt để kẻ bảng so sánh sắc nét bằng chính cây bút mực đang viết (tuyệt đối không kẻ bảng bằng bút chì). Chia cột Tiêu chí chiếm 20–25% bề ngang trang, phần còn lại chia đều cho hai đối tượng và kẻ vạch ngang tách từng hàng tiêu chí."
+      },
+      {
+        "id": "rule-6",
+        "title": "Chọn bút và cỡ ngòi cho giấy thi mỏng (~70 gsm)",
+        "detail": "Giấy thi tự luận khổ A3 chuẩn Bộ GD&ĐT thường là giấy Fort định lượng khoảng 70 gsm, dễ thấm mực lỏng sang mặt sau. Ưu tiên hàng đầu là bút bi mực dầu lai (Hybrid Ink) cỡ ngòi 0,5 mm (như Uni Jetstream, Pilot Acroball, Pentel Vicuna) hoặc bút bi mực dầu phổ thông cỡ ngòi 0,5 mm (như Thiên Long TL-027, Pro-027, TL-095) vì lướt êm, khô tức thì, nét thanh chống dính chữ. Nếu dùng bút Gel khô nhanh (0,5 mm) phải thử trước trên giấy 70 gsm; tránh tuyệt đối bút bi nước (Rollerball) và bút máy mực lỏng. Luôn mang sẵn 3–4 cây cùng mã, cùng một màu mực (xanh hoặc đen)."
+      },
+      {
+        "id": "rule-7",
+        "title": "Quy tắc sửa sai văn minh",
+        "detail": "Cấm tuyệt đối bút xóa. Khi viết nhầm, chỉ gạch duy nhất một đường ngang thanh mảnh xuyên giữa chữ sai rồi viết tiếp ngay phía sau; nếu sai cả đoạn nhiều dòng, gạch gọn một đường chéo xuyên qua khối đó."
+      }
+    ],
+    "mistakesToAvoid": [
+      "Dùng bút xóa hoặc viết hai màu mực khác nhau",
+      "Tạo ký hiệu lạ, vẽ khung trang trí, gạch chân cầu kỳ dễ bị nghi vấn đánh dấu bài",
+      "Viết đặc kín trang giấy không tách đoạn",
+      "Không ghi rõ số câu, số ý hoặc tự ý đảo thứ tự mà quên nhãn",
+      "Bôi đen ma trận khi sửa sai và viết chen vào khe dòng",
+      "Viết tắt tùy tiện các thuật ngữ tiếng Việt (như \"CMT8\", \"KCCP\", \"CNXH\", \"ko\", \"đc\") — chỉ được viết tắt các tên quốc tế thông dụng trong SGK như ASEAN, WTO, EU, NATO, UNCLOS 1982",
+      "Bỏ lửng câu kết luận trả lời trực tiếp lệnh hỏi và quên kiểm tra tổng số tờ giấy thi ở cuối giờ"
+    ]
+  }
+}

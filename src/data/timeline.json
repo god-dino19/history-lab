@@ -1,0 +1,660 @@
+[
+  {
+    "id": "tl-1",
+    "year": "Thế kỷ VII TCN – 179 TCN",
+    "grade": "10",
+    "level": "CAP_TRUONG",
+    "scope": "VN",
+    "title": "Hình thành Văn minh Văn Lang – Âu Lạc",
+    "causalChain": {
+      "context": "Nhu cầu trị thủy nông nghiệp lúa nước và chống ngoại xâm",
+      "action": "Sự ra đời nhà nước sơ khai cùng văn hóa Đông Sơn",
+      "impact": "Đặt nền tảng bản sắc và truyền thống yêu nước Việt Nam."
+    },
+    "summary": "Nhu cầu trị thủy nông nghiệp lúa nước và chống ngoại xâm → Sự ra đời nhà nước sơ khai cùng văn hóa Đông Sơn → Đặt nền tảng bản sắc và truyền thống yêu nước Việt Nam."
+  },
+  {
+    "id": "tl-2",
+    "year": "938",
+    "grade": "10",
+    "level": "CAP_TRUONG",
+    "scope": "VN",
+    "title": "Chiến thắng Bạch Đằng của Ngô Quyền",
+    "causalChain": {
+      "context": "Hơn 1000 năm Bắc thuộc đặt yêu cầu khôi phục chủ quyền",
+      "action": "Đánh tan quân Nam Hán trên sông Bạch Đằng",
+      "impact": "Chấm dứt hoàn toàn ách đô hộ phương Bắc, mở ra kỷ nguyên độc lập tự chủ và Văn minh Đại Việt."
+    },
+    "summary": "Hơn 1000 năm Bắc thuộc đặt yêu cầu khôi phục chủ quyền → Đánh tan quân Nam Hán trên sông Bạch Đằng → Chấm dứt hoàn toàn ách đô hộ phương Bắc, mở ra kỷ nguyên độc lập tự chủ và Văn minh Đại Việt."
+  },
+  {
+    "id": "tl-3",
+    "year": "1010",
+    "grade": "10",
+    "level": "CAP_TRUONG",
+    "scope": "VN",
+    "title": "Lý Công Uẩn dời đô ra Thăng Long",
+    "causalChain": {
+      "context": "Yêu cầu mở rộng không gian phát triển đất nước thời Lý",
+      "action": "Ban Chiếu dời đô từ Hoa Lư ra Đại La (Thăng Long)",
+      "impact": "Mở ra thời kỳ phát triển rực rỡ, toàn diện của Văn minh Đại Việt."
+    },
+    "summary": "Yêu cầu mở rộng không gian phát triển đất nước thời Lý → Ban Chiếu dời đô từ Hoa Lư ra Đại La (Thăng Long) → Mở ra thời kỳ phát triển rực rỡ, toàn diện của Văn minh Đại Việt."
+  },
+  {
+    "id": "tl-4",
+    "year": "1042",
+    "grade": "10",
+    "level": "CAP_CUM",
+    "scope": "VN",
+    "title": "Nhà Lý ban hành bộ Hình thư",
+    "causalChain": {
+      "context": "Nhu cầu quản lý xã hội và bảo vệ sản xuất nông nghiệp",
+      "action": "Ban hành bộ luật thành văn đầu tiên của Đại Việt",
+      "impact": "Đặt nền móng cho truyền thống pháp chế phong kiến dân tộc."
+    },
+    "summary": "Nhu cầu quản lý xã hội và bảo vệ sản xuất nông nghiệp → Ban hành bộ luật thành văn đầu tiên của Đại Việt → Đặt nền móng cho truyền thống pháp chế phong kiến dân tộc."
+  },
+  {
+    "id": "tl-5",
+    "year": "1070 / 1076",
+    "grade": "10",
+    "level": "CAP_CUM",
+    "scope": "VN",
+    "title": "Lập Văn Miếu – Quốc Tử Giám",
+    "causalChain": {
+      "context": "Yêu cầu đào tạo nhân tài xây dựng bộ máy nhà nước",
+      "action": "Thành lập Văn Miếu (1070) và Quốc Tử Giám (1076)",
+      "impact": "Khởi đầu nền giáo dục đại học và khoa cử Nho học chính quy."
+    },
+    "summary": "Yêu cầu đào tạo nhân tài xây dựng bộ máy nhà nước → Thành lập Văn Miếu (1070) và Quốc Tử Giám (1076) → Khởi đầu nền giáo dục đại học và khoa cử Nho học chính quy."
+  },
+  {
+    "id": "tl-6",
+    "year": "1075–1077",
+    "grade": "11",
+    "level": "CAP_TRUONG",
+    "scope": "VN",
+    "title": "Kháng chiến chống Tống thời Lý",
+    "causalChain": {
+      "context": "Nhà Tống ráo riết chuẩn bị xâm lược Đại Việt",
+      "action": "Lý Thường Kiệt thực hiện \"tiên phát chế nhân\" và lập phòng tuyến Như Nguyệt",
+      "impact": "Đập tan ý chí xâm lược, kết thúc chiến tranh bằng hòa bình giữ độc lập lâu dài."
+    },
+    "summary": "Nhà Tống ráo riết chuẩn bị xâm lược Đại Việt → Lý Thường Kiệt thực hiện \"tiên phát chế nhân\" và lập phòng tuyến Như Nguyệt → Đập tan ý chí xâm lược, kết thúc chiến tranh bằng hòa bình giữ độc lập lâu dài."
+  },
+  {
+    "id": "tl-7",
+    "year": "1258, 1285, 1287–1288",
+    "grade": "11",
+    "level": "CAP_TRUONG",
+    "scope": "VN",
+    "title": "Ba lần kháng chiến chống Mông – Nguyên",
+    "causalChain": {
+      "context": "Đế quốc Mông – Nguyên ba lần mở cuộc xâm lược quy mô lớn",
+      "action": "Nhà Trần thực hiện \"vườn không nhà trống\" và đại phá ở Bạch Đằng (1288)",
+      "impact": "Bảo vệ vững chắc độc lập, khẳng định sức mạnh đại đoàn kết dân tộc."
+    },
+    "summary": "Đế quốc Mông – Nguyên ba lần mở cuộc xâm lược quy mô lớn → Nhà Trần thực hiện \"vườn không nhà trống\" và đại phá ở Bạch Đằng (1288) → Bảo vệ vững chắc độc lập, khẳng định sức mạnh đại đoàn kết dân tộc."
+  },
+  {
+    "id": "tl-8",
+    "year": "1397–1407",
+    "grade": "11",
+    "level": "CAP_CUM",
+    "scope": "VN",
+    "title": "Cải cách của Hồ Quý Ly và triều Hồ",
+    "causalChain": {
+      "context": "Nhà Trần suy thoái, nguy cơ xâm lược từ nhà Minh",
+      "action": "Thi hành Hạn điền, Hạn nô, phát hành tiền giấy Thông bảo hội sao",
+      "impact": "Tư tưởng tiến bộ nhưng vội vã gây mất lòng dân, thất bại trước quân Minh (1407)."
+    },
+    "summary": "Nhà Trần suy thoái, nguy cơ xâm lược từ nhà Minh → Thi hành Hạn điền, Hạn nô, phát hành tiền giấy Thông bảo hội sao → Tư tưởng tiến bộ nhưng vội vã gây mất lòng dân, thất bại trước quân Minh (1407)."
+  },
+  {
+    "id": "tl-9",
+    "year": "1418–1427",
+    "grade": "11",
+    "level": "CAP_TRUONG",
+    "scope": "VN",
+    "title": "Khởi nghĩa Lam Sơn",
+    "causalChain": {
+      "context": "20 năm đô hộ tàn bạo của nhà Minh",
+      "action": "Lê Lợi và Nguyễn Trãi lãnh đạo chiến thuật \"vây thành diệt viện\", thắng lớn tại Chi Lăng – Xương Giang",
+      "impact": "Kết thúc ách đô hộ nhà Minh, khôi phục hoàn toàn độc lập dân tộc."
+    },
+    "summary": "20 năm đô hộ tàn bạo của nhà Minh → Lê Lợi và Nguyễn Trãi lãnh đạo chiến thuật \"vây thành diệt viện\", thắng lớn tại Chi Lăng – Xương Giang → Kết thúc ách đô hộ nhà Minh, khôi phục hoàn toàn độc lập dân tộc."
+  },
+  {
+    "id": "tl-10",
+    "year": "1460–1497",
+    "grade": "11",
+    "level": "CAP_CUM",
+    "scope": "VN",
+    "title": "Cải cách toàn diện của vua Lê Thánh Tông",
+    "causalChain": {
+      "context": "Bộ máy hành chính thời đầu Lê sơ còn cồng kềnh",
+      "action": "Bãi bỏ Tể tướng, chia 13 Đạo thừa tuyên, ban hành Quốc triều hình luật (1483)",
+      "impact": "Đưa thể chế quân chủ chuyên chế tập quyền đạt đỉnh cao thịnh trị."
+    },
+    "summary": "Bộ máy hành chính thời đầu Lê sơ còn cồng kềnh → Bãi bỏ Tể tướng, chia 13 Đạo thừa tuyên, ban hành Quốc triều hình luật (1483) → Đưa thể chế quân chủ chuyên chế tập quyền đạt đỉnh cao thịnh trị."
+  },
+  {
+    "id": "tl-11",
+    "year": "Thế kỷ XVII",
+    "grade": "11",
+    "level": "CAP_TRUONG",
+    "scope": "VN",
+    "title": "Chúa Nguyễn lập Đội Hoàng Sa và Đội Bắc Hải",
+    "causalChain": {
+      "context": "Yêu cầu quản lý biển đảo và khai thác hải sản vùng biển Đông",
+      "action": "Cử Đội Hoàng Sa, Bắc Hải ra đo đạc, cắm mốc định kỳ",
+      "impact": "Xác lập chủ quyền nhà nước đầu tiên, liên tục và hòa bình của Việt Nam."
+    },
+    "summary": "Yêu cầu quản lý biển đảo và khai thác hải sản vùng biển Đông → Cử Đội Hoàng Sa, Bắc Hải ra đo đạc, cắm mốc định kỳ → Xác lập chủ quyền nhà nước đầu tiên, liên tục và hòa bình của Việt Nam."
+  },
+  {
+    "id": "tl-12",
+    "year": "1640–1689",
+    "grade": "11",
+    "level": "CAP_TRUONG",
+    "scope": "TG",
+    "title": "Cách mạng tư sản Anh",
+    "causalChain": {
+      "context": "Chế độ chuyên chế Stuart cản trở kinh tế tư bản",
+      "action": "Nội chiến và Chính biến năm 1688",
+      "impact": "Thiết lập thể chế quân chủ lập hiến, mở đường cho kinh tế tư bản phát triển."
+    },
+    "summary": "Chế độ chuyên chế Stuart cản trở kinh tế tư bản → Nội chiến và Chính biến năm 1688 → Thiết lập thể chế quân chủ lập hiến, mở đường cho kinh tế tư bản phát triển."
+  },
+  {
+    "id": "tl-13",
+    "year": "Nửa sau thế kỷ XVIII",
+    "grade": "10",
+    "level": "CAP_TRUONG",
+    "scope": "TG",
+    "title": "Cách mạng công nghiệp lần thứ nhất",
+    "causalChain": {
+      "context": "Nhu cầu tăng năng suất ngành dệt và giao thông ở Anh",
+      "action": "Phát minh máy hơi nước của Giêm Oát",
+      "impact": "Chuyển sản xuất thủ công sang cơ khí hóa, mở ra thời đại công nghiệp."
+    },
+    "summary": "Nhu cầu tăng năng suất ngành dệt và giao thông ở Anh → Phát minh máy hơi nước của Giêm Oát → Chuyển sản xuất thủ công sang cơ khí hóa, mở ra thời đại công nghiệp."
+  },
+  {
+    "id": "tl-14",
+    "year": "1775–1783",
+    "grade": "11",
+    "level": "CAP_CUM",
+    "scope": "TG",
+    "title": "Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ",
+    "causalChain": {
+      "context": "Thực dân Anh kìm hãm kinh tế và áp đặt thuế nặng",
+      "action": "Thông qua Tuyên ngôn Độc lập (1776) và đánh bại quân Anh",
+      "impact": "Thành lập Hợp chúng quốc Hoa Kỳ, mở đường cho chủ nghĩa tư bản ngoài châu Âu."
+    },
+    "summary": "Thực dân Anh kìm hãm kinh tế và áp đặt thuế nặng → Thông qua Tuyên ngôn Độc lập (1776) và đánh bại quân Anh → Thành lập Hợp chúng quốc Hoa Kỳ, mở đường cho chủ nghĩa tư bản ngoài châu Âu."
+  },
+  {
+    "id": "tl-15",
+    "year": "1771–1792",
+    "grade": "11",
+    "level": "CAP_TRUONG",
+    "scope": "VN",
+    "title": "Phong trào Tây Sơn (Rạch Gầm – Xoài Mút 1785, Ngọc Hồi – Đống Đa 1789)",
+    "causalChain": {
+      "context": "Đất nước chia cắt Đàng Trong – Đàng Ngoài và nạn ngoại xâm Xiêm, Thanh",
+      "action": "Quang Trung thực hiện lối đánh thần tốc, táo bạo, bất ngờ",
+      "impact": "Lật đổ các tập đoàn phong kiến, đại phá 5 vạn quân Xiêm và 29 vạn quân Thanh."
+    },
+    "summary": "Đất nước chia cắt Đàng Trong – Đàng Ngoài và nạn ngoại xâm Xiêm, Thanh → Quang Trung thực hiện lối đánh thần tốc, táo bạo, bất ngờ → Lật đổ các tập đoàn phong kiến, đại phá 5 vạn quân Xiêm và 29 vạn quân Thanh."
+  },
+  {
+    "id": "tl-16",
+    "year": "1789–1799",
+    "grade": "11",
+    "level": "CAP_TRUONG",
+    "scope": "TG",
+    "title": "Cách mạng tư sản Pháp",
+    "causalChain": {
+      "context": "Mâu thuẫn gay gắt giữa Đẳng cấp thứ ba với chế độ quân chủ chuyên chế",
+      "action": "Tấn công ngục Ba-xti (14/7/1789), ban hành Tuyên ngôn Nhân quyền và Dân quyền",
+      "impact": "Cuộc cách mạng tư sản triệt để nhất, xóa bỏ tận gốc phong kiến và giải quyết ruộng đất cho nông dân."
+    },
+    "summary": "Mâu thuẫn gay gắt giữa Đẳng cấp thứ ba với chế độ quân chủ chuyên chế → Tấn công ngục Ba-xti (14/7/1789), ban hành Tuyên ngôn Nhân quyền và Dân quyền → Cuộc cách mạng tư sản triệt để nhất, xóa bỏ tận gốc phong kiến và giải quyết ruộng đất cho nông dân."
+  },
+  {
+    "id": "tl-17",
+    "year": "1831–1832",
+    "grade": "11",
+    "level": "CAP_CUM",
+    "scope": "VN",
+    "title": "Cải cách hành chính của vua Minh Mạng",
+    "causalChain": {
+      "context": "Tình trạng phân quyền Bắc Thành, Gia Định Thành sau thống nhất",
+      "action": "Xóa bỏ tổng trấn, chia cả nước thành 30 tỉnh và phủ Thừa Thiên, lập Nội các và Cơ mật viện",
+      "impact": "Hoàn thiện thống nhất hành chính từ trung ương đến địa phương."
+    },
+    "summary": "Tình trạng phân quyền Bắc Thành, Gia Định Thành sau thống nhất → Xóa bỏ tổng trấn, chia cả nước thành 30 tỉnh và phủ Thừa Thiên, lập Nội các và Cơ mật viện → Hoàn thiện thống nhất hành chính từ trung ương đến địa phương."
+  },
+  {
+    "id": "tl-18",
+    "year": "1868",
+    "grade": "11",
+    "level": "CAP_CUM",
+    "scope": "TG",
+    "title": "Cải cách của Rama V ở Xiêm (bắt đầu từ Rama IV năm 1851)",
+    "causalChain": {
+      "context": "Nguy cơ bị thực dân Anh và Pháp xâm lược",
+      "action": "Cải cách toàn diện theo mô hình phương Tây kết hợp ngoại giao \"nước đệm\"",
+      "impact": "Giúp Xiêm trở thành quốc gia Đông Nam Á duy nhất giữ được độc lập tương đối."
+    },
+    "summary": "Nguy cơ bị thực dân Anh và Pháp xâm lược → Cải cách toàn diện theo mô hình phương Tây kết hợp ngoại giao \"nước đệm\" → Giúp Xiêm trở thành quốc gia Đông Nam Á duy nhất giữ được độc lập tương đối."
+  },
+  {
+    "id": "tl-19",
+    "year": "Nửa sau thế kỷ XIX",
+    "grade": "10",
+    "level": "CAP_CUM",
+    "scope": "TG",
+    "title": "Cách mạng công nghiệp lần thứ hai",
+    "causalChain": {
+      "context": "Nhu cầu mở rộng sản xuất quy mô lớn",
+      "action": "Phát minh động cơ điện và động cơ đốt trong",
+      "impact": "Chuyển nền sản xuất sang điện khí hóa và sản xuất dây chuyền hàng loạt."
+    },
+    "summary": "Nhu cầu mở rộng sản xuất quy mô lớn → Phát minh động cơ điện và động cơ đốt trong → Chuyển nền sản xuất sang điện khí hóa và sản xuất dây chuyền hàng loạt."
+  },
+  {
+    "id": "tl-20",
+    "year": "05/06/1911",
+    "grade": "12",
+    "level": "CAP_TRUONG",
+    "scope": "VN",
+    "title": "Nguyễn Tất Thành ra đi tìm đường cứu nước",
+    "causalChain": {
+      "context": "Khủng hoảng đường lối cứu nước cuối thế kỷ XIX – đầu XX",
+      "action": "Rời bến Nhà Rồng sang phương Tây khảo sát thực tiễn",
+      "impact": "Mở đầu hành trình tìm ra con đường cách mạng vô sản cho dân tộc."
+    },
+    "summary": "Khủng hoảng đường lối cứu nước cuối thế kỷ XIX – đầu XX → Rời bến Nhà Rồng sang phương Tây khảo sát thực tiễn → Mở đầu hành trình tìm ra con đường cách mạng vô sản cho dân tộc."
+  },
+  {
+    "id": "tl-21",
+    "year": "11/1917 & 1922",
+    "grade": "11",
+    "level": "CAP_TRUONG",
+    "scope": "TG",
+    "title": "Cách mạng tháng Mười Nga và thành lập Liên bang Xô viết",
+    "causalChain": {
+      "context": "Mâu thuẫn xã hội Nga và nhu cầu liên kết bảo vệ thành quả cách mạng",
+      "action": "Lật đổ Chính phủ tư sản (1917) và thành lập Liên Xô (30/12/1922)",
+      "impact": "Khai sinh nhà nước XHCN đầu tiên, tạo sức mạnh tổng hợp bảo vệ và xây dựng CNXH."
+    },
+    "summary": "Mâu thuẫn xã hội Nga và nhu cầu liên kết bảo vệ thành quả cách mạng → Lật đổ Chính phủ tư sản (1917) và thành lập Liên Xô (30/12/1922) → Khai sinh nhà nước XHCN đầu tiên, tạo sức mạnh tổng hợp bảo vệ và xây dựng CNXH."
+  },
+  {
+    "id": "tl-22",
+    "year": "07/1920",
+    "grade": "12",
+    "level": "CAP_CUM",
+    "scope": "VN",
+    "title": "Nguyễn Ái Quốc đọc Sơ thảo Luận cương của Lê-nin",
+    "causalChain": {
+      "context": "Bế tắc về con đường giải phóng dân tộc",
+      "action": "Tiếp cận Luận cương về vấn đề dân tộc và thuộc địa",
+      "impact": "Tìm thấy con đường cứu nước đúng đắn: cách mạng vô sản."
+    },
+    "summary": "Bế tắc về con đường giải phóng dân tộc → Tiếp cận Luận cương về vấn đề dân tộc và thuộc địa → Tìm thấy con đường cứu nước đúng đắn: cách mạng vô sản."
+  },
+  {
+    "id": "tl-23",
+    "year": "02/1930",
+    "grade": "12",
+    "level": "CAP_TRUONG",
+    "scope": "VN",
+    "title": "Thành lập Đảng Cộng sản Việt Nam",
+    "causalChain": {
+      "context": "Sự phát triển phong trào công nhân và yêu nước cùng ba tổ chức cộng sản riêng rẽ",
+      "action": "Nguyễn Ái Quốc chủ trì hợp nhất và soạn Cương lĩnh chính trị đầu tiên",
+      "impact": "Chấm dứt khủng hoảng đường lối và giai cấp lãnh đạo cách mạng."
+    },
+    "summary": "Sự phát triển phong trào công nhân và yêu nước cùng ba tổ chức cộng sản riêng rẽ → Nguyễn Ái Quốc chủ trì hợp nhất và soạn Cương lĩnh chính trị đầu tiên → Chấm dứt khủng hoảng đường lối và giai cấp lãnh đạo cách mạng."
+  },
+  {
+    "id": "tl-24",
+    "year": "05/1941",
+    "grade": "12",
+    "level": "CAP_CUM",
+    "scope": "VN",
+    "title": "Hội nghị Trung ương 8 và thành lập Mặt trận Việt Minh",
+    "causalChain": {
+      "context": "Chiến tranh thế giới thứ hai lan rộng, Nhật vào Đông Dương",
+      "action": "Đặt nhiệm vụ giải phóng dân tộc lên hàng đầu, lập Mặt trận Việt Minh",
+      "impact": "Hoàn chỉnh chuyển hướng chỉ đạo chiến lược chuẩn bị trực tiếp cho Tổng khởi nghĩa."
+    },
+    "summary": "Chiến tranh thế giới thứ hai lan rộng, Nhật vào Đông Dương → Đặt nhiệm vụ giải phóng dân tộc lên hàng đầu, lập Mặt trận Việt Minh → Hoàn chỉnh chuyển hướng chỉ đạo chiến lược chuẩn bị trực tiếp cho Tổng khởi nghĩa."
+  },
+  {
+    "id": "tl-25",
+    "year": "02/1945 & 10/1945",
+    "grade": "12",
+    "level": "CAP_TRUONG",
+    "scope": "TG",
+    "title": "Hội nghị I-an-ta và thành lập Liên hợp quốc",
+    "causalChain": {
+      "context": "Chiến tranh thế giới thứ hai bước vào giai đoạn kết thúc",
+      "action": "Phân chia phạm vi ảnh hưởng tại I-an-ta (2/1945) và Hiến chương LHQ có hiệu lực (24/10/1945)",
+      "impact": "Xác lập Trật tự hai cực I-an-ta và cơ chế an ninh đa phương toàn cầu."
+    },
+    "summary": "Chiến tranh thế giới thứ hai bước vào giai đoạn kết thúc → Phân chia phạm vi ảnh hưởng tại I-an-ta (2/1945) và Hiến chương LHQ có hiệu lực (24/10/1945) → Xác lập Trật tự hai cực I-an-ta và cơ chế an ninh đa phương toàn cầu."
+  },
+  {
+    "id": "tl-26",
+    "year": "08–09/1945",
+    "grade": "12",
+    "level": "CAP_TRUONG",
+    "scope": "VN",
+    "title": "Cách mạng tháng Tám thành công và Tuyên ngôn Độc lập (2/9/1945)",
+    "causalChain": {
+      "context": "Nhật đầu hàng Đồng minh tạo khoảng trống quyền lực",
+      "action": "Tổng khởi nghĩa toàn quốc thành công nhanh chóng",
+      "impact": "Chấm dứt chế độ thực dân – phong kiến, khai sinh nước Việt Nam Dân chủ Cộng hòa."
+    },
+    "summary": "Nhật đầu hàng Đồng minh tạo khoảng trống quyền lực → Tổng khởi nghĩa toàn quốc thành công nhanh chóng → Chấm dứt chế độ thực dân – phong kiến, khai sinh nước Việt Nam Dân chủ Cộng hòa."
+  },
+  {
+    "id": "tl-27",
+    "year": "06/03/1946 & 19/12/1946",
+    "grade": "12",
+    "level": "CAP_CUM",
+    "scope": "VN",
+    "title": "Hiệp định Sơ bộ và Lời kêu gọi toàn quốc kháng chiến",
+    "causalChain": {
+      "context": "Tình thế \"ngàn cân treo sợi tóc\" trước quân Tưởng và Pháp",
+      "action": "Hòa với Pháp để đuổi Tưởng (6/3/1946), sau đó phát động toàn quốc kháng chiến (19/12/1946)",
+      "impact": "Mở đầu cuộc kháng chiến trường kỳ chống thực dân Pháp."
+    },
+    "summary": "Tình thế \"ngàn cân treo sợi tóc\" trước quân Tưởng và Pháp → Hòa với Pháp để đuổi Tưởng (6/3/1946), sau đó phát động toàn quốc kháng chiến (19/12/1946) → Mở đầu cuộc kháng chiến trường kỳ chống thực dân Pháp."
+  },
+  {
+    "id": "tl-28",
+    "year": "1947",
+    "grade": "12",
+    "level": "CAP_TRUONG",
+    "scope": "TG",
+    "title": "Thông điệp Tơ-ru-man phát động Chiến tranh lạnh",
+    "causalChain": {
+      "context": "Mâu thuẫn chiến lược giữa Mỹ và Liên Xô sau Thế chiến II",
+      "action": "Mỹ đề ra chiến lược ngăn chặn và Kế hoạch Mác-san",
+      "impact": "Chia rẽ thế giới thành hai khối đối đầu kinh tế và quân sự kéo dài hơn 4 thập kỷ."
+    },
+    "summary": "Mâu thuẫn chiến lược giữa Mỹ và Liên Xô sau Thế chiến II → Mỹ đề ra chiến lược ngăn chặn và Kế hoạch Mác-san → Chia rẽ thế giới thành hai khối đối đầu kinh tế và quân sự kéo dài hơn 4 thập kỷ."
+  },
+  {
+    "id": "tl-29",
+    "year": "1947 & 1950",
+    "grade": "12",
+    "level": "CAP_CUM",
+    "scope": "VN",
+    "title": "Chiến dịch Việt Bắc (1947) và Chiến dịch Biên giới (1950)",
+    "causalChain": {
+      "context": "Thực dân Pháp thực hiện \"đánh nhanh thắng nhanh\" và bao vây căn cứ địa",
+      "action": "Đánh bại tiến công tại Việt Bắc (1947) và khai thông biên giới Việt – Trung (1950)",
+      "impact": "Phá sản \"đánh nhanh thắng nhanh\" và giành thế chủ động trên chiến trường chính Bắc Bộ."
+    },
+    "summary": "Thực dân Pháp thực hiện \"đánh nhanh thắng nhanh\" và bao vây căn cứ địa → Đánh bại tiến công tại Việt Bắc (1947) và khai thông biên giới Việt – Trung (1950) → Phá sản \"đánh nhanh thắng nhanh\" và giành thế chủ động trên chiến trường chính Bắc Bộ."
+  },
+  {
+    "id": "tl-30",
+    "year": "07/05/1954 & 21/07/1954",
+    "grade": "12",
+    "level": "CAP_TRUONG",
+    "scope": "VN",
+    "title": "Chiến thắng Điện Biên Phủ và Hiệp định Giơ-ne-vơ",
+    "causalChain": {
+      "context": "Kế hoạch Na-va tập trung binh lực tại Điện Biên Phủ",
+      "action": "56 ngày đêm tiến công đập tan tập đoàn cứ điểm mạnh nhất Đông Dương",
+      "impact": "Kết thúc thắng lợi kháng chiến chống Pháp, giải phóng hoàn toàn miền Bắc."
+    },
+    "summary": "Kế hoạch Na-va tập trung binh lực tại Điện Biên Phủ → 56 ngày đêm tiến công đập tan tập đoàn cứ điểm mạnh nhất Đông Dương → Kết thúc thắng lợi kháng chiến chống Pháp, giải phóng hoàn toàn miền Bắc."
+  },
+  {
+    "id": "tl-31",
+    "year": "1960 & 1965–1968",
+    "grade": "12",
+    "level": "CAP_CUM",
+    "scope": "VN",
+    "title": "Phong trào Đồng khởi (1960) và Tổng tiến công Mậu Thân (1968)",
+    "causalChain": {
+      "context": "Mỹ dựng chính quyền Sài Gòn và leo thang chiến tranh xâm lược thực dân mới",
+      "action": "Nổi dậy chuyển từ giữ gìn lực lượng sang thế tiến công (1960) và giáng đòn Mậu Thân (1968)",
+      "impact": "Làm phá sản các chiến lược chiến tranh của Mỹ, buộc Mỹ phải đàm phán tại Pa-ri."
+    },
+    "summary": "Mỹ dựng chính quyền Sài Gòn và leo thang chiến tranh xâm lược thực dân mới → Nổi dậy chuyển từ giữ gìn lực lượng sang thế tiến công (1960) và giáng đòn Mậu Thân (1968) → Làm phá sản các chiến lược chiến tranh của Mỹ, buộc Mỹ phải đàm phán tại Pa-ri."
+  },
+  {
+    "id": "tl-32",
+    "year": "08/08/1967",
+    "grade": "12",
+    "level": "CAP_TRUONG",
+    "scope": "TG",
+    "title": "Thành lập Hiệp hội các quốc gia Đông Nam Á (ASEAN)",
+    "causalChain": {
+      "context": "Nhu cầu tự cường khu vực, hạn chế sự chi phối của nước lớn",
+      "action": "5 nước sáng lập ký Tuyên bố Băng Cốc",
+      "impact": "Đặt nền móng cho tiến trình liên kết hòa bình và hợp tác tại Đông Nam Á."
+    },
+    "summary": "Nhu cầu tự cường khu vực, hạn chế sự chi phối của nước lớn → 5 nước sáng lập ký Tuyên bố Băng Cốc → Đặt nền móng cho tiến trình liên kết hòa bình và hợp tác tại Đông Nam Á."
+  },
+  {
+    "id": "tl-33",
+    "year": "Nửa sau thế kỷ XX",
+    "grade": "10",
+    "level": "CAP_CUM",
+    "scope": "TG",
+    "title": "Cách mạng công nghiệp lần thứ ba",
+    "causalChain": {
+      "context": "Nhu cầu tự động hóa và xử lý thông tin",
+      "action": "Phát minh máy tính điện tử, Internet và công nghệ vũ trụ",
+      "impact": "Mở ra kỷ nguyên nền văn minh thông tin."
+    },
+    "summary": "Nhu cầu tự động hóa và xử lý thông tin → Phát minh máy tính điện tử, Internet và công nghệ vũ trụ → Mở ra kỷ nguyên nền văn minh thông tin."
+  },
+  {
+    "id": "tl-34",
+    "year": "1972 & 27/01/1973",
+    "grade": "12",
+    "level": "CAP_TRUONG",
+    "scope": "VN",
+    "title": "Trận \"Điện Biên Phủ trên không\" và Hiệp định Pa-ri",
+    "causalChain": {
+      "context": "Mỹ mở cuộc tập kích chiến lược đường không bằng B52 ra Hà Nội, Hải Phòng",
+      "action": "Quân dân miền Bắc bắn rơi nhiều máy bay B52 trong 12 ngày đêm",
+      "impact": "Buộc Mỹ ký Hiệp định Pa-ri (27/1/1973) và rút hết quân về nước."
+    },
+    "summary": "Mỹ mở cuộc tập kích chiến lược đường không bằng B52 ra Hà Nội, Hải Phòng → Quân dân miền Bắc bắn rơi nhiều máy bay B52 trong 12 ngày đêm → Buộc Mỹ ký Hiệp định Pa-ri (27/1/1973) và rút hết quân về nước."
+  },
+  {
+    "id": "tl-35",
+    "year": "30/04/1975",
+    "grade": "12",
+    "level": "CAP_TRUONG",
+    "scope": "VN",
+    "title": "Chiến dịch Hồ Chí Minh và Đại thắng mùa Xuân 1975",
+    "causalChain": {
+      "context": "Thời cơ chiến lược sau Hiệp định Pa-ri và Chiến dịch Tây Nguyên",
+      "action": "Tiến công thần tốc, táo bạo, bất ngờ giải phóng Sài Gòn",
+      "impact": "Giải phóng hoàn toàn miền Nam, thống nhất đất nước, đánh bại chủ nghĩa thực dân kiểu mới."
+    },
+    "summary": "Thời cơ chiến lược sau Hiệp định Pa-ri và Chiến dịch Tây Nguyên → Tiến công thần tốc, táo bạo, bất ngờ giải phóng Sài Gòn → Giải phóng hoàn toàn miền Nam, thống nhất đất nước, đánh bại chủ nghĩa thực dân kiểu mới."
+  },
+  {
+    "id": "tl-36",
+    "year": "20/09/1977",
+    "grade": "12",
+    "level": "CAP_CUM",
+    "scope": "VN",
+    "title": "Việt Nam gia nhập Liên hợp quốc",
+    "causalChain": {
+      "context": "Nhu cầu tái thiết đất nước và mở rộng quan hệ quốc tế sau thống nhất",
+      "action": "Trở thành thành viên thứ 149 của Liên hợp quốc",
+      "impact": "Tạo diễn đàn pháp lý quốc tế quan trọng bảo vệ hòa bình và chủ quyền."
+    },
+    "summary": "Nhu cầu tái thiết đất nước và mở rộng quan hệ quốc tế sau thống nhất → Trở thành thành viên thứ 149 của Liên hợp quốc → Tạo diễn đàn pháp lý quốc tế quan trọng bảo vệ hòa bình và chủ quyền."
+  },
+  {
+    "id": "tl-37",
+    "year": "1978",
+    "grade": "11",
+    "level": "CAP_CUM",
+    "scope": "TG",
+    "title": "Trung Quốc khởi xướng Cải cách mở cửa",
+    "causalChain": {
+      "context": "Khủng hoảng kéo dài sau Cách mạng Văn hóa",
+      "action": "Hội nghị Trung ương 3 khóa XI chuyển trọng tâm sang phát triển kinh tế",
+      "impact": "Xây dựng kinh tế thị trường XHCN mang đặc sắc Trung Quốc, vươn lên thành nền kinh tế lớn thứ hai thế giới."
+    },
+    "summary": "Khủng hoảng kéo dài sau Cách mạng Văn hóa → Hội nghị Trung ương 3 khóa XI chuyển trọng tâm sang phát triển kinh tế → Xây dựng kinh tế thị trường XHCN mang đặc sắc Trung Quốc, vươn lên thành nền kinh tế lớn thứ hai thế giới."
+  },
+  {
+    "id": "tl-38",
+    "year": "1975–1989",
+    "grade": "12",
+    "level": "CAP_TRUONG",
+    "scope": "VN",
+    "title": "Đấu tranh bảo vệ biên giới Tây Nam, phía Bắc và Biển Đông",
+    "causalChain": {
+      "context": "Tập đoàn Pôn Pốt xâm phạm Tây Nam; quân Trung Quốc tấn công biên giới phía Bắc (17/2/1979) và đánh chiếm Gạc Ma (14/3/1988)",
+      "action": "Giải phóng Phnôm Pênh (7/1/1979), kiên cường giữ vững 6 tỉnh biên giới và đảo chìm Trường Sa",
+      "impact": "Bảo vệ toàn vẹn lãnh thổ và làm tròn nghĩa vụ quốc tế."
+    },
+    "summary": "Tập đoàn Pôn Pốt xâm phạm Tây Nam; quân Trung Quốc tấn công biên giới phía Bắc (17/2/1979) và đánh chiếm Gạc Ma (14/3/1988) → Giải phóng Phnôm Pênh (7/1/1979), kiên cường giữ vững 6 tỉnh biên giới và đảo chìm Trường Sa → Bảo vệ toàn vẹn lãnh thổ và làm tròn nghĩa vụ quốc tế."
+  },
+  {
+    "id": "tl-39",
+    "year": "12/1986",
+    "grade": "12",
+    "level": "CAP_TRUONG",
+    "scope": "VN",
+    "title": "Đại hội VI đề ra đường lối Đổi mới",
+    "causalChain": {
+      "context": "Khủng hoảng kinh tế – xã hội trầm trọng do cơ chế bao cấp",
+      "action": "Chuyển sang kinh tế thị trường định hướng XHCN, đa phương hóa đối ngoại",
+      "impact": "Đưa Việt Nam thoát khủng hoảng, bước vào kỷ nguyên phát triển và hội nhập."
+    },
+    "summary": "Khủng hoảng kinh tế – xã hội trầm trọng do cơ chế bao cấp → Chuyển sang kinh tế thị trường định hướng XHCN, đa phương hóa đối ngoại → Đưa Việt Nam thoát khủng hoảng, bước vào kỷ nguyên phát triển và hội nhập."
+  },
+  {
+    "id": "tl-40",
+    "year": "1989–1991",
+    "grade": "12",
+    "level": "CAP_TRUONG",
+    "scope": "TG",
+    "title": "Chiến tranh lạnh kết thúc và Liên Xô sụp đổ",
+    "causalChain": {
+      "context": "Chạy đua vũ trang kiệt quệ và sai lầm trong cải tổ",
+      "action": "Bức tường Béc-lin sụp đổ (1989), cuộc gặp Manta (12/1989) và Liên Xô tan rã (12/1991)",
+      "impact": "Chấm dứt Trật tự hai cực I-an-ta, chuyển sang xu thế đa cực."
+    },
+    "summary": "Chạy đua vũ trang kiệt quệ và sai lầm trong cải tổ → Bức tường Béc-lin sụp đổ (1989), cuộc gặp Manta (12/1989) và Liên Xô tan rã (12/1991) → Chấm dứt Trật tự hai cực I-an-ta, chuyển sang xu thế đa cực."
+  },
+  {
+    "id": "tl-41",
+    "year": "28/07/1995",
+    "grade": "12",
+    "level": "CAP_TRUONG",
+    "scope": "VN",
+    "title": "Việt Nam gia nhập ASEAN",
+    "causalChain": {
+      "context": "Nhu cầu phá thế bao vây cấm vận và hòa giải khu vực",
+      "action": "Trở thành thành viên thứ 7 của ASEAN",
+      "impact": "Xóa bỏ đối đầu Đông Dương – ASEAN, mở đầu tiến trình hội nhập quốc tế."
+    },
+    "summary": "Nhu cầu phá thế bao vây cấm vận và hòa giải khu vực → Trở thành thành viên thứ 7 của ASEAN → Xóa bỏ đối đầu Đông Dương – ASEAN, mở đầu tiến trình hội nhập quốc tế."
+  },
+  {
+    "id": "tl-42",
+    "year": "Đầu thế kỷ XXI",
+    "grade": "10",
+    "level": "CAP_CUM",
+    "scope": "TG",
+    "title": "Cách mạng công nghiệp lần thứ tư (4.0)",
+    "causalChain": {
+      "context": "Hội tụ thành tựu kỹ thuật số, vật lý và sinh học",
+      "action": "Đột phá về Trí tuệ nhân tạo (AI), IoT, Dữ liệu lớn, in 3D",
+      "impact": "Chuyển dịch mạnh mẽ sang kinh tế số, đi kèm thách thức an ninh mạng và việc làm."
+    },
+    "summary": "Hội tụ thành tựu kỹ thuật số, vật lý và sinh học → Đột phá về Trí tuệ nhân tạo (AI), IoT, Dữ liệu lớn, in 3D → Chuyển dịch mạnh mẽ sang kinh tế số, đi kèm thách thức an ninh mạng và việc làm."
+  },
+  {
+    "id": "tl-43",
+    "year": "2007",
+    "grade": "12",
+    "level": "CAP_CUM",
+    "scope": "VN",
+    "title": "Việt Nam gia nhập Tổ chức Thương mại Thế giới (WTO)",
+    "causalChain": {
+      "context": "Yêu cầu hội nhập kinh tế toàn cầu sâu rộng",
+      "action": "Trở thành thành viên thứ 150 của WTO",
+      "impact": "Thúc đẩy cải cách thể chế, thu hút vốn FDI và mở rộng thị trường xuất khẩu."
+    },
+    "summary": "Yêu cầu hội nhập kinh tế toàn cầu sâu rộng → Trở thành thành viên thứ 150 của WTO → Thúc đẩy cải cách thể chế, thu hút vốn FDI và mở rộng thị trường xuất khẩu."
+  },
+  {
+    "id": "tl-44",
+    "year": "31/12/2015",
+    "grade": "12",
+    "level": "CAP_TRUONG",
+    "scope": "TG",
+    "title": "Thành lập Cộng đồng ASEAN",
+    "causalChain": {
+      "context": "Nhu cầu nâng tầm liên kết khu vực dựa trên Hiến chương ASEAN (2008)",
+      "action": "Chính thức vận hành 3 trụ cột (APSC, AEC, ASCC)",
+      "impact": "Đưa ASEAN thành thực thể liên kết sâu rộng và giữ vai trò trung tâm khu vực."
+    },
+    "summary": "Nhu cầu nâng tầm liên kết khu vực dựa trên Hiến chương ASEAN (2008) → Chính thức vận hành 3 trụ cột (APSC, AEC, ASCC) → Đưa ASEAN thành thực thể liên kết sâu rộng và giữ vai trò trung tâm khu vực."
+  },
+  {
+    "id": "tl-45",
+    "year": "22/12/2024",
+    "grade": "12",
+    "level": "CAP_TINH",
+    "scope": "VN",
+    "title": "Ban hành Nghị quyết số 57-NQ/TW của Bộ Chính trị",
+    "causalChain": {
+      "context": "Yêu cầu đột phá động lực tăng trưởng mới trong kỷ nguyên 4.0",
+      "action": "Xác định đột phá khoa học công nghệ, đổi mới sáng tạo và chuyển đổi số quốc gia",
+      "impact": "Đặt mục tiêu kinh tế số đạt tối thiểu 30% GDP vào năm 2030 và 50% GDP vào năm 2045."
+    },
+    "summary": "Yêu cầu đột phá động lực tăng trưởng mới trong kỷ nguyên 4.0 → Xác định đột phá khoa học công nghệ, đổi mới sáng tạo và chuyển đổi số quốc gia → Đặt mục tiêu kinh tế số đạt tối thiểu 30% GDP vào năm 2030 và 50% GDP vào năm 2045."
+  },
+  {
+    "id": "tl-46",
+    "year": "26/10/2025",
+    "grade": "12",
+    "level": "CAP_TINH",
+    "scope": "TG",
+    "title": "Timor-Leste gia nhập ASEAN",
+    "causalChain": {
+      "context": "Tiến trình hoàn thiện không gian liên kết toàn khu vực Đông Nam Á",
+      "action": "Timor-Leste chính thức trở thành thành viên thứ 11 của ASEAN",
+      "impact": "Khẳng định sức sống mở rộng và đoàn kết của Cộng đồng ASEAN."
+    },
+    "summary": "Tiến trình hoàn thiện không gian liên kết toàn khu vực Đông Nam Á → Timor-Leste chính thức trở thành thành viên thứ 11 của ASEAN → Khẳng định sức sống mở rộng và đoàn kết của Cộng đồng ASEAN."
+  },
+  {
+    "id": "tl-47",
+    "year": "01/2026",
+    "grade": "12",
+    "level": "CAP_TINH",
+    "scope": "VN",
+    "title": "Đại hội XIV của Đảng và vị thế đối ngoại mới",
+    "causalChain": {
+      "context": "Hội tụ mạng lưới đối ngoại rộng mở và yêu cầu kỷ nguyên số",
+      "action": "Khẳng định đột phá công nghệ cao cùng mạng lưới 195 quốc gia thiết lập quan hệ ngoại giao và 16 Đối tác Chiến lược Toàn diện",
+      "impact": "Tạo bệ phóng thế và lực cho Việt Nam trong giai đoạn phát triển mới."
+    },
+    "summary": "Hội tụ mạng lưới đối ngoại rộng mở và yêu cầu kỷ nguyên số → Khẳng định đột phá công nghệ cao cùng mạng lưới 195 quốc gia thiết lập quan hệ ngoại giao và 16 Đối tác Chiến lược Toàn diện → Tạo bệ phóng thế và lực cho Việt Nam trong giai đoạn phát triển mới."
+  }
+]

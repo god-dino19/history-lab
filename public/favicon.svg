@@ -1,20 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <defs>
-    <linearGradient id="coreGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#8B5CF6" />
-      <stop offset="55%" stop-color="#EC4899" />
-      <stop offset="100%" stop-color="#06B6D4" />
-    </linearGradient>
-    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
-      <stop offset="55%" stop-color="#EC4899" stop-opacity="0.65" />
-      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
-    </radialGradient>
-  </defs>
-  <rect width="64" height="64" rx="16" fill="#070B14" />
-  <rect x="2" y="2" width="60" height="60" rx="14" stroke="url(#coreGrad)" stroke-opacity="0.45" stroke-width="2" />
-  <circle cx="32" cy="32" r="20" fill="url(#coreGlow)" />
-  <path d="M32 13L48.45 22.5V41.5L32 51L15.55 41.5V22.5L32 13Z" stroke="url(#coreGrad)" stroke-width="3" stroke-linejoin="round" />
-  <circle cx="32" cy="32" r="7" fill="#FFFFFF" />
-  <circle cx="32" cy="32" r="4" fill="url(#coreGrad)" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="#991B1B" />
+  <rect x="9" y="9" width="46" height="46" rx="8" fill="none" stroke="#FAF7F2" stroke-opacity="0.45" stroke-width="1.5" />
+  <path d="M21 19h5v11h12V19h5v26h-5V34H26v11h-5V19z" fill="#FAF7F2" />
+  <circle cx="48" cy="48" r="3" fill="#FEF3C7" />
 </svg>

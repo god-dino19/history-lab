@@ -1,296 +1,205 @@
-import { useState, useCallback } from 'react';
+import { useState } from 'react';
 import {
-  LayoutDashboard,
-  Map,
-  Wrench,
-  MonitorCheck,
   BookMarked,
-  Settings as SettingsIcon,
-  Sun,
+  BookOpen,
+  Calendar,
+  Columns3,
+  FileCheck2,
   Moon,
-  CalendarClock,
-  Hexagon,
+  ScrollText,
+  Sun,
 } from 'lucide-react';
-import { useProgress } from './hooks/useProgress';
-import { STUDY_FLOW_MODES } from './data/subjects';
-import Dashboard from './pages/Dashboard';
-import Roadmap from './pages/Roadmap';
-import LessonView from './pages/LessonView';
-import SubjectWorkshop from './pages/SubjectWorkshop';
-import MockExamRoom from './pages/MockExamRoom';
-import MistakeLog from './pages/MistakeLog';
-import Settings from './pages/Settings';
+import { EXAM_LEVELS, useHistoryLab } from './hooks/useHistoryLab';
+import StrategyModule from './modules/StrategyModule';
+import MicroLessonsModule from './modules/MicroLessonsModule';
+import TimelineModule from './modules/TimelineModule';
+import ComparisonModule from './modules/ComparisonModule';
+import GlossaryModule from './modules/GlossaryModule';
+import ExamWorkbenchModule from './modules/ExamWorkbenchModule';
+import microLessons from './data/microLessons.json';
 
-const NAV_TABS = [
-  { id: 'dashboard', label: 'Tổng quan', Icon: LayoutDashboard },
-  { id: 'roadmap', label: 'Lộ trình & Bài học', Icon: Map },
-  { id: 'workshop', label: 'Xưởng Môn Học', Icon: Wrench },
-  { id: 'exam', label: 'Phòng Thi Thử', Icon: MonitorCheck },
-  { id: 'mistakes', label: 'Sổ Tay Lỗi Sai', Icon: BookMarked },
-  { id: 'settings', label: 'Cài đặt', Icon: SettingsIcon },
+const NAV_MODULES = [
+  { id: 'lessons', label: 'Bài học nhỏ', short: 'Bài học', icon: BookOpen },
+  { id: 'strategy', label: 'Chiến thuật & Giấy thi', short: 'Chiến thuật', icon: ScrollText },
+  { id: 'timeline', label: 'Niên biểu', short: 'Niên biểu', icon: Calendar },
+  { id: 'compare', label: 'Ma trận So sánh', short: 'So sánh', icon: Columns3 },
+  { id: 'glossary', label: 'Từ điển 3D', short: 'Thuật ngữ', icon: BookMarked },
+  { id: 'exam', label: 'Luyện đề & Barem', short: 'Luyện đề', icon: FileCheck2 },
 ];
 
-function getNearestCountdown(examDates) {
-  const now = new Date();
-  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-  const tsa = new Date(`${examDates?.tsaDate || '2027-03-20'}T00:00:00`);
-  const hsa = new Date(`${examDates?.hsaDate || '2027-04-03'}T00:00:00`);
-  const tsaDays = Math.max(0, Math.ceil((tsa - today) / (1000 * 60 * 60 * 24)));
-  const hsaDays = Math.max(0, Math.ceil((hsa - today) / (1000 * 60 * 60 * 24)));
-  return tsaDays <= hsaDays
-    ? { label: 'TSA', days: tsaDays }
-    : { label: 'HSA', days: hsaDays };
-}
-
 export default function App() {
-  const {
-    progressMap,
-    notesMap,
-    practiceMap,
-    mockHistory,
-    mistakes,
-    lastLessonId,
-    studyFlowMode,
-    theme,
-    examDates,
-    targets,
-    roadmapStages,
-    streak,
-    todayCount,
-    setStatus,
-    saveNote,
-    saveLessonPractice,
-    addMockResult,
-    addMistake,
-    markMistakeReviewed,
-    deleteMistake,
-    setStudyFlowMode,
-    toggleTheme,
-    setExamDates,
-    setTargets,
-    toggleRoadmapTask,
-    addRoadmapTask,
-    setLastLessonId,
-    exportData,
-    importData,
-    resetData,
-  } = useProgress();
+  const lab = useHistoryLab();
+  const [activeTab, setActiveTab] = useState('lessons');
 
-  const [activeTab, setActiveTab] = useState('dashboard');
-  const [activeLessonId, setActiveLessonId] = useState(null);
-  const [roadmapSubject, setRoadmapSubject] = useState('ALL');
-
-  const handleSelectTab = useCallback((tabId) => {
-    setActiveTab(tabId);
-    setActiveLessonId(null);
-    if (tabId === 'roadmap') {
-      setRoadmapSubject('ALL');
-    }
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  }, []);
-
-  const handleOpenSubject = useCallback((subjectId) => {
-    setRoadmapSubject(subjectId || 'ALL');
-    setActiveLessonId(null);
-    setActiveTab('roadmap');
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  }, []);
-
-  const handleOpenLesson = useCallback(
-    (lessonId) => {
-      if (!lessonId) return;
-      setLastLessonId(lessonId);
-      if (!progressMap[lessonId] || progressMap[lessonId] === 'not_started') {
-        setStatus(lessonId, 'in_progress');
-      }
-      setActiveLessonId(lessonId);
-      setActiveTab('roadmap');
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    },
-    [progressMap, setLastLessonId, setStatus]
-  );
-
-  const nearest = getNearestCountdown(examDates);
+  const activeLevelObj = EXAM_LEVELS.find((l) => l.id === lab.level) || EXAM_LEVELS[0];
 
   return (
-    <div className="min-h-screen flex flex-col text-slate-800 dark:text-slate-100">
-      {/* Sticky Obsidian / Pearl Glass Header */}
-      <header className="sticky top-0 z-40 border-b border-indigo-100/90 dark:border-white/10 bg-white/85 dark:bg-[#070B14]/80 backdrop-blur-xl shadow-xs shadow-indigo-500/5 dark:shadow-none">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6">
-          <div className="py-2.5 flex flex-wrap items-center justify-between gap-2.5">
-            {/* Left: Glowing Core-Hub Logo */}
-            <button
-              type="button"
-              onClick={() => handleSelectTab('dashboard')}
-              className="flex items-center gap-2.5 text-left group cursor-pointer shrink-0"
-            >
-              <div className="relative w-9 h-9 rounded-xl prism-gradient text-white flex items-center justify-center shadow-lg shadow-violet-600/30 group-hover:scale-105 transition-transform">
-                <Hexagon className="w-5 h-5" />
-                <span className="absolute w-2 h-2 rounded-full bg-white shadow-[0_0_8px_#fff]" />
+    <div className="min-h-screen bg-[var(--bg-canvas)] text-[var(--text-primary)]">
+      {/* Archival Top Header */}
+      <header className="sticky top-0 z-30 border-b border-[var(--border-ink)] bg-[var(--bg-surface)]/95 backdrop-blur-md">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6">
+          {/* Top Brand + Level Switcher + Theme Toggle */}
+          <div className="flex flex-wrap items-center justify-between gap-3 py-3">
+            {/* Brand Seal */}
+            <div className="flex items-center gap-3">
+              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[var(--accent-crimson)] font-serif-editorial text-lg font-bold text-[#FAF7F2] shadow-sm">
+                H
               </div>
-              <div className="leading-tight">
-                <div className="text-base font-extrabold tracking-tight text-slate-900 dark:text-white flex items-center gap-2">
-                  <span>Core-Hub</span>
-                  <span className="font-mono text-[10px] font-bold px-2 py-0.5 rounded-full bg-violet-500/10 dark:bg-violet-500/15 text-violet-700 dark:text-violet-300 border border-violet-300/60 dark:border-violet-500/30">
-                    HSA × TSA • 2027
-                  </span>
-                </div>
+              <div>
+                <h1 className="font-serif-editorial text-base font-bold leading-tight tracking-tight sm:text-lg">
+                  History Lab
+                </h1>
+                <p className="text-[11px] text-[var(--text-muted)]">
+                  Nghiên cứu &amp; Ôn thi HSG Lịch sử THPT • GDPT 2018
+                </p>
               </div>
-            </button>
+            </div>
 
-            {/* Center: 6 Floating Nav Tabs */}
-            <nav className="order-3 2xl:order-2 w-full 2xl:w-auto flex items-center justify-start sm:justify-between gap-1.5 p-1.5 rounded-2xl bg-slate-100/90 dark:bg-slate-900/80 border border-indigo-100/80 dark:border-white/10 overflow-x-auto">
-              {NAV_TABS.map(({ id, label, Icon }) => {
-                const isActive = activeTab === id;
-                return (
-                  <button
-                    key={id}
-                    type="button"
-                    onClick={() => handleSelectTab(id)}
-                    className={`sm:flex-1 justify-center px-4 py-2.5 rounded-xl text-sm font-bold inline-flex items-center gap-2 whitespace-nowrap transition cursor-pointer ${
-                      isActive
-                        ? 'prism-gradient text-white shadow-md shadow-violet-600/25'
-                        : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-white dark:hover:bg-white/5'
-                    }`}
-                  >
-                    <Icon className="w-4 h-4 shrink-0" />
-                    <span>{label}</span>
-                  </button>
-                );
-              })}
-            </nav>
-
-            {/* Right: Flow Switcher + Countdown + Theme Toggle */}
-            <div className="order-2 2xl:order-3 flex items-center gap-2 shrink-0">
-              {/* Study Flow Mode Switcher */}
-              <div className="hidden sm:inline-flex p-0.5 rounded-xl bg-slate-100/90 dark:bg-slate-900/90 border border-indigo-100/80 dark:border-white/10">
-                {STUDY_FLOW_MODES.map((m) => {
-                  const active = studyFlowMode === m.id;
-                  const activeCls =
-                    m.id === 'HSA_ONLY'
-                      ? 'hsa-gradient text-white shadow-xs'
-                      : m.id === 'TSA_ONLY'
-                        ? 'tsa-gradient text-white shadow-xs'
-                        : 'prism-gradient text-white shadow-xs';
+            {/* Global Level Switcher (3 nấc) */}
+            <div className="flex flex-wrap items-center gap-2">
+              <div
+                className="flex items-center rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)] p-1"
+                role="group"
+                aria-label="Chọn cấp độ thi HSG"
+              >
+                {EXAM_LEVELS.map((lv) => {
+                  const selected = lab.level === lv.id;
                   return (
                     <button
-                      key={m.id}
+                      key={lv.id}
                       type="button"
-                      onClick={() => setStudyFlowMode(m.id)}
-                      className={`px-2.5 py-1 rounded-lg text-[11px] font-bold transition cursor-pointer ${
-                        active ? activeCls : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200'
+                      onClick={() => lab.setLevel(lv.id)}
+                      title={lv.description}
+                      className={`cursor-pointer rounded-lg px-2.5 py-1.5 text-xs font-semibold transition sm:px-3 ${
+                        selected
+                          ? 'bg-[var(--accent-crimson)] text-white shadow-xs'
+                          : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
                       }`}
                     >
-                      {m.shortLabel}
+                      <span>{lv.label}</span>
+                      <span
+                        className={`ml-1 hidden text-[10px] md:inline ${
+                          selected ? 'text-white/85' : 'text-[var(--text-muted)]'
+                        }`}
+                      >
+                        ({lv.shortLabel})
+                      </span>
                     </button>
                   );
                 })}
               </div>
 
-              {/* Countdown pill */}
+              {/* Dark Archival Toggle */}
               <button
                 type="button"
-                onClick={() => handleSelectTab('settings')}
-                title="Nhấn để chỉnh ngày thi mục tiêu"
-                className="hidden md:inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl border border-cyan-300/70 dark:border-cyan-500/30 bg-cyan-50/90 dark:bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 font-mono text-[11px] font-bold cursor-pointer hover:border-cyan-400 transition"
+                onClick={lab.toggleDarkMode}
+                title={lab.darkMode ? 'Chuyển sang nền giấy sáng' : 'Chuyển sang Chế độ Đọc đêm'}
+                className="inline-flex cursor-pointer items-center gap-1.5 rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)] px-3 py-2 text-xs font-semibold text-[var(--text-primary)] transition hover:bg-[var(--bg-hover)]"
               >
-                <CalendarClock className="w-3.5 h-3.5" />
-                {nearest.label}: {nearest.days}d
-              </button>
-
-              {/* Theme Toggle */}
-              <button
-                type="button"
-                onClick={toggleTheme}
-                aria-label="Chuyển giao diện Sáng/Tối"
-                className="p-2 rounded-xl border border-indigo-100 dark:border-white/10 bg-white dark:bg-slate-900/80 text-slate-700 dark:text-slate-200 hover:border-violet-400/60 shadow-xs cursor-pointer transition"
-              >
-                {theme === 'dark' ? (
-                  <Sun className="w-4 h-4 text-amber-300" />
+                {lab.darkMode ? (
+                  <>
+                    <Sun className="h-3.5 w-3.5 text-[var(--accent-bronze)]" />
+                    <span className="hidden sm:inline">Giấy sáng</span>
+                  </>
                 ) : (
-                  <Moon className="w-4 h-4 text-violet-600" />
+                  <>
+                    <Moon className="h-3.5 w-3.5 text-[var(--accent-crimson)]" />
+                    <span className="hidden sm:inline">Đọc đêm</span>
+                  </>
                 )}
               </button>
             </div>
           </div>
+
+          {/* Module Navigation Bar */}
+          <nav className="-mb-px flex gap-1 overflow-x-auto pb-0" aria-label="6 Phân hệ History Lab">
+            {NAV_MODULES.map((mod) => {
+              const Icon = mod.icon;
+              const active = activeTab === mod.id;
+              return (
+                <button
+                  key={mod.id}
+                  type="button"
+                  onClick={() => {
+                    setActiveTab(mod.id);
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                  }}
+                  className={`inline-flex shrink-0 cursor-pointer items-center gap-2 border-b-2 px-3.5 py-2.5 text-xs font-semibold transition sm:text-sm ${
+                    active
+                      ? 'border-[var(--accent-crimson)] text-[var(--accent-crimson)]'
+                      : 'border-transparent text-[var(--text-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]'
+                  }`}
+                >
+                  <Icon className="h-4 w-4" />
+                  <span className="hidden md:inline">{mod.label}</span>
+                  <span className="md:hidden">{mod.short}</span>
+                </button>
+              );
+            })}
+          </nav>
         </div>
       </header>
 
+      {/* Subtle Active Level Context Strip */}
+      <div className="border-b border-[var(--border-ink)] bg-[var(--bg-subtle)]/70">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-4 py-2 text-xs sm:px-6">
+          <div className="flex items-center gap-2">
+            <span className="barem-pill font-mono-archival rounded px-2 py-0.5 text-[11px] font-bold">
+              {activeLevelObj.label}
+            </span>
+            <span className="text-[var(--text-secondary)]">{activeLevelObj.description}</span>
+          </div>
+          <div className="font-mono-archival text-[11px] text-[var(--text-muted)]">
+            Hoàn thành: {lab.completedLessons.length}/{microLessons.length} bài nhỏ
+          </div>
+        </div>
+      </div>
+
       {/* Main Content */}
-      <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
-        {activeTab === 'dashboard' && (
-          <Dashboard
-            progressMap={progressMap}
-            streak={streak}
-            todayCount={todayCount}
-            lastLessonId={lastLessonId}
-            studyFlowMode={studyFlowMode}
-            examDates={examDates}
-            targets={targets}
-            roadmapStages={roadmapStages}
-            onSetTargets={setTargets}
-            onToggleRoadmapTask={toggleRoadmapTask}
-            onAddRoadmapTask={addRoadmapTask}
-            onOpenLesson={handleOpenLesson}
-            onOpenSubject={handleOpenSubject}
-            onNavigate={handleSelectTab}
+      <main className="mx-auto max-w-7xl px-4 py-7 sm:px-6">
+        {activeTab === 'strategy' && (
+          <StrategyModule
+            uiuxChecklist={lab.uiuxChecklist}
+            toggleChecklistItem={lab.toggleChecklistItem}
           />
         )}
-
-        {activeTab === 'roadmap' &&
-          (activeLessonId ? (
-            <LessonView
-              key={activeLessonId}
-              lessonId={activeLessonId}
-              onBack={() => setActiveLessonId(null)}
-              onSelectLesson={handleOpenLesson}
-              status={progressMap[activeLessonId] || 'not_started'}
-              onChangeStatus={(st) => setStatus(activeLessonId, st)}
-              note={notesMap[activeLessonId] || ''}
-              onSaveNote={(text) => saveNote(activeLessonId, text)}
-              savedPractice={practiceMap[activeLessonId]}
-              onSavePractice={(ans, chk) => saveLessonPractice(activeLessonId, ans, chk)}
-              onAddMistake={addMistake}
-            />
-          ) : (
-            <Roadmap
-              progressMap={progressMap}
-              studyFlowMode={studyFlowMode}
-              selectedSubject={roadmapSubject}
-              onSelectSubject={setRoadmapSubject}
-              onOpenLesson={handleOpenLesson}
-            />
-          ))}
-
-        {activeTab === 'workshop' && <SubjectWorkshop />}
-
+        {activeTab === 'lessons' && (
+          <MicroLessonsModule
+            level={lab.level}
+            setLevel={lab.setLevel}
+            completedLessons={lab.completedLessons}
+            toggleLessonComplete={lab.toggleLessonComplete}
+          />
+        )}
+        {activeTab === 'timeline' && <TimelineModule level={lab.level} />}
+        {activeTab === 'compare' && <ComparisonModule />}
+        {activeTab === 'glossary' && (
+          <GlossaryModule
+            glossaryStatus={lab.glossaryStatus}
+            setTermStatus={lab.setTermStatus}
+          />
+        )}
         {activeTab === 'exam' && (
-          <MockExamRoom
-            mockHistory={mockHistory}
-            onSaveMockResult={addMockResult}
-            onAddMistake={addMistake}
-          />
-        )}
-
-        {activeTab === 'mistakes' && (
-          <MistakeLog
-            mistakes={mistakes}
-            onAddMistake={addMistake}
-            onMarkReviewed={markMistakeReviewed}
-            onDeleteMistake={deleteMistake}
-          />
-        )}
-
-        {activeTab === 'settings' && (
-          <Settings
-            examDates={examDates}
-            onSetExamDates={setExamDates}
-            onExportData={exportData}
-            onImportData={importData}
-            onResetData={resetData}
+          <ExamWorkbenchModule
+            level={lab.level}
+            examDrafts={lab.examDrafts}
+            updateExamDraft={lab.updateExamDraft}
           />
         )}
       </main>
+
+      {/* Archival Footer */}
+      <footer className="mt-10 border-t border-[var(--border-ink)] bg-[var(--bg-surface)] py-6">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 text-xs text-[var(--text-muted)] sm:px-6">
+          <div className="font-serif-editorial">
+            <strong className="text-[var(--text-primary)]">History Lab</strong> — Hệ thống Nghiên
+            cứu &amp; Ôn thi HSG Lịch sử THPT (GDPT 2018, 2024–2026)
+          </div>
+          <div className="font-mono-archival">
+            19 Bài học nhỏ • 47 Mốc niên biểu • 8 Ma trận • 30 Thuật ngữ • 18 Đề chuẩn Barem
+          </div>
+        </div>
+      </footer>
     </div>
   );
 }

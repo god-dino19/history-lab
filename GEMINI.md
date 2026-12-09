@@ -1,92 +1,62 @@
-# Quy chuẩn chung dự án Core-Hub (HSA × TSA • 2027)
+# Quy chuẩn dự án History Lab — Hệ thống Nghiên cứu & Ôn thi HSG Lịch sử THPT (GDPT 2018)
 
-Tài liệu này định nghĩa bộ quy tắc cố định về thiết kế, cấu trúc dữ liệu, kiến trúc Plug-in và quy trình kiểm định cho toàn bộ dự án **Core-Hub**. Mọi agent và lượt phát triển sau đều phải tuân thủ nghiêm ngặt.
-
----
-
-## 1. Hệ thiết kế "Obsidian & Electric Prism"
-Áp dụng triệt để phân cấp thị giác sắc sảo, nhịp điệu khoảng trắng thoáng, micro-interactions mượt mà và độ tương phản cao trên nền tối:
-- **Nền chính (Dark Obsidian):** `#070B14` kèm lưới grid mảnh (`--canvas-grid`).
-- **Thẻ kính Bento (Bento Glass):** `#0F172A` (`rgba(15, 23, 42, 0.75)`) với `backdrop-filter: blur(20px)`, bo góc `18px`, viền sáng mảnh `1px solid rgba(255, 255, 255, 0.08)`.
-- **Hệ màu phân luồng kỳ thi (`scope`):**
-  - `BOTH` (Lõi dùng chung HSA × TSA): **Electric Violet → Magenta** (`#8B5CF6` → `#EC4899`, class `.prism-gradient`).
-  - `HSA_ONLY` (Chuyên biệt ĐHQG Hà Nội): **Cyan Neon** (`#06B6D4`, class `.hsa-gradient`).
-  - `TSA_ONLY` (Chuyên biệt Bách Khoa Hà Nội): **Coral → Orange** (`#F43F5E` → `#FB923C`, class `.tsa-gradient`).
-- **Fonts:** `'Plus Jakarta Sans'`, `'Inter'` (sans), `'JetBrains Mono'` (mono cho số liệu, phím bấm Casio, badge kỹ thuật).
+Tài liệu này định nghĩa bộ quy chuẩn về thiết kế, cấu trúc dữ liệu, 6 phân hệ chức năng và quy trình kiểm định cho ứng dụng web **History Lab** (bám sát Chương trình GDPT 2018 giai đoạn 2024–2026).
 
 ---
 
-## 2. Schema chuẩn của bài học (`src/data/lessons/*.json`)
-Mọi file bài học JSON trong `src/data/lessons/` tự động được nạp qua `import.meta.glob('./*.json', { eager: true })` và phải tuân thủ cấu trúc 4 khối + câu hỏi phân tầng:
+## 1. Hệ thiết kế "Archival Editorial & Modern Museum Lab"
+Phong cách Phòng Lưu trữ & Nghiên cứu Sử học Hiện đại, ưu tiên khả năng đọc sâu lâu dài không mỏi mắt:
+- **Chế độ Sáng (Light Archival — mặc định):**
+  - Nền giấy lưu trữ ấm: `#FAF7F2`
+  - Thẻ nội dung trắng ngà: `#FFFFFF`
+  - Viền mực mảnh: `#E2D9C8`
+  - Chữ chính màu than chì đậm: `#1C1917` (phụ `#57534E`)
+- **Chế độ Đọc đêm (Dark Archival — nút chuyển trên Header):**
+  - Nền đen ấm: `#141210`
+  - Thẻ nội dung: `#1E1B18`
+  - Viền mực tối: `#332E29`
+  - Chữ chính ngà ấm: `#F5F0E6`
+- **Màu nhấn đặc trưng:**
+  - **Đỏ Son (`#991B1B`)**: Điều hướng, trạng thái đang chọn, điểm nhấn học thuật.
+  - **Vàng Đồng cổ (`#B45309` trên nền `#FEF3C7`)**: Tô sáng **Từ khóa Barem** ăn điểm.
+- **Typography (Google Fonts tiếng Việt):**
+  - Tiêu đề: `'Lora', Georgia, serif`
+  - Nội dung bài học: `'Be Vietnam Pro', sans-serif`
+  - Mốc năm (`1945–1975`) & điểm số (`0,25đ`): `'JetBrains Mono', monospace`
 
-```json
-{
-  "id": "toan-12-khao-sat-do-thi",
-  "subject": "toan | vat_li | hoa_hoc | lich_su | ngu_van | khtn_tsa",
-  "grade": "10 | 11 | 12 | all",
-  "title": "Tên bài học rõ ràng, không trùng lặp",
-  "scope": "BOTH | HSA_ONLY | TSA_ONLY",
-  "estimatedMinutes": 15,
-  "visualModelId": "math-graph-explorer",
-  "visualModelIds": ["math-graph-explorer"],
-  "essence3Min": "Khối 1: Bản chất trong 3 phút (Markdown + KaTeX + bảng Markdown chuẩn | ... |)",
-  "coreFormulas": [
-    {
-      "label": "Tên công thức / Sự kiện cốt lõi",
-      "latex": "y' = 0 \\Rightarrow x_0",
-      "note": "Ghi chú ngắn gọn, điều kiện áp dụng"
-    }
-  ],
-  "hsaStream": {
-    "focus": "Trọng tâm ra đề HSA",
-    "tips": ["Mẹo giải nhanh / bẫy thường gặp"],
-    "miniExample": "Ví dụ minh họa ngắn"
-  },
-  "tsaStream": {
-    "focus": "Trọng tâm ra đề TSA",
-    "tips": ["Mẹo đọc đồ thị / tư duy thực nghiệm"],
-    "miniExample": "Ví dụ minh họa ngắn"
-  },
-  "practice": [
-    {
-      "id": "q1",
-      "question": "[M1] Nội dung câu hỏi (phân tầng M1 nhận biết, M2 thông hiểu, M3 vận dụng)",
-      "options": ["Đáp án A", "Đáp án B", "Đáp án C", "Đáp án D"],
-      "correctIndex": 0,
-      "explanation": "Lời giải chi tiết từng bước, giải thích vì sao các phương án nhiễu sai."
-    }
-  ]
-}
+---
+
+## 2. Nguồn dữ liệu & Pipeline chuẩn hóa (`scripts/parseHistoryData.mjs`)
+- Nguồn gốc duy nhất: `./Tài liệu Sử.md` (100% kiến thức chuẩn GDPT 2018, không cắt xén).
+- Chạy `npm run parse-data` để tái tạo toàn bộ dữ liệu sạch trong `src/data/`:
+  - `src/data/strategy.json` — Module 1: Lộ trình 3 chặng, Khối lập luận 3 tầng, Quy chuẩn UI/UX giấy thi.
+  - `src/data/glossary.json` — Module 2: 30 Thuật ngữ cốt lõi (Lớp 10, 11, 12).
+  - `src/data/timeline.json` — Module 3: 47 mốc Niên biểu tương tác gắn nhãn `[GRADE]`, `[LEVEL]`, `[VN/TG]`.
+  - `src/data/microLessons.json` — Module 4: 19 Bài học nhỏ (Micro-lessons) phân nhóm theo Chủ đề, ưu tiên Lớp 11 → Lớp 12 → Lớp 10 & Nâng cao, mỗi bài chia 4 bước (Step-by-Step Card Reader).
+  - `src/data/comparisons.json` — Module 5: 8 Ma trận So sánh đa chiều (Điểm giống + Bảng ngang + 3 nguyên nhân khác biệt).
+  - `src/data/examBank.json` — Module 6: 18 Câu hỏi tự luận phân tầng 3 cấp độ kèm Barem chia lẻ đến `0,25đ` / `0,125đ`.
+
+---
+
+## 3. Kiến trúc 6 Phân hệ & Thanh Chọn Cấp Độ Leo Hạng
+- **Global Level Switcher (Header):**
+  1. `CAP_TRUONG` — **Cấp Trường (Nền tảng)**: Hiển thị kiến thức gốc vòng Trường.
+  2. `CAP_CUM` — **Cấp Cụm (Vận dụng)**: Mở rộng phân tích bản chất, nghệ thuật chỉ đạo, ý nghĩa.
+  3. `CAP_TINH` — **Cấp Tỉnh/TP (Chuyên sâu)**: Mở toàn bộ phân tích nâng cao & liên hệ thực tiễn 2024–2026.
+- **6 Phân hệ chức năng (`src/modules/`):**
+  1. `StrategyModule.jsx` — Cẩm nang Chiến thuật, UI/UX Giấy thi, Checklist & Đồng hồ bấm giờ luyện viết 25–30 phút/câu.
+  2. `MicroLessonsModule.jsx` — Thư viện Bài học nhỏ (Lớp 11 → 12 → 10) + Trình đọc từng bước 4 thẻ (Bước 1 Hiểu nhanh 30 giây → Bước 2 Trục sự kiện cốt lõi → Bước 3 Phân tích chuyên sâu theo Cấp độ → Bước 4 Chốt Từ khóa có nút "Che từ khóa để tự nhẩm" & Né bẫy + Đánh dấu hoàn thành).
+  3. `TimelineModule.jsx` — Trục Niên biểu Tương tác lọc theo Khối lớp, Cấp độ, Phạm vi (VN/TG) và tìm kiếm.
+  4. `ComparisonModule.jsx` — Ma trận So sánh Đa chiều (Bảng ngang + Điểm giống + 3 nguyên nhân khác biệt).
+  5. `GlossaryModule.jsx` — Từ điển Thuật ngữ dạng Flashcard lật 3D + trạng thái `"Đã nắm vững"` / `"Cần ôn lại"` (`localStorage`).
+  6. `ExamWorkbenchModule.jsx` — Phòng Luyện đề & Soi Barem `0,25đ` chia đôi màn hình (Trái: Đề & Tư liệu; Phải: 3 ô nhập dàn ý Khối lập luận 3 tầng + Mở Barem đối chiếu).
+
+---
+
+## 4. Quy chuẩn Kiểm định bắt buộc
+Sau mỗi lần chỉnh sửa mã nguồn hoặc tái tạo dữ liệu, bắt buộc chạy:
+```powershell
+npm.cmd run lint
+npm.cmd run build
 ```
-
-- **Quy tắc nhúng Lab/Công cụ:** `LessonView.jsx` tự động đọc `visualModelId` hoặc mảng `visualModelIds` và nhúng khung **Phòng Thí Nghiệm & Công Cụ Trực Quan** ngay giữa **Khối 1** và **Khối 2**.
-- **Trạng thái bài học:** `'not_started' | 'in_progress' | 'completed'` quản lý qua `useProgress()` (`src/hooks/useProgress.js`).
-
----
-
-## 3. Quy tắc Escape KaTeX & Định dạng Markdown trong JSON
-- **Bắt buộc double-backslash (`\\`)** cho mọi lệnh LaTeX bên trong chuỗi JSON:
-  - Đúng: `\\frac{a}{b}`, `\\rightarrow`, `\\Delta`, `\\vec{u}`, `\\text{HCl}`, `\\times`, `\\tan`, `\\beta`, `\\neq`, `\\sqrt{x}`.
-  - Sai: `\frac`, `\rightarrow`, `\text`, `\times`, `\beta`, `\neq` (sẽ bị JSON parser hiểu thành ký tự điều khiển `\f`, `\r`, `\t`, `\b`, `\n` làm vỡ công thức KaTeX).
-- **Bảng dữ liệu:** Mọi bảng trong `essence3Min` hoặc lời giải phải dùng chuẩn GFM Markdown (`| Cột 1 | Cột 2 |` kèm hàng phân cách `| --- | --- |`), không để bảng CSV thô ngăn cách bằng dấu phẩy.
-
----
-
-## 4. Kiến trúc Plug-in Mở (`src/features/workshop/registry.js`)
-- Toàn bộ mô hình 2D/3D (React + SVG / HTML5 Canvas thuần, không cài thư viện 3D nặng) và công cụ luyện phản xạ nằm trong `src/features/workshop/`.
-- Mỗi plugin đăng ký trong `WORKSHOP_PLUGINS` phải có `id` duy nhất (không được trùng `id`), `subjectId`, `subjectLabel`, `category` (`'lab'` cho Mô hình 2D/3D trực quan hoặc `'tool'` cho Công cụ luyện phản xạ & giải nhanh), `badge`, `title`, `description`, và `component`.
-
----
-
-## 5. Quy chuẩn Kiểm định, Cân đối & Dọn dẹp
-1. **Chống trùng lặp:** Không để 2 file JSON trùng `id`, trùng `title`, hoặc trùng câu hỏi luyện tập.
-2. **Cân đối độ dài:** Mỗi bài học nên dài khoảng `200 – 2.500` từ (thời lượng `10–20` phút). Bài quá dài (> 2.500 từ) phải tách nhỏ; bài quá vụn (< 150 từ) phải gộp hoặc bổ sung.
-3. **Đủ 4 khối & lời giải:** Mọi bài học phải đủ Khối 1, Khối 2, ít nhất 1 luồng Khối 3 (`hsaStream` / `tsaStream`), và Khối 4 có `explanation` chi tiết.
-4. **Dọn dẹp mã nguồn:** Xóa bỏ component không còn import, asset thừa không tham chiếu trong `public/` hoặc `src/`.
-5. **Quy tắc thư mục `docs/`:** Giữ nguyên `docs/` trong quá trình nạp liệu; chỉ xóa `docs/` ở bước chốt hạ cuối cùng khi người dùng yêu cầu sau khi toàn bộ dữ liệu đã nạp đủ và build sạch.
-6. **Kiểm tra bắt buộc sau mỗi lần tạo/sửa file:**
-   ```powershell
-   npm.cmd run lint
-   npm.cmd run build
-   ```
-   Đảm bảo **0 errors, 0 warnings** trước khi kết thúc tác vụ.
+Đảm bảo **0 errors, 0 warnings** và kiểm tra trực tiếp trên trình duyệt trước khi bàn giao.

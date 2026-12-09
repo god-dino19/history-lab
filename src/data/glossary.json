@@ -1,0 +1,212 @@
+[
+  {
+    "id": "term-1",
+    "term": "Hiện thực lịch sử",
+    "gradeLabel": "Lớp 10",
+    "grade": "10",
+    "definition": "Là toàn bộ những gì đã diễn ra trong quá khứ của xã hội loài người, tồn tại hoàn toàn khách quan và độc lập với ý muốn chủ quan của con người."
+  },
+  {
+    "id": "term-2",
+    "term": "Nhận thức lịch sử",
+    "gradeLabel": "Lớp 10",
+    "grade": "10",
+    "definition": "Là toàn bộ tri thức, hiểu biết, hình dung và đánh giá của con người về quá khứ; luôn mang tính chủ quan và không bao giờ tái hiện trọn vẹn 100% hiện thực lịch sử."
+  },
+  {
+    "id": "term-3",
+    "term": "Sử học",
+    "gradeLabel": "Lớp 10",
+    "grade": "10",
+    "definition": "Là khoa học nghiên cứu về quá khứ của loài người nhằm khôi phục hiện thực lịch sử một cách chân thực nhất dựa trên các nguyên tắc khách quan, trung thực, tiến bộ và toàn diện."
+  },
+  {
+    "id": "term-4",
+    "term": "Văn minh",
+    "gradeLabel": "Lớp 10",
+    "grade": "10",
+    "definition": "Là trạng thái tiến bộ cả về vật chất và tinh thần của xã hội loài người ở một giai đoạn phát triển nhất định, thể hiện qua sự xuất hiện của nhà nước, chữ viết, đô thị và khoa học kỹ thuật."
+  },
+  {
+    "id": "term-5",
+    "term": "Tiếp biến văn hóa",
+    "gradeLabel": "Lớp 10",
+    "grade": "10",
+    "definition": "Là quá trình một cộng đồng chủ động tiếp thu có chọn lọc các yếu tố văn hóa ngoại lai, biến đổi chúng cho phù hợp với văn hóa bản địa để làm giàu bản sắc dân tộc mà không bị đồng hóa."
+  },
+  {
+    "id": "term-6",
+    "term": "Di sản văn hóa vật thể và phi vật thể",
+    "gradeLabel": "Lớp 10",
+    "grade": "10",
+    "definition": "Di sản vật thể là sản phẩm vật chất có giá trị lịch sử, văn hóa (di tích, cổ vật, bảo vật quốc gia), còn di sản phi vật thể là sản phẩm tinh thần lưu truyền qua trí nhớ, truyền miệng, trình diễn (lễ hội, dân ca, tín ngưỡng)."
+  },
+  {
+    "id": "term-7",
+    "term": "Ngữ hệ",
+    "gradeLabel": "Lớp 10",
+    "grade": "10",
+    "definition": "Là một nhóm các ngôn ngữ có cùng nguồn gốc, chia sẻ những đặc điểm tương đồng về ngữ âm, thanh điệu, cú pháp và vốn từ vựng cơ bản (Việt Nam có 5 ngữ hệ: Nam Á, Nam Đảo, H'mông – Dao, Thái – Ka-đai, Hán – Tạng)."
+  },
+  {
+    "id": "term-8",
+    "term": "Đại đoàn kết dân tộc",
+    "gradeLabel": "Lớp 10",
+    "grade": "10",
+    "definition": "Là sự liên kết chặt chẽ, bình đẳng, tôn trọng và giúp đỡ nhau giữa các tầng lớp nhân dân và 54 dân tộc anh em, tạo thành sức mạnh nội sinh quyết định thắng lợi trong dựng nước và giữ nước."
+  },
+  {
+    "id": "term-9",
+    "term": "Cách mạng công nghiệp",
+    "gradeLabel": "Lớp 10",
+    "grade": "10",
+    "definition": "Là những bước nhảy vọt về kỹ thuật và công nghệ sản xuất làm thay đổi căn bản lực lượng sản xuất, năng suất lao động và cấu trúc kinh tế – xã hội của nhân loại (từ cơ khí hóa, điện khí hóa đến tự động hóa và kỷ nguyên số 4.0)."
+  },
+  {
+    "id": "term-10",
+    "term": "Cách mạng tư sản",
+    "gradeLabel": "Lớp 11",
+    "grade": "11",
+    "definition": "Là cuộc cách mạng do giai cấp tư sản hoặc đồng minh lãnh đạo nhằm lật đổ chế độ phong kiến chuyên chế hoặc ách thống trị thực dân, thiết lập nhà nước tư sản và mở đường cho chủ nghĩa tư bản phát triển."
+  },
+  {
+    "id": "term-11",
+    "term": "Quý tộc mới",
+    "gradeLabel": "Lớp 11",
+    "grade": "11",
+    "definition": "Là tầng lớp quý tộc phong kiến ở Anh từ thế kỷ XVI–XVII chuyển sang kinh doanh nông nghiệp và thương mại theo phương thức tư bản chủ nghĩa, trở thành đồng minh lãnh đạo cùng giai cấp tư sản."
+  },
+  {
+    "id": "term-12",
+    "term": "Triết học Ánh sáng",
+    "gradeLabel": "Lớp 11",
+    "grade": "11",
+    "definition": "Là trào lưu tư tưởng tiến bộ ở châu Âu thế kỷ XVIII (tiêu biểu tại Pháp với Mông-tes-ki-ơ, Vôn-te, Rút-xô) kịch liệt phê phán chế độ phong kiến, Giáo hội và đề xuất mô hình nhà nước pháp quyền mới."
+  },
+  {
+    "id": "term-13",
+    "term": "Chủ nghĩa tư bản độc quyền nhà nước",
+    "gradeLabel": "Lớp 11",
+    "grade": "11",
+    "definition": "Là giai đoạn phát triển của chủ nghĩa tư bản hiện đại, trong đó sức mạnh của các tập đoàn độc quyền xuyên quốc gia kết hợp chặt chẽ với bộ máy nhà nước tư sản để điều tiết kinh tế và hạn chế khủng hoảng."
+  },
+  {
+    "id": "term-14",
+    "term": "Chủ nghĩa xã hội mang đặc sắc dân tộc",
+    "gradeLabel": "Lớp 11",
+    "grade": "11",
+    "definition": "Là mô hình phát triển chủ nghĩa xã hội kết hợp vai trò lãnh đạo của Đảng Cộng sản với cơ chế kinh tế thị trường và hội nhập quốc tế (tiêu biểu là Kinh tế thị trường XHCN ở Trung Quốc và Kinh tế thị trường định hướng XHCN ở Việt Nam)."
+  },
+  {
+    "id": "term-15",
+    "term": "Chính sách \"chia để trị\"",
+    "gradeLabel": "Lớp 11",
+    "grade": "11",
+    "definition": "Là thủ đoạn cai trị phổ biến của chủ nghĩa thực dân phương Tây nhằm chia cắt lãnh thổ, kích động mâu thuẫn sắc tộc và tôn giáo để phá vỡ khối đoàn kết dân tộc tại các nước thuộc địa."
+  },
+  {
+    "id": "term-16",
+    "term": "Ngoại giao \"nước đệm\"",
+    "gradeLabel": "Lớp 11",
+    "grade": "11",
+    "definition": "Là sách lược đối ngoại mềm dẻo của Vương quốc Xiêm dưới thời Rama IV–Rama V, lợi dụng vị trí địa lý nằm giữa hai thế lực đế quốc Anh và Pháp cùng cải cách toàn diện để giữ vững nền độc lập tương đối."
+  },
+  {
+    "id": "term-17",
+    "term": "Chiến tranh bảo vệ Tổ quốc",
+    "gradeLabel": "Lớp 11",
+    "grade": "11",
+    "definition": "Là cuộc chiến tranh chính nghĩa do nhà nước có chủ quyền phát động và tổ chức nhằm đánh đuổi quân xâm lược từ bên ngoài, giữ vững nền độc lập và toàn vẹn lãnh thổ quốc gia."
+  },
+  {
+    "id": "term-18",
+    "term": "Chiến tranh giải phóng dân tộc",
+    "gradeLabel": "Lớp 11",
+    "grade": "11",
+    "definition": "Là cuộc đấu tranh vũ trang của nhân dân tại một quốc gia đang bị ngoại bang đô hộ nhằm lật đổ ách thống trị thực dân, phong kiến phương Bắc để khôi phục lại nền độc lập dân tộc."
+  },
+  {
+    "id": "term-19",
+    "term": "Tiên phát chế nhân",
+    "gradeLabel": "Lớp 11",
+    "grade": "11",
+    "definition": "Là nghệ thuật quân sự chủ động tiến công trước vào nơi tập kết lương thảo và căn cứ xuất phát của đối phương khi chúng chuẩn bị xâm lược để giành thế chủ động (tiêu biểu là Lý Thường Kiệt năm 1075)."
+  },
+  {
+    "id": "term-20",
+    "term": "Vây thành diệt viện",
+    "gradeLabel": "Lớp 11",
+    "grade": "11",
+    "definition": "Là chiến thuật quân sự vây hãm các thành lũy cố thủ của địch đồng thời tập trung lực lượng tinh nhuệ tiêu diệt các đạo quân viện binh từ bên ngoài kéo sang, làm tan rã ý chí chiến đấu của địch (tiêu biểu trong Khởi nghĩa Lam Sơn)."
+  },
+  {
+    "id": "term-21",
+    "term": "Quân chủ chuyên chế tập quyền",
+    "gradeLabel": "Lớp 11",
+    "grade": "11",
+    "definition": "Là thể chế nhà nước phong kiến trong đó toàn bộ quyền lực hành pháp, lập pháp, tư pháp và quân sự tập trung tuyệt đối vào tay nhà vua ở trung ương thông qua hệ thống bộ máy quan lại thống nhất đến địa phương."
+  },
+  {
+    "id": "term-22",
+    "term": "Quy chế \"Hồi tỵ\"",
+    "gradeLabel": "Lớp 11",
+    "grade": "11",
+    "definition": "Là quy định công vụ nghiêm ngặt dưới triều Minh Mạng cấm bố trí quan lại làm việc tại quê hương hoặc nơi có quan hệ thân thuộc nhằm ngăn chặn nạn bè phái, cục bộ địa phương và tham nhũng."
+  },
+  {
+    "id": "term-23",
+    "term": "Chủ quyền và Quyền chủ quyền",
+    "gradeLabel": "Lớp 11",
+    "grade": "11",
+    "definition": "Chủ quyền là quyền tối cao tuyệt đối của quốc gia đối với nội thủy và lãnh hải (12 hải lý), còn quyền chủ quyền là quyền độc quyền thăm dò, khai thác tài nguyên tại vùng đặc quyền kinh tế (200 hải lý) và thềm lục địa theo UNCLOS 1982."
+  },
+  {
+    "id": "term-24",
+    "term": "Trật tự hai cực I-an-ta",
+    "gradeLabel": "Lớp 12",
+    "grade": "12",
+    "definition": "Là cấu trúc quan hệ quốc tế hình thành sau Hội nghị I-an-ta (2/1945) và tồn tại đến năm 1991, chia thế giới thành hai phe Tư bản chủ nghĩa và Xã hội chủ nghĩa do hai siêu cường Mỹ và Liên Xô đứng đầu."
+  },
+  {
+    "id": "term-25",
+    "term": "Chiến tranh lạnh",
+    "gradeLabel": "Lớp 12",
+    "grade": "12",
+    "definition": "Là trạng thái đối đầu căng thẳng toàn diện nhưng không nổ súng trực tiếp giữa hai siêu cường Mỹ và Liên Xô (1947–1989), biểu hiện qua chạy đua vũ trang hạt nhân, liên minh quân sự và chiến tranh ủy nhiệm."
+  },
+  {
+    "id": "term-26",
+    "term": "Xu thế đa cực",
+    "gradeLabel": "Lớp 12",
+    "grade": "12",
+    "definition": "Là cục diện quan hệ quốc tế hình thành sau Chiến tranh lạnh, trong đó quyền lực toàn cầu phân tán cho nhiều trung tâm lớn (Mỹ, Trung Quốc, Nga, EU, Ấn Độ, Nhật Bản) thay vì tập trung vào một hay hai siêu cường."
+  },
+  {
+    "id": "term-27",
+    "term": "Phương cách ASEAN (ASEAN Way)",
+    "gradeLabel": "Lớp 12",
+    "grade": "12",
+    "definition": "Là bộ nguyên tắc ứng xử đặc trưng của ASEAN gồm tôn trọng độc lập chủ quyền, không can thiệp công việc nội bộ, giải quyết tranh chấp bằng biện pháp hòa bình và ra quyết định dựa trên đồng thuận."
+  },
+  {
+    "id": "term-28",
+    "term": "Thời cơ cách mạng",
+    "gradeLabel": "Lớp 12",
+    "grade": "12",
+    "definition": "Là sự hội tụ chín muồi giữa điều kiện khách quan thuận lợi bên ngoài và sự chuẩn bị đầy đủ về đường lối, lực lượng chủ quan bên trong, tạo ra khoảng thời gian vàng để giành thắng lợi ít tổn thất nhất (như tháng 8/1945)."
+  },
+  {
+    "id": "term-29",
+    "term": "Chủ nghĩa thực dân kiểu mới",
+    "gradeLabel": "Lớp 12",
+    "grade": "12",
+    "definition": "Là hình thức thống trị của đế quốc (tiêu biểu là Mỹ ở miền Nam Việt Nam 1954–1975) thông qua bộ máy chính quyền tay sai bản xứ, viện trợ kinh tế – quân sự và cố vấn thay vì cai trị trực tiếp bằng bộ máy toàn quyền như thực dân cũ."
+  },
+  {
+    "id": "term-30",
+    "term": "Đa phương hóa, đa dạng hóa",
+    "gradeLabel": "Lớp 12",
+    "grade": "12",
+    "definition": "Là đường lối đối ngoại độc lập, tự chủ của Việt Nam thời kỳ Đổi mới nhằm mở rộng quan hệ hợp tác bình đẳng với mọi quốc gia, tổ chức quốc tế trên thế giới, không lệ thuộc vào một đối tác hay thị trường duy nhất."
+  }
+]
