@@ -40,6 +40,144 @@ function renderHighlightedBaremText(text) {
   return text;
 }
 
+function getOutlineTemplateByType(questionType = '') {
+  const t = questionType.toLowerCase();
+
+  if (t.includes('so sánh')) {
+    const isHybridLink = t.includes('liên hệ');
+    const fields = [
+      {
+        key: 'compare_opening',
+        badge: 'Bước 1',
+        title: 'Mở bài — Giới thiệu đối tượng A & B',
+        placeholder:
+          'Nêu ngắn gọn bối cảnh ra đời, vị trí lịch sử của hai đối tượng và khẳng định vừa có nét chung vừa có điểm khác biệt...',
+      },
+      {
+        key: 'compare_similar',
+        badge: 'Bước 2',
+        title: 'Điểm giống nhau',
+        placeholder:
+          'Gạch đầu dòng 2–3 nét tương đồng về mục tiêu cốt lõi, bối cảnh lịch sử, động lực hoặc ý nghĩa...',
+      },
+      {
+        key: 'compare_table',
+        badge: 'Bước 3',
+        title: 'Bảng tiêu chí khác nhau (Tiêu chí | A | B)',
+        placeholder:
+          'Phác nhanh các tiêu chí đối chiếu ngang: Lãnh đạo | Lực lượng | Hình thức/Quy mô | Tính chất | Kết quả...',
+      },
+      {
+        key: 'compare_causes',
+        badge: 'Bước 4',
+        title: isHybridLink
+          ? '3 nguyên nhân khác biệt & Liên hệ thực tiễn'
+          : '3 nguyên nhân dẫn đến sự khác biệt',
+        placeholder: isHybridLink
+          ? '1) Điều kiện lịch sử - xã hội; 2) Lực lượng lãnh đạo; 3) Bối cảnh quốc tế + Rút ra liên hệ hiện nay...'
+          : '1) Điều kiện lịch sử - xã hội; 2) Giai cấp/Lực lượng lãnh đạo; 3) Tương quan lực lượng & Bối cảnh quốc tế...',
+      },
+    ];
+    return {
+      templateLabel: 'Khuôn mẫu Dạng 2: So sánh đa chiều (4 bước cứng)',
+      fields,
+    };
+  }
+
+  if (t.includes('tư liệu')) {
+    const isHybridLink = t.includes('liên hệ');
+    return {
+      templateLabel: 'Khuôn mẫu Dạng 3: Khai thác tư liệu lịch sử (3 bước)',
+      fields: [
+        {
+          key: 'source_decode',
+          badge: 'Bước 1',
+          title: 'Giải mã nguồn tư liệu (Mở bài)',
+          placeholder:
+            'Xác định đoạn trích thuộc văn kiện nào, tác giả/cơ quan nào ban hành và ra đời trong bối cảnh lịch sử nào...',
+        },
+        {
+          key: 'source_keywords',
+          badge: 'Bước 2',
+          title: 'Bóc tách từ khóa ngay trên đề',
+          placeholder:
+            'Nhặt các cụm từ đắt giá trong ngoặc kép của tư liệu, giải thích nghĩa đen & nghĩa bóng lịch sử để trả lời trực diện...',
+        },
+        {
+          key: 'source_expand',
+          badge: 'Bước 3',
+          title: isHybridLink
+            ? 'Mở rộng kiến thức nền & Liên hệ thực tiễn'
+            : 'Mở rộng kiến thức nền & Đánh giá tầm vóc',
+          placeholder: isHybridLink
+            ? 'Dùng kiến thức SGK chứng minh thêm bối cảnh/kết quả, đánh giá giá trị tư liệu và liên hệ thực tiễn 2024–2026...'
+            : 'Dùng kiến thức SGK chứng minh thêm diễn biến/kết quả mà đoạn trích chưa nêu hết, rồi chốt giá trị lịch sử...',
+        },
+      ],
+    };
+  }
+
+  if (t.includes('liên hệ') && !t.includes('phân tích')) {
+    return {
+      templateLabel: 'Khuôn mẫu Dạng 4: Liên hệ thực tiễn & Bài học (3 vế)',
+      fields: [
+        {
+          key: 'link_past',
+          badge: 'Vế 1',
+          title: 'Bài học kinh nghiệm từ quá khứ',
+          placeholder:
+            'Chốt 2–3 bài học cốt lõi rút ra trực tiếp từ sự kiện (lấy dân làm gốc, chớp thời cơ, kết hợp nội lực – ngoại lực...)',
+        },
+        {
+          key: 'link_present',
+          badge: 'Vế 2',
+          title: 'Thực tiễn Việt Nam hiện nay (2024–2026)',
+          placeholder:
+            'Chứng minh bài học đó đang được vận dụng vào việc gì cụ thể (chuyển đổi số NQ 57, đối ngoại, bảo vệ Biển Đông...)',
+        },
+        {
+          key: 'link_youth',
+          badge: 'Vế 3',
+          title: 'Hành động cụ thể của thế hệ trẻ',
+          placeholder:
+            'Nêu 2–3 việc làm thiết thực của học sinh/sinh viên (làm chủ công nghệ/AI, giữ bản sắc văn hóa, phản bác tin giả...)',
+        },
+      ],
+    };
+  }
+
+  const isHybridLink = t.includes('liên hệ');
+  return {
+    templateLabel: 'Khuôn mẫu Dạng 1: Phân tích – Hệ thống hóa (Hệ 2 trục)',
+    fields: [
+      {
+        key: 'analyze_axis_v',
+        badge: 'Trục dọc',
+        title: 'Chia giai đoạn & Chốt từ khóa bản chất (Mở đoạn)',
+        placeholder:
+          'Tách quá trình thành 2–3 chặng thời gian rõ ràng và chốt thẳng các từ khóa barem cho từng chặng...',
+      },
+      {
+        key: 'analyze_axis_h',
+        badge: 'Trục ngang',
+        title: 'Bóc tách 4 mặt P-M-E-D & Dẫn chứng cốt lõi',
+        placeholder:
+          'Rà đủ Chính trị (P) – Quân sự (M) – Kinh tế (E) – Ngoại giao (D), mỗi ý gắn 1–2 sự kiện/mốc năm chính xác...',
+      },
+      {
+        key: 'analyze_conclusion',
+        badge: 'Kết luận',
+        title: isHybridLink
+          ? 'Ý nghĩa lịch sử & Liên hệ thực tiễn 2024–2026'
+          : 'Ý nghĩa, Quy luật lịch sử & Kết bài',
+        placeholder: isHybridLink
+          ? 'Chốt tác động cục diện, quy luật lịch sử và liên hệ thực tiễn xây dựng/bảo vệ Tổ quốc hiện nay...'
+          : 'Chốt tác động cục diện, ý nghĩa lịch sử lâu dài và trả lời trực tiếp lệnh hỏi của đề bài...',
+      },
+    ],
+  };
+}
+
 export default function ExamWorkbenchModule({ level, examDrafts, updateExamDraft }) {
   const [levelFilter, setLevelFilter] = useState('ALL');
   const [typeFilter, setTypeFilter] = useState('ALL');
@@ -72,7 +210,11 @@ export default function ExamWorkbenchModule({ level, examDrafts, updateExamDraft
     filteredQuestions[0] ||
     examBank[0];
 
-  const draft = examDrafts[activeExam.id] || { layer1: '', layer2: '', layer3: '' };
+  const draft = examDrafts[activeExam.id] || {};
+  const outlineConfig = useMemo(
+    () => getOutlineTemplateByType(activeExam.type),
+    [activeExam.type],
+  );
 
   const selfScore = useMemo(() => {
     let total = 0;
@@ -214,38 +356,21 @@ export default function ExamWorkbenchModule({ level, examDrafts, updateExamDraft
         <section className="space-y-5 lg:col-span-7">
           <div className="archival-card p-6">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <h3 className="font-serif-editorial text-lg font-bold">
-                Khung lập dàn ý — Khối lập luận 3 tầng
-              </h3>
+              <div>
+                <h3 className="font-serif-editorial text-lg font-bold">
+                  Khung lập dàn ý — Tự động khớp Dạng bài
+                </h3>
+                <div className="mt-1 inline-flex items-center gap-1.5 rounded-md border border-[var(--accent-bronze-border)] bg-[var(--accent-bronze-bg)]/50 px-2.5 py-0.5 text-[11px] font-semibold text-[var(--accent-bronze)]">
+                  {outlineConfig.templateLabel}
+                </div>
+              </div>
               <span className="text-[11px] text-[var(--text-muted)]">
                 Tự động lưu vào trình duyệt
               </span>
             </div>
 
             <div className="mt-4 space-y-4">
-              {[
-                {
-                  key: 'layer1',
-                  badge: 'Tầng 1',
-                  title: 'Chốt từ khóa bản chất (Mở đoạn diễn dịch)',
-                  placeholder:
-                    'Ghi thẳng các từ khóa định danh & luận điểm chính nằm trong barem...',
-                },
-                {
-                  key: 'layer2',
-                  badge: 'Tầng 2',
-                  title: 'Dẫn chứng sự kiện & Mốc thời gian tiêu biểu',
-                  placeholder:
-                    'Liệt kê 1–2 sự kiện, văn kiện, số liệu hoặc mốc năm chuẩn xác nhất...',
-                },
-                {
-                  key: 'layer3',
-                  badge: 'Tầng 3',
-                  title: 'Ý nghĩa, Quy luật lịch sử & Liên hệ thực tiễn',
-                  placeholder:
-                    'Chốt tác động cục diện, bài học kinh nghiệm hoặc liên hệ giai đoạn 2024–2026...',
-                },
-              ].map((field) => (
+              {outlineConfig.fields.map((field) => (
                 <div key={field.key}>
                   <label className="mb-1.5 flex items-center gap-2 text-xs font-bold text-[var(--text-primary)]">
                     <span className="barem-pill font-mono-archival rounded px-2 py-0.5 text-[11px]">

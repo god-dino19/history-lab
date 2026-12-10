@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import {
   AlertTriangle,
   ArrowRight,
+  BookOpenCheck,
   CheckCircle2,
   Circle,
   Clock,
@@ -268,6 +269,81 @@ export default function StrategyModule({ uiuxChecklist, toggleChecklistItem }) {
           </table>
         </div>
       </section>
+
+      {/* 4 Outline Templates */}
+      {strategyData.outlineTemplates && (
+        <section className="archival-card p-6">
+          <div className="flex items-center gap-2">
+            <BookOpenCheck className="h-5 w-5 text-[var(--accent-crimson)]" />
+            <h3 className="font-serif-editorial text-xl font-bold">
+              {strategyData.outlineTemplates.title}
+            </h3>
+          </div>
+          <p className="mt-1.5 text-sm text-[var(--text-secondary)]">
+            {strategyData.outlineTemplates.intro}
+          </p>
+
+          <div className="mt-5 grid gap-5 lg:grid-cols-2">
+            {strategyData.outlineTemplates.templates.map((tpl) => (
+              <article
+                key={tpl.id}
+                className="flex flex-col justify-between rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)]/55 p-5"
+              >
+                <div className="space-y-3">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <span className="crimson-pill font-mono-archival rounded px-2.5 py-0.5 text-xs font-bold">
+                      {tpl.badge}
+                    </span>
+                    <span className="text-[11px] font-medium text-[var(--text-muted)]">
+                      Chuẩn Mở – Thân – Kết
+                    </span>
+                  </div>
+
+                  <h4 className="font-serif-editorial text-lg font-bold text-[var(--text-primary)]">
+                    {tpl.name}
+                  </h4>
+
+                  <div className="rounded-lg border border-[var(--border-ink)] bg-[var(--bg-surface)] px-3 py-2 text-xs text-[var(--text-secondary)]">
+                    <strong className="text-[var(--accent-crimson)]">Dấu hiệu nhận diện:</strong>{' '}
+                    {tpl.trigger}
+                  </div>
+
+                  <div className="rounded-lg border border-[var(--accent-bronze-border)] bg-[var(--accent-bronze-bg)]/45 px-3 py-2 text-xs text-[var(--text-primary)]">
+                    <strong className="text-[var(--accent-bronze)]">Nguyên tắc xương sống:</strong>{' '}
+                    {tpl.corePrinciple}
+                  </div>
+
+                  <div className="space-y-2 pt-1 text-xs leading-relaxed">
+                    <div className="rounded-lg bg-[var(--bg-surface)] p-3 border border-[var(--border-ink)]">
+                      <span className="font-bold text-[var(--accent-crimson)]">Mở bài: </span>
+                      <span className="text-[var(--text-primary)]">{tpl.opening}</span>
+                    </div>
+
+                    <div className="rounded-lg bg-[var(--bg-surface)] p-3 border border-[var(--border-ink)]">
+                      <div className="font-bold text-[var(--accent-crimson)]">Thân bài:</div>
+                      <ul className="mt-1.5 space-y-1.5 text-[var(--text-primary)]">
+                        {tpl.body.map((item, idx) => (
+                          <li key={idx} className="flex items-start gap-2">
+                            <span className="font-mono-archival mt-0.5 text-[11px] font-bold text-[var(--accent-bronze)]">
+                              •
+                            </span>
+                            <span>{item}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+
+                    <div className="rounded-lg bg-[var(--bg-surface)] p-3 border border-[var(--border-ink)]">
+                      <span className="font-bold text-[var(--accent-crimson)]">Kết bài: </span>
+                      <span className="text-[var(--text-primary)]">{tpl.closing}</span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* Exam Paper UI/UX Checklist + 7 Mistakes */}
       <div className="grid gap-6 lg:grid-cols-3">

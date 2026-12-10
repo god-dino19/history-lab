@@ -94,5 +94,66 @@
       "Viết tắt tùy tiện các thuật ngữ tiếng Việt (như \"CMT8\", \"KCCP\", \"CNXH\", \"ko\", \"đc\") — chỉ được viết tắt các tên quốc tế thông dụng trong SGK như ASEAN, WTO, EU, NATO, UNCLOS 1982",
       "Bỏ lửng câu kết luận trả lời trực tiếp lệnh hỏi và quên kiểm tra tổng số tờ giấy thi ở cuối giờ"
     ]
+  },
+  "outlineTemplates": {
+    "title": "1.4. 4 Khuôn mẫu Dàn ý Chuẩn Barem (Mở bài – Thân bài – Kết bài)",
+    "intro": "Đừng vào phòng thi mới nghĩ xem phải chia đoạn như thế nào. Hãy thuộc lòng 4 bộ khung xương sống dưới đây — gặp đề nào chỉ cần lắp đúng từ khóa và dẫn chứng vào từng ô là đủ ý ăn điểm barem:",
+    "templates": [
+      {
+        "id": "type-1",
+        "badge": "Dạng 1",
+        "name": "Phân tích, chứng minh, hệ thống hóa",
+        "trigger": "Đề hỏi: \"Phân tích vai trò...\", \"Chứng minh bước ngoặt...\", \"Hệ thống hóa quá trình...\"",
+        "corePrinciple": "Dùng Hệ 2 trục: Trục dọc chia theo giai đoạn thời gian; Trục ngang bóc tách 4 mặt P-M-E-D (Chính trị - Quân sự - Kinh tế - Ngoại giao).",
+        "opening": "Mở bài (2–3 câu): Chốt thẳng từ khóa định danh bản chất vấn đề + giới hạn mốc thời gian đề bài hỏi.",
+        "body": [
+          "Trục dọc (Chia giai đoạn): Tách quá trình thành 2–3 chặng rõ ràng (Ví dụ: Khởi đầu -> Phát triển -> Đỉnh cao) để không sót mốc.",
+          "Trục ngang P-M-E-D: Trong mỗi chặng hoặc mỗi luận điểm, rà đủ 4 góc độ: Chính trị/Đường lối (P) – Quân sự/Lực lượng (M) – Kinh tế/Hậu phương (E) – Ngoại giao/Quốc tế (D).",
+          "Mỗi ý triển khai theo Khối 3 tầng: [Chốt từ khóa] -> [1–2 dẫn chứng ngắn] -> [Ý nghĩa/Bước ngoặt]."
+        ],
+        "closing": "Kết bài (2–3 câu): Khái quát lại quy luật/ý nghĩa chung và trả lời trực tiếp lệnh hỏi của đề."
+      },
+      {
+        "id": "type-2",
+        "badge": "Dạng 2",
+        "name": "So sánh đa chiều",
+        "trigger": "Đề hỏi: \"So sánh điểm giống và khác nhau giữa A và B...\", \"Điểm mới của X so với Y...\"",
+        "corePrinciple": "Tuân thủ 4 bước cứng tuyệt đối — không viết lan man tách rời A một đoạn, B một đoạn.",
+        "opening": "Bước 1 — Mở bài (2–3 câu): Giới thiệu ngắn gọn hai đối tượng A và B (bối cảnh ra đời, vị trí lịch sử) và khẳng định chúng vừa có nét tương đồng vừa có điểm khác biệt bản chất.",
+        "body": [
+          "Bước 2 — Điểm giống nhau (2–3 gạch đầu dòng): Gom các nét chung về bối cảnh, mục tiêu cốt lõi, động lực hoặc ý nghĩa.",
+          "Bước 3 — Bảng ngang Điểm khác nhau (3 cột: Tiêu chí | Đối tượng A | Đối tượng B): Kẻ bảng bằng bút mực, đặt các tiêu chí rõ ràng (Bối cảnh, Lãnh đạo, Lực lượng, Hình thức/Quy mô, Kết quả, Tính chất) ngang hàng nhau để giám khảo quét 1 giây thấy đủ điểm.",
+          "Bước 4 — 3 nguyên nhân dẫn đến sự khác biệt: Giải thích tại sao A khác B dựa trên: (1) Điều kiện lịch sử - xã hội, (2) Giai cấp/Lực lượng lãnh đạo, (3) Tương quan lực lượng & Bối cảnh quốc tế."
+        ],
+        "closing": "Kết bài (2–3 câu): Đánh giá sự phát triển/kế thừa từ A sang B hoặc rút ra điểm đặc sắc riêng của mỗi đối tượng."
+      },
+      {
+        "id": "type-3",
+        "badge": "Dạng 3",
+        "name": "Khai thác tư liệu lịch sử",
+        "trigger": "Đề cho đoạn trích văn kiện, nhận định sử gia, số liệu bảng biểu rồi hỏi: \"Từ tư liệu trên, hãy...\"",
+        "corePrinciple": "Bám chặt 3 bước: Giải mã nguồn -> Bóc tách từ khóa trên đề -> Mở rộng kiến thức nền (không bỏ sót dữ liệu trong đoạn trích).",
+        "opening": "Bước 1 — Giải mã nguồn tư liệu (Mở bài): Chỉ rõ đoạn trích thuộc văn kiện nào, tác giả/cơ quan nào ban hành, ra đời trong bối cảnh lịch sử nào.",
+        "body": [
+          "Bước 2 — Bóc tách từ khóa ngay trên đề (Thân bài phần 1): Nhặt từng cụm từ đắt giá trong ngoặc kép của đề bài, giải thích nghĩa đen & nghĩa bóng lịch sử của chúng để trả lời trực diện câu hỏi đọc hiểu.",
+          "Bước 3 — Mở rộng kiến thức nền (Thân bài phần 2): Dùng kiến thức SGK/lịch sử để chứng minh, làm rõ thêm bối cảnh, diễn biến hoặc kết quả mà đoạn trích chưa kể hết."
+        ],
+        "closing": "Kết bài (2–3 câu): Đánh giá giá trị, tầm vóc của tư liệu đó đối với tiến trình lịch sử và liên hệ hiện tại (nếu đề yêu cầu)."
+      },
+      {
+        "id": "type-4",
+        "badge": "Dạng 4",
+        "name": "Liên hệ thực tiễn & Bài học kinh nghiệm",
+        "trigger": "Đề hỏi: \"Rút ra bài học kinh nghiệm...\", \"Liên hệ với công cuộc xây dựng/bảo vệ Tổ quốc hiện nay...\", \"Trách nhiệm thế hệ trẻ...\"",
+        "corePrinciple": "Triển khai đúng 3 vế nối tiếp: Bài học xưa -> Thực tiễn Việt Nam hiện nay -> Hành động thế hệ trẻ (không hô khẩu hiệu chung chung).",
+        "opening": "Mở bài (2–3 câu): Khẳng định sự kiện/giai đoạn lịch sử quá khứ để lại những bài học quý báu, còn nguyên giá trị soi đường cho hiện tại.",
+        "body": [
+          "Vế 1 — Bài học từ quá khứ: Chốt 2–3 bài học cốt lõi rút ra trực tiếp từ sự kiện (Ví dụ: lấy dân làm gốc, chớp thời cơ, kết hợp nội lực với ngoại lực, dĩ bất biến ứng vạn biến).",
+          "Vế 2 — Thực tiễn Việt Nam hiện nay (2024–2026): Chứng minh bài học đó đang được Đảng & Nhà nước vận dụng vào việc gì cụ thể (Ví dụ: chuyển đổi số theo NQ 57-NQ/TW, ngoại giao 16 Đối tác Chiến lược Toàn diện, giữ vững chủ quyền Biển Đông bằng UNCLOS 1982, tinh gọn bộ máy).",
+          "Vế 3 — Hành động cụ thể của thế hệ trẻ: Nêu 2–3 việc làm thiết thực của học sinh/sinh viên (làm chủ công nghệ AI/kỹ năng số, giữ gìn bản sắc văn hóa, phản bác tin giả trên mạng bằng kiến thức chuẩn xác)."
+        ],
+        "closing": "Kết bài (2 câu): Khẳng định sức sống bền bỉ của bài học lịch sử trong kỷ nguyên mới."
+      }
+    ]
   }
 }
