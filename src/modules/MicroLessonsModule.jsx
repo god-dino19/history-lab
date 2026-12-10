@@ -8,6 +8,7 @@ import {
   Clock,
   Eye,
   EyeOff,
+  FileText,
   Lock,
   Sparkles,
   Tag,
@@ -447,6 +448,47 @@ export default function MicroLessonsModule({
                   </div>
                 ))}
               </div>
+
+              {/* Exam Application: Real Exam Question & Sample Paragraph */}
+              {activeLesson.examApplication && (
+                <div className="space-y-3 rounded-xl border border-[var(--accent-bronze-border)] bg-[var(--accent-bronze-bg)]/35 p-5">
+                  <div className="flex items-center gap-2 text-xs font-bold tracking-wide text-[var(--accent-bronze)] uppercase">
+                    <FileText className="h-4 w-4" />
+                    Ví dụ đề thi thật &amp; Bài viết mẫu
+                  </div>
+
+                  <div className="rounded-lg border border-[var(--border-ink)] bg-[var(--bg-surface)] p-4">
+                    <div className="text-xs font-bold text-[var(--accent-crimson)] uppercase">
+                      Đề thi hay hỏi gì về bài này?
+                    </div>
+                    <p className="font-serif-editorial mt-1 text-sm font-semibold leading-relaxed text-[var(--text-primary)]">
+                      {activeLesson.examApplication.question}
+                    </p>
+                  </div>
+
+                  <div className="rounded-lg border border-[var(--border-ink)] bg-[var(--bg-surface)] p-4">
+                    <div className="text-xs font-bold text-[var(--accent-bronze)] uppercase">
+                      Đoạn văn mẫu ăn điểm (6–8 dòng)
+                    </div>
+                    <p className="mt-2 text-sm leading-relaxed text-[var(--text-primary)]">
+                      {activeLesson.examApplication.sampleParagraph
+                        .split(/(\*\*[^*]+\*\*)/g)
+                        .map((part, idx) =>
+                          part.startsWith('**') && part.endsWith('**') ? (
+                            <strong
+                              key={idx}
+                              className="rounded bg-[var(--accent-bronze-bg)] px-1 font-bold text-[var(--accent-bronze)]"
+                            >
+                              {part.slice(2, -2)}
+                            </strong>
+                          ) : (
+                            <span key={idx}>{part}</span>
+                          ),
+                        )}
+                    </p>
+                  </div>
+                </div>
+              )}
 
               {/* Mark complete button */}
               <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[var(--border-ink)] pt-5">
