@@ -1,10 +1,14 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import {
   CheckSquare,
+  Clock,
   Eye,
   EyeOff,
   FileCheck2,
+  Pause,
+  Play,
   Quote,
+  RotateCcw,
   Scale,
   Square,
 } from 'lucide-react';
@@ -183,7 +187,51 @@ export default function ExamWorkbenchModule({ level, examDrafts, updateExamDraft
   const [typeFilter, setTypeFilter] = useState('ALL');
   const [selectedExamId, setSelectedExamId] = useState(examBank[0]?.id || 'exam-1');
   const [showBarem, setShowBarem] = useState(false);
-  const [checkedBarem, setCheckedBarem] = useState({});
+  const [checkedBarem, setCheckedBarem] = useState(() => {
+    try {
+      const saved = window.localStorage.getItem('history_lab_checked_barem');
+      return saved ? JSON.parse(saved) : {};
+    } catch {
+      return {};
+    }
+  });
+  const [timerPresetSec, setTimerPresetSec] = useState(30 * 60);
+  const [secondsLeft, setSecondsLeft] = useState(30 * 60);
+  const [timerRunning, setTimerRunning] = useState(false);
+
+  useEffect(() => {
+    try {
+      window.localStorage.setItem('history_lab_checked_barem', JSON.stringify(checkedBarem));
+    } catch {
+      // ignore storage errors
+    }
+  }, [checkedBarem]);
+
+  useEffect(() => {
+    if (!timerRunning) return undefined;
+    const id = window.setInterval(() => {
+      setSecondsLeft((prev) => {
+        if (prev <= 1) {
+          setTimerRunning(false);
+          return 0;
+        }
+        return prev - 1;
+      });
+    }, 1000);
+    return () => window.clearInterval(id);
+  }, [timerRunning]);
+
+  const formatClock = (totalSec) => {
+    const m = Math.floor(totalSec / 60);
+    const s = totalSec % 60;
+    return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+  };
+
+  const applyPreset = (mins) => {
+    setTimerRunning(false);
+    setTimerPresetSec(mins * 60);
+    setSecondsLeft(mins * 60);
+  };
 
   const examTypes = useMemo(() => {
     return [...new Set(examBank.map((q) => q.type))];
@@ -339,7 +387,11 @@ export default function ExamWorkbenchModule({ level, examDrafts, updateExamDraft
                 Yêu cầu đề bài
               </div>
               <p className="font-serif-editorial mt-2 text-base font-semibold leading-relaxed text-[var(--text-primary)] md:text-lg">
-                {activeExam.questionTask}
+                {activeExam.sourceExcerpt
+                  ? activeExam.questionTask
+                      .replace(/^Đọc đoạn [^:]+:\s*"[^"]+"\s*/i, '')
+                      .replace(/^\s*([a-zà-ỹ])/, (_, c) => c.toUpperCase())
+                  : activeExam.questionTask}
               </p>
             </div>
           </div>
@@ -387,6 +439,57 @@ export default function ExamWorkbenchModule({ level, examDrafts, updateExamDraft
                   />
                 </div>
               ))}
+            </div>
+
+            <div className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)]/70 px-4 py-2.5">
+              <div className="flex items-center gap-2 text-xs font-semibold text-[var(--text-primary)]">
+                <Clock className="h-4 w-4 text-[var(--accent-crimson)]" />
+                <span>Đồng hồ luyện đề:</span>
+                <span
+                  className={`font-mono-archival rounded-md px-2 py-0.5 text-sm font-bold ${
+                    secondsLeft === 0
+                      ? 'bg-[var(--accent-crimson)] text-white'
+                      : 'bg-[var(--bg-surface)] text-[var(--text-primary)]'
+                  }`}
+                >
+                  {formatClock(secondsLeft)}
+                </span>
+              </div>
+              <div className="flex flex-wrap items-center gap-1.5">
+                {[15, 30, 45].map((mins) => (
+                  <button
+                    key={mins}
+                    type="button"
+                    onClick={() => applyPreset(mins)}
+                    className={`cursor-pointer rounded-lg border px-2.5 py-1 text-[11px] font-semibold transition ${
+                      timerPresetSec === mins * 60
+                        ? 'border-[var(--accent-crimson)] bg-[var(--accent-crimson-soft)] text-[var(--accent-crimson)]'
+                        : 'border-[var(--border-ink)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:bg-[var(--bg-hover)]'
+                    }`}
+                  >
+                    {mins}p
+                  </button>
+                ))}
+                <button
+                  type="button"
+                  onClick={() => setTimerRunning((r) => !r)}
+                  className="inline-flex cursor-pointer items-center gap-1 rounded-lg bg-[var(--accent-crimson)] px-3 py-1 text-[11px] font-semibold text-white transition hover:bg-[var(--accent-crimson-hover)]"
+                >
+                  {timerRunning ? <Pause className="h-3 w-3" /> : <Play className="h-3 w-3" />}
+                  {timerRunning ? 'Tạm dừng' : 'Bắt đầu'}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setTimerRunning(false);
+                    setSecondsLeft(timerPresetSec);
+                  }}
+                  title="Đặt lại đồng hồ"
+                  className="inline-flex cursor-pointer items-center rounded-lg border border-[var(--border-ink)] bg-[var(--bg-surface)] p-1.5 text-[var(--text-secondary)] transition hover:bg-[var(--bg-hover)]"
+                >
+                  <RotateCcw className="h-3.5 w-3.5" />
+                </button>
+              </div>
             </div>
 
             <div className="mt-5 flex flex-wrap items-center justify-between gap-3">

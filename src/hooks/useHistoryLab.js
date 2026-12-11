@@ -59,9 +59,9 @@ export function useHistoryLab() {
   const [level, setLevel] = useState(() => {
     try {
       const saved = window.localStorage.getItem(STORAGE_KEYS.level);
-      return EXAM_LEVELS.some((l) => l.id === saved) ? saved : 'CAP_TRUONG';
+      return EXAM_LEVELS.some((l) => l.id === saved) ? saved : 'CAP_TINH';
     } catch {
-      return 'CAP_TRUONG';
+      return 'CAP_TINH';
     }
   });
 
@@ -159,6 +159,42 @@ export function useHistoryLab() {
     }));
   };
 
+  const exportData = () => {
+    const payload = {
+      version: 1,
+      exportedAt: new Date().toISOString(),
+      level,
+      completedLessons,
+      glossaryStatus,
+      uiuxChecklist,
+      examDrafts,
+      checkedBarem: readJson('history_lab_checked_barem', {}),
+    };
+    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `history-lab-backup-${new Date().toISOString().slice(0, 10)}.json`;
+    a.click();
+    URL.revokeObjectURL(url);
+  };
+
+  const importData = (jsonText) => {
+    const data = JSON.parse(jsonText);
+    if (data.level && EXAM_LEVELS.some((l) => l.id === data.level)) setLevel(data.level);
+    if (Array.isArray(data.completedLessons)) setCompletedLessons(data.completedLessons);
+    if (data.glossaryStatus && typeof data.glossaryStatus === 'object') setGlossaryStatus(data.glossaryStatus);
+    if (data.uiuxChecklist && typeof data.uiuxChecklist === 'object') setUiuxChecklist(data.uiuxChecklist);
+    if (data.examDrafts && typeof data.examDrafts === 'object') setExamDrafts(data.examDrafts);
+    if (data.checkedBarem && typeof data.checkedBarem === 'object') {
+      try {
+        window.localStorage.setItem('history_lab_checked_barem', JSON.stringify(data.checkedBarem));
+      } catch {
+        // ignore
+      }
+    }
+  };
+
   return {
     darkMode,
     toggleDarkMode: () => setDarkMode((d) => !d),
@@ -172,5 +208,7 @@ export function useHistoryLab() {
     toggleChecklistItem,
     examDrafts,
     updateExamDraft,
+    exportData,
+    importData,
   };
 }

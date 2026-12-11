@@ -4,10 +4,12 @@ import {
   BookOpen,
   Calendar,
   Columns3,
+  Download,
   FileCheck2,
   Moon,
   ScrollText,
   Sun,
+  Upload,
 } from 'lucide-react';
 import { EXAM_LEVELS, useHistoryLab } from './hooks/useHistoryLab';
 import StrategyModule from './modules/StrategyModule';
@@ -149,8 +151,16 @@ export default function App() {
             </span>
             <span className="text-[var(--text-secondary)]">{activeLevelObj.description}</span>
           </div>
-          <div className="font-mono-archival text-[11px] text-[var(--text-muted)]">
-            Hoàn thành: {lab.completedLessons.length}/{microLessons.length} bài nhỏ
+          <div className="flex items-center gap-3">
+            <div className="w-24 h-1.5 rounded-full bg-[var(--border-ink)] overflow-hidden hidden sm:block">
+              <div
+                className="h-full rounded-full bg-[var(--accent-crimson)] transition-all duration-300"
+                style={{ width: `${Math.round((lab.completedLessons.length / microLessons.length) * 100)}%` }}
+              />
+            </div>
+            <div className="font-mono-archival tabular-nums text-[11px] text-[var(--text-muted)]">
+              Hoàn thành: <strong className="text-[var(--text-primary)]">{lab.completedLessons.length}</strong>/{microLessons.length} bài nhỏ
+            </div>
           </div>
         </div>
       </div>
@@ -195,8 +205,39 @@ export default function App() {
             <strong className="text-[var(--text-primary)]">History Lab</strong> — Hệ thống Nghiên
             cứu &amp; Ôn thi HSG Lịch sử THPT (GDPT 2018, 2024–2026)
           </div>
-          <div className="font-mono-archival">
-            19 Bài học nhỏ • 47 Mốc niên biểu • 8 Ma trận • 30 Thuật ngữ • 18 Đề chuẩn Barem
+          <div className="flex flex-wrap items-center gap-3">
+            <span className="font-mono-archival hidden md:inline">
+              19 Bài học nhỏ • 47 Mốc niên biểu • 8 Ma trận • 30 Thuật ngữ • 18 Đề chuẩn Barem
+            </span>
+            <button
+              type="button"
+              onClick={lab.exportData}
+              className="inline-flex cursor-pointer items-center gap-1.5 rounded-lg border border-[var(--border-ink)] bg-[var(--bg-subtle)] px-2.5 py-1.5 text-[11px] font-semibold text-[var(--text-primary)] transition hover:bg-[var(--bg-hover)]"
+            >
+              <Download className="h-3.5 w-3.5 text-[var(--accent-crimson)]" />
+              Sao lưu JSON
+            </button>
+            <label className="inline-flex cursor-pointer items-center gap-1.5 rounded-lg border border-[var(--border-ink)] bg-[var(--bg-subtle)] px-2.5 py-1.5 text-[11px] font-semibold text-[var(--text-primary)] transition hover:bg-[var(--bg-hover)]">
+              <Upload className="h-3.5 w-3.5 text-[var(--accent-bronze)]" />
+              Khôi phục
+              <input
+                type="file"
+                accept=".json,application/json"
+                className="sr-only"
+                onChange={(e) => {
+                  const file = e.target.files?.[0];
+                  if (!file) return;
+                  file.text().then((txt) => {
+                    try {
+                      lab.importData(txt);
+                    } catch {
+                      // ignore invalid JSON
+                    }
+                  });
+                  e.target.value = '';
+                }}
+              />
+            </label>
           </div>
         </div>
       </footer>

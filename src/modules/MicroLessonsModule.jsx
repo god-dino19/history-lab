@@ -10,6 +10,7 @@ import {
   EyeOff,
   FileText,
   Lock,
+  Search,
   Sparkles,
   Tag,
 } from 'lucide-react';
@@ -37,18 +38,24 @@ export default function MicroLessonsModule({
   toggleLessonComplete,
 }) {
   const [gradeFilter, setGradeFilter] = useState('11');
+  const [searchQuery, setSearchQuery] = useState('');
   const [activeLessonId, setActiveLessonId] = useState(null);
   const [step, setStep] = useState(1);
   const [hideKeywords, setHideKeywords] = useState(false);
   const [revealedKeywords, setRevealedKeywords] = useState({});
 
   const filteredLessons = useMemo(() => {
-    const list =
-      gradeFilter === 'ALL'
-        ? microLessons
-        : microLessons.filter((l) => l.grade === gradeFilter);
+    const q = searchQuery.trim().toLowerCase();
+    const list = microLessons.filter((l) => {
+      if (gradeFilter !== 'ALL' && l.grade !== gradeFilter) return false;
+      if (q) {
+        const hay = `${l.code} ${l.title} ${l.topicTitle}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
     return [...list].sort((a, b) => a.order - b.order);
-  }, [gradeFilter]);
+  }, [gradeFilter, searchQuery]);
 
   const groupedByTopic = useMemo(() => {
     const map = new Map();
@@ -87,10 +94,12 @@ export default function MicroLessonsModule({
   // ========================================================
   if (activeLesson) {
     const isCompleted = completedLessons.includes(activeLesson.id);
-    const currentIndex = microLessons.findIndex((l) => l.id === activeLesson.id);
+    const navList = filteredLessons.length > 0 ? filteredLessons : microLessons;
+    const currentIndex = navList.findIndex((l) => l.id === activeLesson.id);
+    const prevLesson = currentIndex > 0 ? navList[currentIndex - 1] : null;
     const nextLesson =
-      currentIndex >= 0 && currentIndex + 1 < microLessons.length
-        ? microLessons[currentIndex + 1]
+      currentIndex >= 0 && currentIndex + 1 < navList.length
+        ? navList[currentIndex + 1]
         : null;
 
     return (
@@ -507,16 +516,28 @@ export default function MicroLessonsModule({
                     : 'Đánh dấu đã học xong bài nhỏ này'}
                 </button>
 
-                {nextLesson && (
-                  <button
-                    type="button"
-                    onClick={() => openLesson(nextLesson.id)}
-                    className="inline-flex cursor-pointer items-center gap-1.5 rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)] px-4 py-3 text-xs font-semibold text-[var(--text-primary)] transition hover:bg-[var(--bg-hover)]"
-                  >
-                    Bài tiếp: {nextLesson.code}
-                    <ArrowRight className="h-3.5 w-3.5" />
-                  </button>
-                )}
+                <div className="flex flex-wrap items-center gap-2">
+                  {prevLesson && (
+                    <button
+                      type="button"
+                      onClick={() => openLesson(prevLesson.id)}
+                      className="inline-flex cursor-pointer items-center gap-1.5 rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)] px-3.5 py-3 text-xs font-semibold text-[var(--text-primary)] transition hover:bg-[var(--bg-hover)]"
+                    >
+                      <ArrowLeft className="h-3.5 w-3.5" />
+                      Bài trước: {prevLesson.code}
+                    </button>
+                  )}
+                  {nextLesson && (
+                    <button
+                      type="button"
+                      onClick={() => openLesson(nextLesson.id)}
+                      className="inline-flex cursor-pointer items-center gap-1.5 rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)] px-4 py-3 text-xs font-semibold text-[var(--text-primary)] transition hover:bg-[var(--bg-hover)]"
+                    >
+                      Bài tiếp: {nextLesson.code}
+                      <ArrowRight className="h-3.5 w-3.5" />
+                    </button>
+                  )}
+                </div>
               </div>
             </div>
           )}
@@ -586,29 +607,69 @@ export default function MicroLessonsModule({
           </div>
         </div>
 
-        {/* Grade Tabs */}
-        <div className="mt-5 flex flex-wrap gap-2">
-          {GRADE_TABS.map((tab) => {
-            const active = gradeFilter === tab.id;
-            return (
-              <button
-                key={tab.id}
-                type="button"
-                onClick={() => setGradeFilter(tab.id)}
-                className={`cursor-pointer rounded-xl border px-4 py-2 text-xs font-semibold transition ${
-                  active
-                    ? 'border-[var(--accent-crimson)] bg-[var(--accent-crimson)] text-white'
-                    : 'border-[var(--border-ink)] bg-[var(--bg-subtle)] text-[var(--text-primary)] hover:bg-[var(--bg-hover)]'
-                }`}
-              >
-                {tab.label}
-              </button>
-            );
-          })}
+        {/* Grade Tabs + Search */}
+        <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
+          <div className="flex flex-wrap gap-2">
+            {GRADE_TABS.map((tab) => {
+              const active = gradeFilter === tab.id;
+              return (
+                <button
+                  key={tab.id}
+                  type="button"
+                  onClick={() => setGradeFilter(tab.id)}
+                  className={`cursor-pointer rounded-xl border px-4 py-2 text-xs font-semibold transition ${
+                    active
+                      ? 'border-[var(--accent-crimson)] bg-[var(--accent-crimson)] text-white'
+                      : 'border-[var(--border-ink)] bg-[var(--bg-subtle)] text-[var(--text-primary)] hover:bg-[var(--bg-hover)]'
+                  }`}
+                >
+                  {tab.label}
+                </button>
+              );
+            })}
+          </div>
+          <div className="relative w-full sm:w-72">
+            <Search className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-[var(--text-muted)]" />
+            <input
+              type="text"
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              placeholder="Tìm bài học (VD: 1945, Đổi mới)..."
+              aria-label="Tìm kiếm bài học"
+              className="w-full rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)] py-2 pr-3 pl-9 text-xs text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:border-[var(--accent-crimson)] focus:bg-[var(--bg-surface)]"
+            />
+          </div>
         </div>
       </section>
 
       {/* Topic Groups */}
+      {groupedByTopic.length === 0 ? (
+        <div className="archival-card p-10 text-center space-y-3">
+          <p className="text-sm text-[var(--text-secondary)]">
+            Không tìm thấy bài học nào khớp với &ldquo;{searchQuery}&rdquo; trong mục đang chọn.
+          </p>
+          <div className="flex flex-wrap justify-center gap-2">
+            {gradeFilter !== 'ALL' && (
+              <button
+                type="button"
+                onClick={() => setGradeFilter('ALL')}
+                className="cursor-pointer rounded-xl bg-[var(--accent-crimson)] px-4 py-2 text-xs font-semibold text-white transition hover:bg-[var(--accent-crimson-hover)]"
+              >
+                Tìm trong Tất cả 19 bài
+              </button>
+            )}
+            {searchQuery && (
+              <button
+                type="button"
+                onClick={() => setSearchQuery('')}
+                className="cursor-pointer rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)] px-4 py-2 text-xs font-semibold text-[var(--text-primary)] transition hover:bg-[var(--bg-hover)]"
+              >
+                Xóa từ khóa tìm kiếm
+              </button>
+            )}
+          </div>
+        </div>
+      ) : (
       <div className="space-y-6">
         {groupedByTopic.map((topic) => {
           const topicDone = topic.lessons.filter((l) => completedLessons.includes(l.id)).length;
@@ -643,7 +704,11 @@ export default function MicroLessonsModule({
                       key={lesson.id}
                       type="button"
                       onClick={() => openLesson(lesson.id)}
-                      className="group flex cursor-pointer flex-col justify-between rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)]/45 p-5 text-left transition hover:border-[var(--accent-crimson)] hover:bg-[var(--bg-surface)]"
+                      className={`archival-card-interactive group flex cursor-pointer flex-col justify-between rounded-xl border p-5 text-left transition ${
+                        done
+                          ? 'border-[var(--accent-emerald)]/45 bg-[var(--accent-emerald-bg)]/20 hover:border-[var(--accent-emerald)]'
+                          : 'border-[var(--border-ink)] bg-[var(--bg-subtle)]/45 hover:border-[var(--accent-crimson)] hover:bg-[var(--bg-surface)]'
+                      }`}
                     >
                       <div>
                         <div className="flex items-center justify-between gap-2">
@@ -684,6 +749,7 @@ export default function MicroLessonsModule({
           );
         })}
       </div>
+      )}
     </div>
   );
 }

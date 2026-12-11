@@ -69,8 +69,25 @@ body {
 .archival-card {
   background-color: var(--bg-surface);
   border: 1px solid var(--border-ink);
-  box-shadow: var(--shadow-card);
-  border-radius: 14px;
+  box-shadow: var(--shadow-card), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+  border-radius: 16px;
+  transition: border-color 180ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 180ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html.dark .archival-card {
+  box-shadow: var(--shadow-card), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.archival-card-interactive:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px -10px rgba(153, 27, 27, 0.12), 0 4px 10px -4px rgba(28, 25, 23, 0.06);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
 }
 
 .archival-subtle {
@@ -116,6 +133,27 @@ body {
 
 .flip-card-back {
   transform: rotateY(180deg);
+}
+
+/* UI/UX Pro Max: Accessible keyboard focus & reduced motion */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent-crimson);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
 
 /* Subtle custom scrollbar */

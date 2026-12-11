@@ -318,7 +318,7 @@
     "type": "Dạng Khai thác tư liệu & Liên hệ",
     "maxScore": "3,0 điểm",
     "fullPrompt": "Đọc đoạn nhận định: \"Sự sụp đổ của chế độ xã hội chủ nghĩa ở Liên Xô và Đông Âu cuối thế kỷ XX không phải là sự cáo chung của lý tưởng xã hội chủ nghĩa.\" Bằng kiến thức lịch sử về chủ nghĩa xã hội từ năm 1917 đến nay, hãy chứng minh nhận định trên và rút ra bài học cho Việt Nam hiện nay.",
-    "sourceExcerpt": "",
+    "sourceExcerpt": "Sự sụp đổ của chế độ xã hội chủ nghĩa ở Liên Xô và Đông Âu cuối thế kỷ XX không phải là sự cáo chung của lý tưởng xã hội chủ nghĩa.",
     "questionTask": "Đọc đoạn nhận định: \"Sự sụp đổ của chế độ xã hội chủ nghĩa ở Liên Xô và Đông Âu cuối thế kỷ XX không phải là sự cáo chung của lý tưởng xã hội chủ nghĩa.\" Bằng kiến thức lịch sử về chủ nghĩa xã hội từ năm 1917 đến nay, hãy chứng minh nhận định trên và rút ra bài học cho Việt Nam hiện nay.",
     "baremSections": [
       {
@@ -897,7 +897,7 @@
     "baremSections": [
       {
         "title": "Bản chất đường lối đối ngoại thời kỳ Đổi mới",
-        "score": "1,25 điểm",
+        "score": "1,0 điểm",
         "items": [
           {
             "text": "Triển khai đồng bộ ba trụ cột: đối ngoại Đảng, ngoại giao Nhà nước và đối ngoại nhân dân.",
@@ -909,13 +909,13 @@
           },
           {
             "text": "Phương châm \"đa phương hóa, đa dạng hóa\", không lệ thuộc vào một thị trường hay đối tác duy nhất, góp phần đưa Việt Nam thiết lập quan hệ ngoại giao với 195 quốc gia và 16 Đối tác Chiến lược Toàn diện đến năm 2026.",
-            "points": "0,5đ"
+            "points": "0,25đ"
           }
         ]
       },
       {
         "title": "Cơ hội trong xu thế đa cực",
-        "score": "0,875 điểm",
+        "score": "1,0 điểm",
         "items": [
           {
             "text": "Mở rộng không gian phát triển, thu hút vốn FDI, chuyển giao công nghệ cao (AI, bán dẫn) và tham gia các hiệp định thương mại tự do thế hệ mới (CPTPP, EVFTA).",
@@ -923,13 +923,13 @@
           },
           {
             "text": "Tăng cường quyền tự chủ chiến lược và nâng cao vị thế quốc tế tại Liên hợp quốc, ASEAN.",
-            "points": "0,375đ"
+            "points": "0,5đ"
           }
         ]
       },
       {
         "title": "Thách thức trong xu thế đa cực",
-        "score": "0,875 điểm",
+        "score": "1,0 điểm",
         "items": [
           {
             "text": "Nguy cơ bị lôi kéo, chịu sức ép cạnh tranh chiến lược giữa các cường quốc.",
@@ -937,7 +937,7 @@
           },
           {
             "text": "Áp lực cạnh tranh kinh tế, nguy cơ xói mòn bản sắc văn hóa và thách thức an ninh phi truyền thống (an ninh mạng, biến đổi khí hậu).",
-            "points": "0,375đ"
+            "points": "0,5đ"
           }
         ]
       }
