@@ -35,26 +35,27 @@ export default function TimelineModule({ level }) {
   }, [gradeFilter, scopeFilter, levelMode, query, level]);
 
   return (
-    <div className="space-y-6">
-      {/* Controls */}
-      <section className="archival-card p-6">
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <div>
-            <span className="crimson-pill inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold tracking-wide uppercase">
-              <Calendar className="h-3.5 w-3.5" />
-              Phân hệ 3 • Trục Niên biểu Tương tác
-            </span>
-            <h2 className="font-serif-editorial mt-2.5 text-2xl font-bold md:text-3xl">
-              Dòng chảy lịch sử từ Cổ đại đến 2026
-            </h2>
-          </div>
-          <div className="font-mono-archival text-xs font-semibold text-[var(--text-secondary)]">
-            Hiển thị <span className="text-[var(--accent-crimson)]">{filtered.length}</span> /{' '}
-            {timelineData.length} mốc bước ngoặt
-          </div>
+    <div className="space-y-8">
+      {/* Editorial Header */}
+      <section className="flex flex-col justify-between gap-4 border-b border-[var(--border-ink)] pb-6 sm:flex-row sm:items-end">
+        <div className="space-y-2">
+          <p className="font-mono-archival inline-flex items-center gap-1.5 text-xs font-semibold tracking-wider text-[var(--accent-crimson)] uppercase">
+            <Calendar className="h-3.5 w-3.5" />
+            Phân hệ 3 • Trục Niên biểu Tương tác
+          </p>
+          <h2 className="font-serif-editorial text-3xl font-semibold tracking-tight text-[var(--text-primary)] sm:text-4xl">
+            Dòng chảy lịch sử từ Cổ đại đến 2026
+          </h2>
         </div>
+        <div className="font-mono-archival shrink-0 rounded-full border border-[var(--border-ink)] bg-[var(--bg-surface)] px-3.5 py-1.5 text-xs font-medium text-[var(--text-secondary)] tabular-nums">
+          Hiển thị <strong className="text-[var(--accent-crimson)]">{filtered.length}</strong> /{' '}
+          {timelineData.length} mốc bước ngoặt
+        </div>
+      </section>
 
-        <div className="mt-5 grid gap-3 md:grid-cols-4">
+      {/* Filter & Search Controls */}
+      <section className="space-y-3">
+        <div className="grid gap-3 md:grid-cols-4">
           <div className="relative md:col-span-2">
             <Search className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-[var(--text-muted)]" />
             <input

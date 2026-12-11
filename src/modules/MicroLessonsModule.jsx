@@ -578,73 +578,111 @@ export default function MicroLessonsModule({
   // ========================================================
   const totalDone = completedLessons.length;
   const overallPercent = Math.round((totalDone / microLessons.length) * 100);
+  const ringCircumference = 125.6;
+  const ringOffset = ringCircumference - (overallPercent / 100) * ringCircumference;
 
   return (
-    <div className="space-y-6">
-      {/* Header & Grade Filter */}
-      <section className="archival-card p-6">
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <div>
-            <span className="crimson-pill inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold tracking-wide uppercase">
-              <BookOpen className="h-3.5 w-3.5" />
-              Phân hệ 2 • Thư viện Bài học nhỏ (Micro-Lessons)
-            </span>
-            <h2 className="font-serif-editorial mt-2.5 text-2xl font-bold md:text-3xl">
-              Học gọn từng chuyên đề — Không ngợp chữ
-            </h2>
-            <p className="mt-1.5 text-sm text-[var(--text-secondary)]">
-              Lộ trình ưu tiên <strong>Lớp 11 → Lớp 12 → Lớp 10 &amp; Nâng cao</strong>. Mỗi bài nhỏ
-              đọc trong 5–7 phút theo trình đọc 4 bước và tự động thích ứng với Cấp độ thi trên
-              Header.
-            </p>
-          </div>
+    <div className="space-y-8">
+      {/* Editorial Hero / Workspace Header */}
+      <section className="flex flex-col justify-between gap-6 border-b border-[var(--border-ink)] pb-6 lg:flex-row lg:items-end">
+        <div className="max-w-3xl space-y-2">
+          <p className="font-mono-archival inline-flex items-center gap-1.5 text-xs font-semibold tracking-wider text-[var(--accent-crimson)] uppercase">
+            <BookOpen className="h-3.5 w-3.5" />
+            Phân hệ 2 • Thư viện Bài học nhỏ
+          </p>
+          <h2 className="font-serif-editorial text-3xl font-semibold tracking-tight text-[var(--text-primary)] sm:text-4xl">
+            Học gọn từng chuyên đề — Không ngợp chữ
+          </h2>
+          <p className="text-sm leading-relaxed text-[var(--text-secondary)] sm:text-base">
+            Lộ trình ưu tiên <strong>Lớp 11 → Lớp 12 → Lớp 10 &amp; Nâng cao</strong>. Đọc 4 bước
+            trong 5–7 phút và tự động điều chỉnh độ sâu theo cấp độ thi đang chọn.
+          </p>
+        </div>
 
-          <div className="archival-subtle rounded-xl px-4 py-3 text-right">
-            <div className="text-xs text-[var(--text-secondary)]">Tiến độ toàn khóa</div>
-            <div className="font-mono-archival text-lg font-bold text-[var(--accent-crimson)]">
-              {totalDone}/{microLessons.length} bài ({overallPercent}%)
+        {/* Minimalist Progress Ring & Active Level Stat Block */}
+        <div className="flex shrink-0 items-center gap-4 rounded-xl border border-[var(--border-ink)] bg-[var(--bg-surface)] px-5 py-4 shadow-xs">
+          <div className="relative flex h-12 w-12 shrink-0 items-center justify-center">
+            <svg className="h-12 w-12 -rotate-90" viewBox="0 0 48 48" aria-hidden="true">
+              <circle
+                className="text-[var(--border-ink)]"
+                cx="24"
+                cy="24"
+                fill="none"
+                r="20"
+                stroke="currentColor"
+                strokeWidth="3.5"
+              />
+              <circle
+                className="text-[var(--accent-crimson)] transition-all duration-300"
+                cx="24"
+                cy="24"
+                fill="none"
+                r="20"
+                stroke="currentColor"
+                strokeDasharray={ringCircumference}
+                strokeDashoffset={ringOffset}
+                strokeLinecap="round"
+                strokeWidth="3.5"
+              />
+            </svg>
+            <span className="font-mono-archival absolute text-[11px] font-semibold text-[var(--text-primary)] tabular-nums">
+              {overallPercent}%
+            </span>
+          </div>
+          <div>
+            <div className="font-mono-archival text-[11px] font-medium tracking-wider text-[var(--text-muted)] uppercase">
+              Cấp độ đang chọn
+            </div>
+            <div className="mt-0.5 text-sm font-semibold text-[var(--text-primary)]">
+              {activeLevelObj?.label} • {activeLevelObj?.shortLabel}
+            </div>
+            <div className="font-mono-archival text-[11px] text-[var(--text-secondary)] tabular-nums">
+              Hoàn thành {totalDone}/{microLessons.length} bài
             </div>
           </div>
         </div>
+      </section>
 
-        {/* Grade Tabs + Search */}
-        <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
-          <div className="flex flex-wrap gap-2">
-            {GRADE_TABS.map((tab) => {
-              const active = gradeFilter === tab.id;
-              return (
-                <button
-                  key={tab.id}
-                  type="button"
-                  onClick={() => setGradeFilter(tab.id)}
-                  className={`cursor-pointer rounded-xl border px-4 py-2 text-xs font-semibold transition ${
-                    active
-                      ? 'border-[var(--accent-crimson)] bg-[var(--accent-crimson)] text-white'
-                      : 'border-[var(--border-ink)] bg-[var(--bg-subtle)] text-[var(--text-primary)] hover:bg-[var(--bg-hover)]'
-                  }`}
-                >
-                  {tab.label}
-                </button>
-              );
-            })}
-          </div>
-          <div className="relative w-full sm:w-72">
-            <Search className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-[var(--text-muted)]" />
-            <input
-              type="text"
-              value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Tìm bài học (VD: 1945, Đổi mới)..."
-              aria-label="Tìm kiếm bài học"
-              className="w-full rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)] py-2 pr-3 pl-9 text-xs text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:border-[var(--accent-crimson)] focus:bg-[var(--bg-surface)]"
-            />
-          </div>
+      {/* Unified Filter & Search Toolbar */}
+      <section className="flex flex-col justify-between gap-4 md:flex-row md:items-center">
+        <div className="flex flex-wrap items-center gap-2" role="tablist" aria-label="Lọc theo khối lớp">
+          {GRADE_TABS.map((tab) => {
+            const active = gradeFilter === tab.id;
+            return (
+              <button
+                key={tab.id}
+                type="button"
+                role="tab"
+                aria-selected={active}
+                onClick={() => setGradeFilter(tab.id)}
+                className={`cursor-pointer rounded-full border px-4 py-2 text-xs font-semibold transition ${
+                  active
+                    ? 'border-[var(--accent-crimson)] bg-[var(--accent-crimson)] text-white shadow-xs'
+                    : 'border-[var(--border-ink)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]'
+                }`}
+              >
+                {tab.label}
+              </button>
+            );
+          })}
+        </div>
+
+        <div className="relative w-full md:w-80">
+          <Search className="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2 text-[var(--text-muted)]" />
+          <input
+            type="text"
+            value={searchQuery}
+            onChange={(e) => setSearchQuery(e.target.value)}
+            placeholder="Tìm bài học (VD: 1945, Đổi mới)..."
+            aria-label="Tìm kiếm bài học"
+            className="w-full rounded-lg border border-[var(--border-ink)] bg-[var(--bg-surface)] py-2 pr-4 pl-10 text-sm text-[var(--text-primary)] placeholder:text-[var(--text-muted)] transition focus:border-[var(--accent-crimson)] focus:outline-none"
+          />
         </div>
       </section>
 
       {/* Topic Groups */}
       {groupedByTopic.length === 0 ? (
-        <div className="archival-card p-10 text-center space-y-3">
+        <div className="archival-card space-y-3 p-10 text-center">
           <p className="text-sm text-[var(--text-secondary)]">
             Không tìm thấy bài học nào khớp với &ldquo;{searchQuery}&rdquo; trong mục đang chọn.
           </p>
@@ -653,7 +691,7 @@ export default function MicroLessonsModule({
               <button
                 type="button"
                 onClick={() => setGradeFilter('ALL')}
-                className="cursor-pointer rounded-xl bg-[var(--accent-crimson)] px-4 py-2 text-xs font-semibold text-white transition hover:bg-[var(--accent-crimson-hover)]"
+                className="cursor-pointer rounded-lg bg-[var(--accent-crimson)] px-4 py-2 text-xs font-semibold text-white transition hover:bg-[var(--accent-crimson-hover)]"
               >
                 Tìm trong Tất cả 19 bài
               </button>
@@ -662,7 +700,7 @@ export default function MicroLessonsModule({
               <button
                 type="button"
                 onClick={() => setSearchQuery('')}
-                className="cursor-pointer rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)] px-4 py-2 text-xs font-semibold text-[var(--text-primary)] transition hover:bg-[var(--bg-hover)]"
+                className="cursor-pointer rounded-lg border border-[var(--border-ink)] bg-[var(--bg-subtle)] px-4 py-2 text-xs font-semibold text-[var(--text-primary)] transition hover:bg-[var(--bg-hover)]"
               >
                 Xóa từ khóa tìm kiếm
               </button>
@@ -670,85 +708,87 @@ export default function MicroLessonsModule({
           </div>
         </div>
       ) : (
-      <div className="space-y-6">
-        {groupedByTopic.map((topic) => {
-          const topicDone = topic.lessons.filter((l) => completedLessons.includes(l.id)).length;
-          const pct = Math.round((topicDone / topic.lessons.length) * 100);
-          return (
-            <section key={topic.topicId} className="archival-card p-6">
-              <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[var(--border-ink)] pb-4">
-                <div>
-                  <span className="font-mono-archival text-xs font-bold text-[var(--accent-crimson)] uppercase">
-                    Khối lớp {topic.grade}
-                  </span>
-                  <h3 className="font-serif-editorial text-lg font-bold">{topic.topicTitle}</h3>
-                </div>
-                <div className="flex items-center gap-3">
-                  <div className="h-2 w-28 overflow-hidden rounded-full bg-[var(--bg-subtle)]">
-                    <div
-                      className="h-full bg-[var(--accent-crimson)] transition-all"
-                      style={{ width: `${pct}%` }}
-                    />
+        <div className="space-y-10">
+          {groupedByTopic.map((topic) => {
+            const topicDone = topic.lessons.filter((l) => completedLessons.includes(l.id)).length;
+            const pct = Math.round((topicDone / topic.lessons.length) * 100);
+            return (
+              <section key={topic.topicId} className="space-y-5">
+                <div className="flex flex-col justify-between gap-3 border-b border-[var(--border-ink)] pb-3 sm:flex-row sm:items-end">
+                  <div className="space-y-1">
+                    <span className="font-mono-archival inline-block text-[11px] font-semibold tracking-wider text-[var(--accent-crimson)] uppercase">
+                      Khối lớp {topic.grade}
+                    </span>
+                    <h3 className="font-serif-editorial text-xl font-semibold tracking-tight text-[var(--text-primary)] sm:text-2xl">
+                      {topic.topicTitle}
+                    </h3>
                   </div>
-                  <span className="font-mono-archival text-xs font-semibold text-[var(--text-secondary)]">
-                    {topicDone}/{topic.lessons.length}
-                  </span>
+                  <div className="flex shrink-0 items-center gap-3">
+                    <div className="h-1.5 w-28 overflow-hidden rounded-full bg-[var(--bg-subtle)]">
+                      <div
+                        className="h-full rounded-full bg-[var(--accent-crimson)] transition-all duration-300"
+                        style={{ width: `${pct}%` }}
+                      />
+                    </div>
+                    <span className="font-mono-archival text-xs font-medium text-[var(--text-secondary)] tabular-nums">
+                      {topicDone}/{topic.lessons.length}
+                    </span>
+                  </div>
                 </div>
-              </div>
 
-              <div className="mt-4 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-                {topic.lessons.map((lesson) => {
-                  const done = completedLessons.includes(lesson.id);
-                  return (
-                    <button
-                      key={lesson.id}
-                      type="button"
-                      onClick={() => openLesson(lesson.id)}
-                      className={`archival-card-interactive group flex cursor-pointer flex-col justify-between rounded-xl border p-5 text-left transition ${
-                        done
-                          ? 'border-[var(--accent-emerald)]/45 bg-[var(--accent-emerald-bg)]/20 hover:border-[var(--accent-emerald)]'
-                          : 'border-[var(--border-ink)] bg-[var(--bg-subtle)]/45 hover:border-[var(--accent-crimson)] hover:bg-[var(--bg-surface)]'
-                      }`}
-                    >
-                      <div>
-                        <div className="flex items-center justify-between gap-2">
-                          <span className="font-mono-archival rounded bg-[var(--bg-surface)] px-2 py-0.5 text-xs font-bold text-[var(--accent-crimson)] border border-[var(--border-ink)]">
-                            Bài {lesson.code}
-                          </span>
-                          <div className="flex items-center gap-1.5">
-                            <span className="font-mono-archival inline-flex items-center gap-1 text-[11px] text-[var(--text-muted)]">
-                              <Clock className="h-3 w-3" />~{lesson.estimatedMinutes} phút
+                <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                  {topic.lessons.map((lesson) => {
+                    const done = completedLessons.includes(lesson.id);
+                    return (
+                      <button
+                        key={lesson.id}
+                        type="button"
+                        onClick={() => openLesson(lesson.id)}
+                        className={`archival-card archival-card-interactive group flex cursor-pointer flex-col justify-between gap-4 p-5 text-left ${
+                          done
+                            ? 'border-[var(--accent-emerald)]/45 bg-[var(--accent-emerald-bg)]/15'
+                            : ''
+                        }`}
+                      >
+                        <div className="space-y-3">
+                          <div className="flex items-center justify-between gap-2">
+                            <span className="font-mono-archival rounded border border-[var(--border-ink)] bg-[var(--bg-subtle)] px-2 py-0.5 text-xs font-medium text-[var(--text-primary)]">
+                              Bài {lesson.code}
                             </span>
-                            {done && (
-                              <CheckCircle2 className="h-4 w-4 text-[var(--accent-emerald)]" />
-                            )}
+                            <div className="flex items-center gap-1.5">
+                              <span className="font-mono-archival inline-flex items-center gap-1 text-xs text-[var(--text-muted)]">
+                                <Clock className="h-3 w-3" />~{lesson.estimatedMinutes} phút
+                              </span>
+                              {done && (
+                                <CheckCircle2 className="h-4 w-4 text-[var(--accent-emerald)]" />
+                              )}
+                            </div>
                           </div>
+
+                          <h4 className="font-serif-editorial text-lg font-semibold leading-snug text-[var(--text-primary)] transition-colors group-hover:text-[var(--accent-crimson)]">
+                            {lesson.title}
+                          </h4>
+                          <p className="line-clamp-3 text-sm leading-relaxed text-[var(--text-secondary)]">
+                            {lesson.step1Overview}
+                          </p>
                         </div>
 
-                        <h4 className="font-serif-editorial mt-3 text-base font-bold leading-snug text-[var(--text-primary)] group-hover:text-[var(--accent-crimson)]">
-                          {lesson.title}
-                        </h4>
-                        <p className="mt-2 line-clamp-3 text-xs leading-relaxed text-[var(--text-secondary)]">
-                          {lesson.step1Overview}
-                        </p>
-                      </div>
-
-                      <div className="mt-4 flex items-center justify-between border-t border-[var(--border-ink)] pt-3 text-xs font-semibold">
-                        <span className="text-[var(--text-muted)]">
-                          {lesson.step4BaremTraps.keywords.length} từ khóa barem
-                        </span>
-                        <span className="inline-flex items-center gap-1 text-[var(--accent-crimson)]">
-                          Mở 4 bước <ArrowRight className="h-3.5 w-3.5" />
-                        </span>
-                      </div>
-                    </button>
-                  );
-                })}
-              </div>
-            </section>
-          );
-        })}
-      </div>
+                        <div className="flex items-center justify-between border-t border-[var(--border-ink)] pt-3">
+                          <span className="barem-pill font-mono-archival rounded-full px-2.5 py-0.5 text-xs font-medium">
+                            {lesson.step4BaremTraps.keywords.length} từ khóa barem
+                          </span>
+                          <span className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--accent-crimson)] group-hover:underline">
+                            Mở 4 bước <ArrowRight className="h-3.5 w-3.5" />
+                          </span>
+                        </div>
+                      </button>
+                    );
+                  })}
+                </div>
+              </section>
+            );
+          })}
+        </div>
       )}
     </div>
   );

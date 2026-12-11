@@ -41,31 +41,32 @@ export default function GlossaryModule({ glossaryStatus, setTermStatus }) {
   };
 
   return (
-    <div className="space-y-6">
-      {/* Header & Filters */}
-      <section className="archival-card p-6">
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <div>
-            <span className="crimson-pill inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold tracking-wide uppercase">
-              <BookMarked className="h-3.5 w-3.5" />
-              Phân hệ 5 • Từ điển Thuật ngữ Sử học (Flashcard 3D)
-            </span>
-            <h2 className="font-serif-editorial mt-2.5 text-2xl font-bold md:text-3xl">
-              30 thuật ngữ cốt lõi lớp 10 – 11 – 12
-            </h2>
-          </div>
-
-          <div className="flex flex-wrap items-center gap-2">
-            <span className="font-mono-archival rounded-lg border border-[var(--accent-emerald)]/40 bg-[var(--accent-emerald-bg)] px-3 py-1.5 text-xs font-bold text-[var(--accent-emerald)]">
-              Đã nắm vững: {masteredCount}/{glossaryData.length}
-            </span>
-            <span className="barem-pill font-mono-archival rounded-lg px-3 py-1.5 text-xs font-bold">
-              Cần ôn lại: {reviewCount}
-            </span>
-          </div>
+    <div className="space-y-8">
+      {/* Editorial Header */}
+      <section className="flex flex-col justify-between gap-4 border-b border-[var(--border-ink)] pb-6 sm:flex-row sm:items-end">
+        <div className="space-y-2">
+          <p className="font-mono-archival inline-flex items-center gap-1.5 text-xs font-semibold tracking-wider text-[var(--accent-crimson)] uppercase">
+            <BookMarked className="h-3.5 w-3.5" />
+            Phân hệ 5 • Từ điển Thuật ngữ Sử học (Flashcard 3D)
+          </p>
+          <h2 className="font-serif-editorial text-3xl font-semibold tracking-tight text-[var(--text-primary)] sm:text-4xl">
+            30 thuật ngữ cốt lõi lớp 10 – 11 – 12
+          </h2>
         </div>
 
-        <div className="mt-5 grid gap-3 md:grid-cols-4">
+        <div className="flex shrink-0 flex-wrap items-center gap-2">
+          <span className="font-mono-archival rounded-full border border-[var(--accent-emerald)]/40 bg-[var(--accent-emerald-bg)] px-3 py-1 text-xs font-semibold text-[var(--accent-emerald)] tabular-nums">
+            Đã nắm vững: {masteredCount}/{glossaryData.length}
+          </span>
+          <span className="barem-pill font-mono-archival rounded-full px-3 py-1 text-xs font-semibold tabular-nums">
+            Cần ôn lại: {reviewCount}
+          </span>
+        </div>
+      </section>
+
+      {/* Filters */}
+      <section className="space-y-3">
+        <div className="grid gap-3 md:grid-cols-4">
           <div className="relative md:col-span-2">
             <Search className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-[var(--text-muted)]" />
             <input

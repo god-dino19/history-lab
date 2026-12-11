@@ -7,22 +7,24 @@ export default function ComparisonModule() {
   const active = comparisons.find((c) => c.id === selectedId) || comparisons[0];
 
   return (
-    <div className="space-y-6">
-      <section className="archival-card p-6">
-        <span className="crimson-pill inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold tracking-wide uppercase">
-          <Columns3 className="h-3.5 w-3.5" />
-          Phân hệ 4 • Ma trận So sánh Đa chiều
-        </span>
-        <h2 className="font-serif-editorial mt-2.5 text-2xl font-bold md:text-3xl">
-          8 cặp so sánh kinh điển chương trình GDPT 2018
-        </h2>
-        <p className="mt-1.5 text-sm text-[var(--text-secondary)]">
-          Nguyên tắc chấm điểm HSG: luôn kẻ <strong>bảng so sánh ngang theo tiêu chí</strong> (không
-          viết dọc từng đối tượng), kèm điểm giống nhau và 3 nguyên nhân sâu xa của sự khác biệt.
-        </p>
+    <div className="space-y-8">
+      <section className="space-y-5 border-b border-[var(--border-ink)] pb-6">
+        <div className="max-w-3xl space-y-2">
+          <p className="font-mono-archival inline-flex items-center gap-1.5 text-xs font-semibold tracking-wider text-[var(--accent-crimson)] uppercase">
+            <Columns3 className="h-3.5 w-3.5" />
+            Phân hệ 4 • Ma trận So sánh Đa chiều
+          </p>
+          <h2 className="font-serif-editorial text-3xl font-semibold tracking-tight text-[var(--text-primary)] sm:text-4xl">
+            8 cặp so sánh kinh điển chương trình GDPT 2018
+          </h2>
+          <p className="text-sm leading-relaxed text-[var(--text-secondary)] sm:text-base">
+            Nguyên tắc chấm điểm HSG: luôn kẻ <strong>bảng so sánh ngang theo tiêu chí</strong> (không
+            viết dọc từng đối tượng), kèm điểm giống nhau và 3 nguyên nhân sâu xa của sự khác biệt.
+          </p>
+        </div>
 
         {/* Pair Selector Pills */}
-        <div className="mt-5 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
           {comparisons.map((pair) => {
             const isSelected = pair.id === active.id;
             return (

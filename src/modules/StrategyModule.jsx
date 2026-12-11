@@ -79,24 +79,23 @@ export default function StrategyModule({ uiuxChecklist, toggleChecklistItem }) {
 
   return (
     <div className="space-y-8">
-      {/* Header Banner */}
-      <section className="archival-card p-6 md:p-8">
-        <div className="flex flex-wrap items-start justify-between gap-4">
-          <div className="max-w-3xl">
-            <span className="crimson-pill inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold tracking-wide uppercase">
-              <ScrollText className="h-3.5 w-3.5" />
-              Phân hệ 1 • Chiến thuật &amp; UI/UX Giấy thi
-            </span>
-            <h2 className="font-serif-editorial mt-3 text-2xl font-bold tracking-tight md:text-3xl">
-              Tư duy hệ thống &amp; Chuẩn hóa bài làm tự luận GDPT 2018
-            </h2>
-            <p className="mt-3 text-sm leading-relaxed text-[var(--text-secondary)] md:text-base">
-              {strategyData.intro}
-            </p>
-          </div>
+      {/* Editorial Header Banner */}
+      <section className="flex flex-col justify-between gap-6 border-b border-[var(--border-ink)] pb-6 lg:flex-row lg:items-end">
+        <div className="max-w-3xl space-y-2">
+          <p className="font-mono-archival inline-flex items-center gap-1.5 text-xs font-semibold tracking-wider text-[var(--accent-crimson)] uppercase">
+            <ScrollText className="h-3.5 w-3.5" />
+            Phân hệ 1 • Chiến thuật &amp; UI/UX Giấy thi
+          </p>
+          <h2 className="font-serif-editorial text-3xl font-semibold tracking-tight text-[var(--text-primary)] sm:text-4xl">
+            Tư duy hệ thống &amp; Chuẩn hóa bài làm tự luận GDPT 2018
+          </h2>
+          <p className="text-sm leading-relaxed text-[var(--text-secondary)] sm:text-base">
+            {strategyData.intro}
+          </p>
+        </div>
 
-          {/* Writing Practice Timer */}
-          <div className="archival-subtle w-full rounded-xl p-4 sm:w-80">
+        {/* Writing Practice Timer */}
+        <div className="archival-card w-full shrink-0 p-4 sm:w-80">
             <div className="flex items-center justify-between">
               <span className="flex items-center gap-1.5 text-xs font-semibold tracking-wide text-[var(--text-secondary)] uppercase">
                 <Clock className="h-3.5 w-3.5 text-[var(--accent-crimson)]" />
@@ -164,7 +163,6 @@ export default function StrategyModule({ uiuxChecklist, toggleChecklistItem }) {
                 <RotateCcw className="h-3.5 w-3.5" />
               </button>
             </div>
-          </div>
         </div>
       </section>
 
