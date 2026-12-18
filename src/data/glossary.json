@@ -4,209 +4,386 @@
     "term": "Hiện thực lịch sử",
     "gradeLabel": "Lớp 10",
     "grade": "10",
-    "definition": "Là tất cả những gì đã thực sự xảy ra trong quá khứ (như một sự thật hiển nhiên, không thể thay đổi hay sửa lại theo ý muốn của bất kỳ ai). Ví dụ: Chiến thắng Điện Biên Phủ diễn ra ngày 7/5/1954 là hiện thực lịch sử duy nhất."
+    "definition": "Là tất cả những gì đã thực sự xảy ra trong quá khứ (như một sự thật hiển nhiên, không thể thay đổi hay sửa lại theo ý muốn của bất kỳ ai). Ví dụ: Chiến thắng Điện Biên Phủ diễn ra ngày 7/5/1954 là hiện thực lịch sử duy nhất.",
+    "plainMeaning": "Những gì đã thật sự xảy ra ngoài đời thực trong quá khứ, không thể sửa lại được.",
+    "examUsage": "Chiến thắng Điện Biên Phủ (7/5/1954) là hiện thực lịch sử khách quan, bất biến.",
+    "aliases": [
+      "hiện thực lịch sử"
+    ]
   },
   {
     "id": "term-2",
     "term": "Nhận thức lịch sử",
     "gradeLabel": "Lớp 10",
     "grade": "10",
-    "definition": "Là cách con người ngày nay tìm hiểu, kể lại và đánh giá về quá khứ đó. Vì mỗi người đứng ở một góc nhìn, có nguồn tư liệu khác nhau nên nhận thức lịch sử mang tính chủ quan (có thể đúng, sai hoặc thay đổi theo thời gian) và không bao giờ tái hiện lại được 100% quá khứ."
+    "definition": "Là cách con người ngày nay tìm hiểu, kể lại và đánh giá về quá khứ đó. Vì mỗi người đứng ở một góc nhìn, có nguồn tư liệu khác nhau nên nhận thức lịch sử mang tính chủ quan (có thể đúng, sai hoặc thay đổi theo thời gian) và không bao giờ tái hiện lại được 100% quá khứ.",
+    "plainMeaning": "Góc nhìn và cách kể lại quá khứ của con người hôm nay, có thể đúng hoặc sai.",
+    "examUsage": "Nhận thức lịch sử mang tính chủ quan nên cần đối chiếu nhiều nguồn tư liệu.",
+    "aliases": [
+      "nhận thức lịch sử"
+    ]
   },
   {
     "id": "term-3",
     "term": "Sử học",
     "gradeLabel": "Lớp 10",
     "grade": "10",
-    "definition": "Là ngành khoa học chuyên đi tìm kiếm, kiểm chứng tư liệu để dựng lại quá khứ sao cho sát với sự thật nhất. Để làm được vậy, người viết sử phải giữ 4 nguyên tắc: khách quan (không thiên vị), trung thực (không bịa đặt), tiến bộ (ủng hộ cái đúng) và toàn diện (nhìn từ nhiều phía)."
+    "definition": "Là ngành khoa học chuyên đi tìm kiếm, kiểm chứng tư liệu để dựng lại quá khứ sao cho sát với sự thật nhất. Để làm được vậy, người viết sử phải giữ 4 nguyên tắc: khách quan (không thiên vị), trung thực (không bịa đặt), tiến bộ (ủng hộ cái đúng) và toàn diện (nhìn từ nhiều phía).",
+    "plainMeaning": "Ngành khoa học đi tìm và kiểm chứng bằng chứng để dựng lại quá khứ trung thực nhất.",
+    "examUsage": "Sử học tuân thủ nguyên tắc khách quan, trung thực, tiến bộ và toàn diện.",
+    "aliases": [
+      "sử học",
+      "ngành sử học"
+    ]
   },
   {
     "id": "term-4",
     "term": "Văn minh",
     "gradeLabel": "Lớp 10",
     "grade": "10",
-    "definition": "Là bước phát triển cao của xã hội loài người khi đã thoát khỏi thời kỳ ăn lông ở lỗ. Dấu hiệu dễ nhận biết nhất của một nền văn minh là có nhà nước quản lý, có chữ viết để ghi chép, có đô thị sầm uất và kỹ thuật sản xuất phát triển."
+    "definition": "Là bước phát triển cao của xã hội loài người khi đã thoát khỏi thời kỳ ăn lông ở lỗ. Dấu hiệu dễ nhận biết nhất của một nền văn minh là có nhà nước quản lý, có chữ viết để ghi chép, có đô thị sầm uất và kỹ thuật sản xuất phát triển.",
+    "plainMeaning": "Trình độ phát triển cao của xã hội khi đã có nhà nước, chữ viết và đô thị.",
+    "examUsage": "Văn minh Đại Việt đạt đỉnh cao khi hội tụ đủ nhà nước, chữ viết và đô thị.",
+    "aliases": [
+      "văn minh",
+      "nền văn minh"
+    ]
   },
   {
     "id": "term-5",
     "term": "Tiếp biến văn hóa",
     "gradeLabel": "Lớp 10",
     "grade": "10",
-    "definition": "Là việc học hỏi cái hay từ văn hóa nước ngoài nhưng không sao chép y nguyên mà chế biến lại cho hợp với thói quen, đời sống của dân tộc mình. Nhờ vậy văn hóa bản địa ngày càng giàu có hơn mà không bị đồng hóa (mất gốc)."
+    "definition": "Là việc học hỏi cái hay từ văn hóa nước ngoài nhưng không sao chép y nguyên mà chế biến lại cho hợp với thói quen, đời sống của dân tộc mình. Nhờ vậy văn hóa bản địa ngày càng giàu có hơn mà không bị đồng hóa (mất gốc).",
+    "plainMeaning": "Học cái hay của nước ngoài rồi \"Việt hóa\" cho hợp với mình chứ không sao chép mù quáng.",
+    "examUsage": "Văn hóa Đại Việt phát triển bền vững nhờ quá trình tiếp biến văn hóa có chọn lọc.",
+    "aliases": [
+      "tiếp biến văn hóa",
+      "tiếp biến"
+    ]
   },
   {
     "id": "term-6",
     "term": "Di sản văn hóa vật thể và phi vật thể",
     "gradeLabel": "Lớp 10",
     "grade": "10",
-    "definition": "Di sản vật thể là những thứ sờ nắm, nhìn thấy trực tiếp bằng mắt (như Hoàng thành Thăng Long, trống đồng, sách cổ). Di sản phi vật thể là những giá trị tinh thần truyền từ đời này sang đời khác qua lời ăn tiếng nói, trí nhớ (như lễ hội, dân ca Quan họ, tín ngưỡng thờ cúng Hùng Vương)."
+    "definition": "Di sản vật thể là những thứ sờ nắm, nhìn thấy trực tiếp bằng mắt (như Hoàng thành Thăng Long, trống đồng, sách cổ). Di sản phi vật thể là những giá trị tinh thần truyền từ đời này sang đời khác qua lời ăn tiếng nói, trí nhớ (như lễ hội, dân ca Quan họ, tín ngưỡng thờ cúng Hùng Vương).",
+    "plainMeaning": "Di sản vật thể là thứ sờ thấy (đền đài); phi vật thể là giá trị tinh thần (lễ hội, dân ca).",
+    "examUsage": "Du lịch góp phần tạo nguồn lực bảo tồn cả di sản vật thể lẫn phi vật thể.",
+    "aliases": [
+      "di sản văn hóa",
+      "di sản vật thể",
+      "di sản phi vật thể",
+      "di sản văn hóa vật thể và phi vật thể"
+    ]
   },
   {
     "id": "term-7",
     "term": "Ngữ hệ",
     "gradeLabel": "Lớp 10",
     "grade": "10",
-    "definition": "Là một \"gia đình\" các ngôn ngữ có chung một gốc tổ tiên, nên cách phát âm, thanh điệu và từ vựng cơ bản rất giống nhau. Việt Nam có 54 dân tộc nhưng ngôn ngữ chỉ gom vào 5 ngữ hệ chính: Nam Á (có tiếng Việt), Nam Đảo, H'mông – Dao, Thái – Ka-đai và Hán – Tạng."
+    "definition": "Là một \"gia đình\" các ngôn ngữ có chung một gốc tổ tiên, nên cách phát âm, thanh điệu và từ vựng cơ bản rất giống nhau. Việt Nam có 54 dân tộc nhưng ngôn ngữ chỉ gom vào 5 ngữ hệ chính: Nam Á (có tiếng Việt), Nam Đảo, H'mông – Dao, Thái – Ka-đai và Hán – Tạng.",
+    "plainMeaning": "Một \"họ hàng\" các ngôn ngữ chung gốc tổ tiên nên từ vựng và thanh điệu giống nhau.",
+    "examUsage": "Các dân tộc Việt Nam giao thoa văn hóa qua 5 ngữ hệ ngôn ngữ chính.",
+    "aliases": [
+      "ngữ hệ"
+    ]
   },
   {
     "id": "term-8",
     "term": "Đại đoàn kết dân tộc",
     "gradeLabel": "Lớp 10",
     "grade": "10",
-    "definition": "Là sự bắt tay, gắn bó bình đẳng giữa mọi tầng lớp nhân dân và 54 dân tộc anh em để tạo thành một khối thống nhất. Khi cả nước chung một lòng thì sức mạnh nhân lên gấp bội, giúp đánh thắng giặc ngoại xâm và vượt qua thiên tai."
+    "definition": "Là sự bắt tay, gắn bó bình đẳng giữa mọi tầng lớp nhân dân và 54 dân tộc anh em để tạo thành một khối thống nhất. Khi cả nước chung một lòng thì sức mạnh nhân lên gấp bội, giúp đánh thắng giặc ngoại xâm và vượt qua thiên tai.",
+    "plainMeaning": "Mọi tầng lớp và 54 dân tộc nắm tay thành một khối thống nhất để nhân sức mạnh.",
+    "examUsage": "Truyền thống đại đoàn kết dân tộc là nhân tố quyết định thắng lợi mọi cuộc kháng chiến.",
+    "aliases": [
+      "đại đoàn kết dân tộc",
+      "đại đoàn kết toàn dân"
+    ]
   },
   {
     "id": "term-9",
     "term": "Cách mạng công nghiệp",
     "gradeLabel": "Lớp 10",
     "grade": "10",
-    "definition": "Là những cú nhảy vọt về máy móc và công nghệ làm thay đổi hoàn toàn cách con người sản xuất và sinh hoạt. Nhân loại đã đi qua 4 lần: Lần 1 dùng máy hơi nước (cơ khí), Lần 2 dùng điện (dây chuyền), Lần 3 dùng máy tính – Internet (tự động) và Lần 4 dùng AI, dữ liệu lớn (thông minh)."
+    "definition": "Là những cú nhảy vọt về máy móc và công nghệ làm thay đổi hoàn toàn cách con người sản xuất và sinh hoạt. Nhân loại đã đi qua 4 lần: Lần 1 dùng máy hơi nước (cơ khí), Lần 2 dùng điện (dây chuyền), Lần 3 dùng máy tính – Internet (tự động) và Lần 4 dùng AI, dữ liệu lớn (thông minh).",
+    "plainMeaning": "Những bước nhảy vọt về máy móc và công nghệ làm thay đổi hoàn toàn cách sản xuất.",
+    "examUsage": "Cách mạng công nghiệp lần thứ tư mở ra kỷ nguyên kinh tế số và trí tuệ nhân tạo.",
+    "aliases": [
+      "cách mạng công nghiệp",
+      "cách mạng công nghiệp lần thứ tư",
+      "cmcn"
+    ]
   },
   {
     "id": "term-10",
     "term": "Cách mạng tư sản",
     "gradeLabel": "Lớp 11",
     "grade": "11",
-    "definition": "Là cuộc lật đổ chế độ vua chúa phong kiến (hoặc ách cai trị thực dân) do tầng lớp chủ xưởng, thương nhân giàu có (giai cấp tư sản) dẫn đầu. Mục tiêu là xóa bỏ luật lệ cũ kìm hãm làm ăn để lập nhà nước mới bảo vệ quyền tự do kinh doanh và phát triển kinh tế tư bản."
+    "definition": "Là cuộc lật đổ chế độ vua chúa phong kiến (hoặc ách cai trị thực dân) do tầng lớp chủ xưởng, thương nhân giàu có (giai cấp tư sản) dẫn đầu. Mục tiêu là xóa bỏ luật lệ cũ kìm hãm làm ăn để lập nhà nước mới bảo vệ quyền tự do kinh doanh và phát triển kinh tế tư bản.",
+    "plainMeaning": "Cuộc cách mạng do giới chủ giàu có dẫn đầu để lật vua chúa, mở đường làm ăn tự do.",
+    "examUsage": "Cách mạng tư sản Pháp 1789 đã giải quyết triệt để nhiệm vụ dân tộc và dân chủ.",
+    "aliases": [
+      "cách mạng tư sản"
+    ]
   },
   {
     "id": "term-11",
     "term": "Quý tộc mới",
     "gradeLabel": "Lớp 11",
     "grade": "11",
-    "definition": "Là những ông chủ đất phong kiến ở Anh (thế kỷ XVI–XVII) nhưng không sống bằng cách thu tô kiểu cũ nữa, mà chuyển sang thuê nhân công, nuôi cừu lấy lông bán cho nhà máy dệt. Vì cùng chung quyền lợi làm giàu nên họ bắt tay với giai cấp tư sản để lật đổ nhà vua."
+    "definition": "Là những ông chủ đất phong kiến ở Anh (thế kỷ XVI–XVII) nhưng không sống bằng cách thu tô kiểu cũ nữa, mà chuyển sang thuê nhân công, nuôi cừu lấy lông bán cho nhà máy dệt. Vì cùng chung quyền lợi làm giàu nên họ bắt tay với giai cấp tư sản để lật đổ nhà vua.",
+    "plainMeaning": "Địa chủ phong kiến ở Anh chuyển sang kinh doanh kiểu tư bản nên bắt tay với tư sản.",
+    "examUsage": "Liên minh tư sản và quý tộc mới khiến Cách mạng tư sản Anh mang tính thỏa hiệp.",
+    "aliases": [
+      "quý tộc mới"
+    ]
   },
   {
     "id": "term-12",
     "term": "Triết học Ánh sáng",
     "gradeLabel": "Lớp 11",
     "grade": "11",
-    "definition": "Là phong trào của các nhà tư tưởng tiến bộ ở châu Âu thế kỷ XVIII (nổi tiếng nhất ở Pháp với Mông-tes-ki-ơ, Vôn-te, Rút-xô) dùng sách báo để vạch trần sự thối nát của vua chúa và nhà thờ. Họ vẽ ra mô hình nhà nước mới nơi mọi người bình đẳng trước pháp luật, mở đường tư tưởng cho Cách mạng Pháp 1789."
+    "definition": "Là phong trào của các nhà tư tưởng tiến bộ ở châu Âu thế kỷ XVIII (nổi tiếng nhất ở Pháp với Mông-tes-ki-ơ, Vôn-te, Rút-xô) dùng sách báo để vạch trần sự thối nát của vua chúa và nhà thờ. Họ vẽ ra mô hình nhà nước mới nơi mọi người bình đẳng trước pháp luật, mở đường tư tưởng cho Cách mạng Pháp 1789.",
+    "plainMeaning": "Trào lưu dùng sách báo tiến bộ vạch trần vua chúa, dọn đường tư tưởng cho dân nổi dậy.",
+    "examUsage": "Triết học Ánh sáng đã vũ trang tư tưởng trực tiếp cho Cách mạng tư sản Pháp 1789.",
+    "aliases": [
+      "triết học ánh sáng"
+    ]
   },
   {
     "id": "term-13",
     "term": "Chủ nghĩa tư bản độc quyền nhà nước",
     "gradeLabel": "Lớp 11",
     "grade": "11",
-    "definition": "Là giai đoạn phát triển hiện đại của chủ nghĩa tư bản (từ sau năm 1945), khi các tập đoàn kinh tế khổng lồ bắt tay chặt chẽ với bộ máy nhà nước. Nhà nước dùng thuế, lãi suất và chính sách phúc lợi để điều tiết nền kinh tế, giúp hệ thống tư bản tự sửa lỗi và né khủng hoảng."
+    "definition": "Là giai đoạn phát triển hiện đại của chủ nghĩa tư bản (từ sau năm 1945), khi các tập đoàn kinh tế khổng lồ bắt tay chặt chẽ với bộ máy nhà nước. Nhà nước dùng thuế, lãi suất và chính sách phúc lợi để điều tiết nền kinh tế, giúp hệ thống tư bản tự sửa lỗi và né khủng hoảng.",
+    "plainMeaning": "Nhà nước bắt tay với tập đoàn lớn để tự điều chỉnh, cứu nguy cho chủ nghĩa tư bản.",
+    "examUsage": "CNTB độc quyền nhà nước giúp phương Tây tự điều chỉnh để thích nghi nhưng không xóa được mâu thuẫn.",
+    "aliases": [
+      "chủ nghĩa tư bản độc quyền nhà nước",
+      "cntb độc quyền nhà nước"
+    ]
   },
   {
     "id": "term-14",
     "term": "Chủ nghĩa xã hội mang đặc sắc dân tộc",
     "gradeLabel": "Lớp 11",
     "grade": "11",
-    "definition": "Là cách làm chủ nghĩa xã hội không rập khuôn máy móc theo Liên Xô cũ, mà giữ vững sự lãnh đạo của Đảng Cộng sản kết hợp với mở cửa kinh tế thị trường (cho phép tư nhân, nước ngoài làm ăn) để làm giàu cho đất nước — tiêu biểu là Trung Quốc (Cải cách 1978) và Việt Nam (Đổi mới 1986)."
+    "definition": "Là cách làm chủ nghĩa xã hội không rập khuôn máy móc theo Liên Xô cũ, mà giữ vững sự lãnh đạo của Đảng Cộng sản kết hợp với mở cửa kinh tế thị trường (cho phép tư nhân, nước ngoài làm ăn) để làm giàu cho đất nước — tiêu biểu là Trung Quốc (Cải cách 1978) và Việt Nam (Đổi mới 1986).",
+    "plainMeaning": "Giữ vững định hướng XHCN nhưng linh hoạt mở cửa kinh tế thị trường hợp với nước mình.",
+    "examUsage": "Việt Nam và Trung Quốc xây dựng chủ nghĩa xã hội mang đặc sắc dân tộc phù hợp thực tiễn.",
+    "aliases": [
+      "chủ nghĩa xã hội mang đặc sắc dân tộc",
+      "đặc sắc trung quốc",
+      "định hướng xã hội chủ nghĩa"
+    ]
   },
   {
     "id": "term-15",
     "term": "Chính sách \"chia để trị\"",
     "gradeLabel": "Lớp 11",
     "grade": "11",
-    "definition": "Là chiêu bài cai trị quen thuộc của thực dân phương Tây: cố tình xé nhỏ đất nước thuộc địa thành nhiều vùng với luật lệ khác nhau, hoặc bơm kích mâu thuẫn giữa các dân tộc, tôn giáo. Mục đích là để người dân bản xứ mải nghi kỵ nhau, không thể bắt tay đoàn kết chống lại kẻ xâm lược."
+    "definition": "Là chiêu bài cai trị quen thuộc của thực dân phương Tây: cố tình xé nhỏ đất nước thuộc địa thành nhiều vùng với luật lệ khác nhau, hoặc bơm kích mâu thuẫn giữa các dân tộc, tôn giáo. Mục đích là để người dân bản xứ mải nghi kỵ nhau, không thể bắt tay đoàn kết chống lại kẻ xâm lược.",
+    "plainMeaning": "Chiêu xé nhỏ thuộc địa và kích mâu thuẫn nội bộ để dân bản xứ không đoàn kết được.",
+    "examUsage": "Chính sách \"chia để trị\" của thực dân phương Tây kìm hãm phong trào giải phóng Đông Nam Á.",
+    "aliases": [
+      "chia để trị",
+      "chính sách chia để trị"
+    ]
   },
   {
     "id": "term-16",
     "term": "Ngoại giao \"nước đệm\"",
     "gradeLabel": "Lớp 11",
     "grade": "11",
-    "definition": "Là chiến thuật đối ngoại cực kỳ khôn khéo của Vương quốc Xiêm (Thái Lan) dưới thời vua Rama IV và Rama V: tận dụng vị trí nằm kẹp giữa hai đế quốc Anh (ở Miến Điện, Mã Lai) và Pháp (ở Đông Dương) để đứng làm vùng đệm trung lập, chấp nhận nhượng một phần đất vùng ven để giữ trọn vẹn nền độc lập quốc gia."
+    "definition": "Là chiến thuật đối ngoại cực kỳ khôn khéo của Vương quốc Xiêm (Thái Lan) dưới thời vua Rama IV và Rama V: tận dụng vị trí nằm kẹp giữa hai đế quốc Anh (ở Miến Điện, Mã Lai) và Pháp (ở Đông Dương) để đứng làm vùng đệm trung lập, chấp nhận nhượng một phần đất vùng ven để giữ trọn vẹn nền độc lập quốc gia.",
+    "plainMeaning": "Khéo léo đứng giữa hai ông lớn Anh – Pháp, nhượng vùng ven để giữ trọn độc lập.",
+    "examUsage": "Nhờ ngoại giao \"nước đệm\", Vương quốc Xiêm giữ được nền độc lập tương đối thế kỷ XIX.",
+    "aliases": [
+      "nước đệm",
+      "ngoại giao nước đệm"
+    ]
   },
   {
     "id": "term-17",
     "term": "Chiến tranh bảo vệ Tổ quốc",
     "gradeLabel": "Lớp 11",
     "grade": "11",
-    "definition": "Là cuộc chiến đấu chính nghĩa của một quốc gia đang có độc lập, do nhà nước trực tiếp đứng ra tổ chức quân dân đánh đuổi giặc ngoại xâm tràn sang (như nhà Lý chống Tống, nhà Trần chống Mông – Nguyên, Quang Trung đại phá quân Thanh)."
+    "definition": "Là cuộc chiến đấu chính nghĩa của một quốc gia đang có độc lập, do nhà nước trực tiếp đứng ra tổ chức quân dân đánh đuổi giặc ngoại xâm tràn sang (như nhà Lý chống Tống, nhà Trần chống Mông – Nguyên, Quang Trung đại phá quân Thanh).",
+    "plainMeaning": "Cuộc chiến đánh đuổi giặc ngoại xâm khi nước ta đang có chính quyền độc lập tự chủ.",
+    "examUsage": "Cuộc kháng chiến chống Mông – Nguyên mang tính chất chiến tranh bảo vệ Tổ quốc.",
+    "aliases": [
+      "chiến tranh bảo vệ tổ quốc"
+    ]
   },
   {
     "id": "term-18",
     "term": "Chiến tranh giải phóng dân tộc",
     "gradeLabel": "Lớp 11",
     "grade": "11",
-    "definition": "Là cuộc vùng lên đấu tranh vũ trang khi đất nước đã mất độc lập và đang nằm dưới ách đô hộ của ngoại bang (như Khởi nghĩa Lam Sơn chống quân Minh hay Cách mạng tháng Tám, kháng chiến chống Pháp – Mỹ) nhằm giành lại chủ quyền cho dân tộc."
+    "definition": "Là cuộc vùng lên đấu tranh vũ trang khi đất nước đã mất độc lập và đang nằm dưới ách đô hộ của ngoại bang (như Khởi nghĩa Lam Sơn chống quân Minh hay Cách mạng tháng Tám, kháng chiến chống Pháp – Mỹ) nhằm giành lại chủ quyền cho dân tộc.",
+    "plainMeaning": "Cuộc vùng lên đánh đuổi ngoại bang để giành lại chủ quyền khi đất nước đã mất độc lập.",
+    "examUsage": "Khởi nghĩa Lam Sơn là cuộc chiến tranh giải phóng dân tộc điển hình đầu thế kỷ XV.",
+    "aliases": [
+      "chiến tranh giải phóng dân tộc"
+    ]
   },
   {
     "id": "term-19",
     "term": "Tiên phát chế nhân",
     "gradeLabel": "Lớp 11",
     "grade": "11",
-    "definition": "Hiểu đơn giản là \"ra tay đánh phủ đầu trước khi giặc kịp đánh mình\". Năm 1075, biết nhà Tống đang gom quân và lương thảo sát biên giới chuẩn bị sang xâm lược, Lý Thường Kiệt chủ động đưa quân đánh thẳng vào Ung Châu, Khâm Châu, Liêm Châu để phá kho tàng của địch rồi rút về phòng thủ."
+    "definition": "Hiểu đơn giản là \"ra tay đánh phủ đầu trước khi giặc kịp đánh mình\". Năm 1075, biết nhà Tống đang gom quân và lương thảo sát biên giới chuẩn bị sang xâm lược, Lý Thường Kiệt chủ động đưa quân đánh thẳng vào Ung Châu, Khâm Châu, Liêm Châu để phá kho tàng của địch rồi rút về phòng thủ.",
+    "plainMeaning": "Chủ động ra tay đánh phủ đầu kho tàng địch trước khi chúng kịp kéo quân sang đánh mình.",
+    "examUsage": "Lý Thường Kiệt vận dụng nghệ thuật \"tiên phát chế nhân\" đánh sang Ung, Khâm, Liêm Châu.",
+    "aliases": [
+      "tiên phát chế nhân"
+    ]
   },
   {
     "id": "term-20",
     "term": "Vây thành diệt viện",
     "gradeLabel": "Lớp 11",
     "grade": "11",
-    "definition": "Là chiến thuật \"khóa chặt quân địch trong thành, đồng thời đón lõng tiêu diệt sạch quân tiếp viện từ bên ngoài kéo sang\". Trong Khởi nghĩa Lam Sơn, Lê Lợi – Nguyễn Trãi vây chặt quân Minh ở thành Đông Quan rồi phục kích diệt gọn đạo viện binh Liễu Thăng ở Chi Lăng, khiến địch hết đường cứu buộc phải xin hàng."
+    "definition": "Là chiến thuật \"khóa chặt quân địch trong thành, đồng thời đón lõng tiêu diệt sạch quân tiếp viện từ bên ngoài kéo sang\". Trong Khởi nghĩa Lam Sơn, Lê Lợi – Nguyễn Trãi vây chặt quân Minh ở thành Đông Quan rồi phục kích diệt gọn đạo viện binh Liễu Thăng ở Chi Lăng, khiến địch hết đường cứu buộc phải xin hàng.",
+    "plainMeaning": "Khóa chặt quân địch trong thành rồi đón lõng tiêu diệt sạch quân tiếp viện từ ngoài vào.",
+    "examUsage": "Nghĩa quân Lam Sơn áp dụng chiến thuật \"vây thành diệt viện\" tại Chi Lăng – Xương Giang.",
+    "aliases": [
+      "vây thành diệt viện"
+    ]
   },
   {
     "id": "term-21",
     "term": "Quân chủ chuyên chế tập quyền",
     "gradeLabel": "Lớp 11",
     "grade": "11",
-    "definition": "Là mô hình nhà nước phong kiến mà mọi quyền lực tối cao (từ đặt luật, thu thuế, xử án đến chỉ huy quân đội) đều gom hết về một tay nhà vua ở kinh đô, không chia sẻ cho quý tộc hay địa phương (đạt đỉnh cao ở Việt Nam dưới thời Lê Thánh Tông và Minh Mạng)."
+    "definition": "Là mô hình nhà nước phong kiến mà mọi quyền lực tối cao (từ đặt luật, thu thuế, xử án đến chỉ huy quân đội) đều gom hết về một tay nhà vua ở kinh đô, không chia sẻ cho quý tộc hay địa phương (đạt đỉnh cao ở Việt Nam dưới thời Lê Thánh Tông và Minh Mạng).",
+    "plainMeaning": "Mô hình nhà nước mà mọi quyền lực tối cao đều gom hết về một tay nhà vua.",
+    "examUsage": "Cải cách của Lê Thánh Tông đưa chế độ quân chủ chuyên chế tập quyền đạt đỉnh cao.",
+    "aliases": [
+      "quân chủ chuyên chế tập quyền",
+      "trung ương tập quyền"
+    ]
   },
   {
     "id": "term-22",
     "term": "Quy chế \"Hồi tỵ\"",
     "gradeLabel": "Lớp 11",
     "grade": "11",
-    "definition": "Là luật chống tham nhũng và bè phái rất nghiêm dưới triều vua Minh Mạng: cấm tuyệt đối quan lại làm việc tại quê hương mình, quê vợ, hoặc làm chung một cơ quan với người thân họ hàng để tránh tình trạng bao che, ăn hối lộ."
+    "definition": "Là luật chống tham nhũng và bè phái rất nghiêm dưới triều vua Minh Mạng: cấm tuyệt đối quan lại làm việc tại quê hương mình, quê vợ, hoặc làm chung một cơ quan với người thân họ hàng để tránh tình trạng bao che, ăn hối lộ.",
+    "plainMeaning": "Luật cấm quan lại làm việc ở quê mình hoặc chung cơ quan với người thân để chống tham nhũng.",
+    "examUsage": "Quy chế \"Hồi tỵ\" thời Minh Mạng là bài học quý về kiểm soát quyền lực và chống cục bộ.",
+    "aliases": [
+      "hồi tỵ",
+      "quy chế hồi tỵ"
+    ]
   },
   {
     "id": "term-23",
     "term": "Chủ quyền và Quyền chủ quyền",
     "gradeLabel": "Lớp 11",
     "grade": "11",
-    "definition": "Theo Công ước Luật Biển UNCLOS 1982: \"Chủ quyền\" là quyền làm chủ tuyệt đối như trên đất liền (áp dụng cho vùng nước ven bờ và lãnh hải rộng 12 hải lý). Còn \"Quyền chủ quyền\" áp dụng cho vùng đặc quyền kinh tế rộng 200 hải lý và thềm lục địa — ở đây ta độc quyền khai thác cá, dầu khí nhưng vẫn cho tàu thuyền nước ngoài đi lại bình thường."
+    "definition": "Theo Công ước Luật Biển UNCLOS 1982: \"Chủ quyền\" là quyền làm chủ tuyệt đối như trên đất liền (áp dụng cho vùng nước ven bờ và lãnh hải rộng 12 hải lý). Còn \"Quyền chủ quyền\" áp dụng cho vùng đặc quyền kinh tế rộng 200 hải lý và thềm lục địa — ở đây ta độc quyền khai thác cá, dầu khí nhưng vẫn cho tàu thuyền nước ngoài đi lại bình thường.",
+    "plainMeaning": "Chủ quyền là quyền tuyệt đối trong 12 hải lý; Quyền chủ quyền là độc quyền khai thác vùng 200 hải lý.",
+    "examUsage": "UNCLOS 1982 phân định rõ chủ quyền tại lãnh hải và quyền chủ quyền tại vùng EEZ.",
+    "aliases": [
+      "chủ quyền",
+      "quyền chủ quyền",
+      "chủ quyền và quyền chủ quyền"
+    ]
   },
   {
     "id": "term-24",
     "term": "Trật tự hai cực I-an-ta",
     "gradeLabel": "Lớp 12",
     "grade": "12",
-    "definition": "Là cục diện thế giới sau Thế chiến thứ hai (được phân chia tại Hội nghị I-an-ta tháng 2/1945 và tồn tại đến năm 1991). Lúc này thế giới chia làm hai phe đối đầu rõ rệt: phe Tư bản chủ nghĩa do Mỹ đứng đầu và phe Xã hội chủ nghĩa do Liên Xô đứng đầu."
+    "definition": "Là cục diện thế giới sau Thế chiến thứ hai (được phân chia tại Hội nghị I-an-ta tháng 2/1945 và tồn tại đến năm 1991). Lúc này thế giới chia làm hai phe đối đầu rõ rệt: phe Tư bản chủ nghĩa do Mỹ đứng đầu và phe Xã hội chủ nghĩa do Liên Xô đứng đầu.",
+    "plainMeaning": "Cục diện thế giới 1945–1991 chia làm hai phe đối đầu: Mỹ (Tư bản) và Liên Xô (XHCN).",
+    "examUsage": "Hội nghị I-an-ta (2/1945) đặt nền móng cho Trật tự hai cực I-an-ta chi phối thế giới.",
+    "aliases": [
+      "trật tự hai cực i-an-ta",
+      "trật tự i-an-ta",
+      "hai cực i-an-ta"
+    ]
   },
   {
     "id": "term-25",
     "term": "Chiến tranh lạnh",
     "gradeLabel": "Lớp 12",
     "grade": "12",
-    "definition": "Là cuộc đối đầu căng thẳng toàn diện giữa Mỹ và Liên Xô (1947–1989) nhưng hai bên không bao giờ bắn súng trực tiếp vào nhau (vì sợ chiến tranh hạt nhân hủy diệt cả hai). Thay vào đó, họ chạy đua vũ khí, lập khối quân sự và gián tiếp đối đầu qua các cuộc chiến tại nước thứ ba (như Triều Tiên, Việt Nam)."
+    "definition": "Là cuộc đối đầu căng thẳng toàn diện giữa Mỹ và Liên Xô (1947–1989) nhưng hai bên không bao giờ bắn súng trực tiếp vào nhau (vì sợ chiến tranh hạt nhân hủy diệt cả hai). Thay vào đó, họ chạy đua vũ khí, lập khối quân sự và gián tiếp đối đầu qua các cuộc chiến tại nước thứ ba (như Triều Tiên, Việt Nam).",
+    "plainMeaning": "Mỹ và Liên Xô đối đầu căng thẳng toàn diện suốt 4 thập kỷ nhưng không bắn súng trực tiếp.",
+    "examUsage": "Chiến tranh lạnh đẩy thế giới vào chạy đua vũ trang và các cuộc chiến tranh ủy nhiệm.",
+    "aliases": [
+      "chiến tranh lạnh"
+    ]
   },
   {
     "id": "term-26",
     "term": "Xu thế đa cực",
     "gradeLabel": "Lớp 12",
     "grade": "12",
-    "definition": "Là bức tranh thế giới sau khi Liên Xô tan rã (1991): quyền lực toàn cầu không còn nằm gọn trong tay một hay hai siêu cường nữa, mà chia đều cho nhiều trung tâm lớn cùng cạnh tranh và hợp tác với nhau (như Mỹ, Trung Quốc, Nga, Liên minh châu Âu EU, Ấn Độ, Nhật Bản)."
+    "definition": "Là bức tranh thế giới sau khi Liên Xô tan rã (1991): quyền lực toàn cầu không còn nằm gọn trong tay một hay hai siêu cường nữa, mà chia đều cho nhiều trung tâm lớn cùng cạnh tranh và hợp tác với nhau (như Mỹ, Trung Quốc, Nga, Liên minh châu Âu EU, Ấn Độ, Nhật Bản).",
+    "plainMeaning": "Sau 1991, quyền lực thế giới chia đều cho nhiều trung tâm lớn (Mỹ, Trung Quốc, EU, Nga...) cạnh tranh.",
+    "examUsage": "Xu thế đa cực mở ra cơ hội đa phương hóa nhưng cũng đặt ra thách thức cạnh tranh chiến lược.",
+    "aliases": [
+      "xu thế đa cực",
+      "trật tự thế giới đa cực",
+      "đa cực"
+    ]
   },
   {
     "id": "term-27",
     "term": "Phương cách ASEAN (ASEAN Way)",
     "gradeLabel": "Lớp 12",
     "grade": "12",
-    "definition": "Là bộ quy tắc ứng xử giúp 11 nước Đông Nam Á khác biệt về chính trị, tôn giáo vẫn ngồi chung một bàn được: tôn trọng chủ quyền nhau, không chĩa mũi vào chuyện nội bộ của nhau, có tranh chấp thì nói chuyện hòa bình và mọi quyết định chung phải được 100% thành viên gật đầu (đồng thuận)."
+    "definition": "Là bộ quy tắc ứng xử giúp 11 nước Đông Nam Á khác biệt về chính trị, tôn giáo vẫn ngồi chung một bàn được: tôn trọng chủ quyền nhau, không chĩa mũi vào chuyện nội bộ của nhau, có tranh chấp thì nói chuyện hòa bình và mọi quyết định chung phải được 100% thành viên gật đầu (đồng thuận).",
+    "plainMeaning": "Nguyên tắc ứng xử của ASEAN: đồng thuận 100%, không can thiệp nội bộ, giải quyết hòa bình.",
+    "examUsage": "Phương cách ASEAN giúp khối duy trì đoàn kết và giữ vai trò trung tâm khu vực.",
+    "aliases": [
+      "phương cách asean",
+      "asean way"
+    ]
   },
   {
     "id": "term-28",
     "term": "Thời cơ cách mạng",
     "gradeLabel": "Lớp 12",
     "grade": "12",
-    "definition": "Là \"khung giờ vàng\" cực ngắn khi điều kiện bên ngoài thuận lợi bất ngờ (kẻ thù suy yếu hoặc đầu hàng) gặp đúng lúc bên trong đã chuẩn bị sẵn lực lượng và đường lối. Tháng 8/1945, khi Nhật đầu hàng nhưng quân Đồng minh chưa kịp vào Việt Nam chính là thời cơ ngàn năm có một giúp ta giành chính quyền ít đổ máu nhất."
+    "definition": "Là \"khung giờ vàng\" cực ngắn khi điều kiện bên ngoài thuận lợi bất ngờ (kẻ thù suy yếu hoặc đầu hàng) gặp đúng lúc bên trong đã chuẩn bị sẵn lực lượng và đường lối. Tháng 8/1945, khi Nhật đầu hàng nhưng quân Đồng minh chưa kịp vào Việt Nam chính là thời cơ ngàn năm có một giúp ta giành chính quyền ít đổ máu nhất.",
+    "plainMeaning": "\"Khung giờ vàng\" cực ngắn khi kẻ thù suy yếu bất ngờ đúng lúc ta đã sẵn sàng khởi nghĩa.",
+    "examUsage": "Tháng 8/1945, Đảng và Hồ Chí Minh đã chớp đúng thời cơ cách mạng ngàn năm có một.",
+    "aliases": [
+      "thời cơ cách mạng",
+      "thời cơ"
+    ]
   },
   {
     "id": "term-29",
     "term": "Chủ nghĩa thực dân kiểu mới",
     "gradeLabel": "Lớp 12",
     "grade": "12",
-    "definition": "Là cách thống trị tinh vi của đế quốc Mỹ ở miền Nam Việt Nam (1954–1975): thay vì cử Toàn quyền sang cai trị trực tiếp như Pháp ngày trước, Mỹ dựng lên một chính quyền người Việt thân Mỹ (chính quyền Sài Gòn), rồi dùng tiền viện trợ, vũ khí và cố vấn quân sự để giật dây từ phía sau."
+    "definition": "Là cách thống trị tinh vi của đế quốc Mỹ ở miền Nam Việt Nam (1954–1975): thay vì cử Toàn quyền sang cai trị trực tiếp như Pháp ngày trước, Mỹ dựng lên một chính quyền người Việt thân Mỹ (chính quyền Sài Gòn), rồi dùng tiền viện trợ, vũ khí và cố vấn quân sự để giật dây từ phía sau.",
+    "plainMeaning": "Mỹ không cai trị trực tiếp mà dựng chính quyền tay sai rồi giật dây bằng tiền, vũ khí, cố vấn.",
+    "examUsage": "Đại thắng mùa Xuân 1975 đã đánh bại hoàn toàn chủ nghĩa thực dân kiểu mới của Mỹ.",
+    "aliases": [
+      "chủ nghĩa thực dân kiểu mới",
+      "thực dân mới"
+    ]
   },
   {
     "id": "term-30",
     "term": "Đa phương hóa, đa dạng hóa",
     "gradeLabel": "Lớp 12",
     "grade": "12",
-    "definition": "Là đường lối ngoại giao \"làm bạn với tất cả mọi nước\" của Việt Nam thời kỳ Đổi mới: mở rộng quan hệ hợp tác bình đẳng trên nhiều lĩnh vực (kinh tế, văn hóa, an ninh) với mọi quốc gia và tổ chức quốc tế, tuyệt đối không dồn hết trứng vào một giỏ hay lệ thuộc vào một nước lớn duy nhất."
+    "definition": "Là đường lối ngoại giao \"làm bạn với tất cả mọi nước\" của Việt Nam thời kỳ Đổi mới: mở rộng quan hệ hợp tác bình đẳng trên nhiều lĩnh vực (kinh tế, văn hóa, an ninh) với mọi quốc gia và tổ chức quốc tế, tuyệt đối không dồn hết trứng vào một giỏ hay lệ thuộc vào một nước lớn duy nhất.",
+    "plainMeaning": "Ngoại giao làm bạn với mọi nước trên nhiều lĩnh vực, không lệ thuộc vào một đối tác duy nhất.",
+    "examUsage": "Đường lối đa phương hóa, đa dạng hóa giúp Việt Nam thiết lập 16 Đối tác Chiến lược Toàn diện.",
+    "aliases": [
+      "đa phương hóa, đa dạng hóa",
+      "đa phương hóa",
+      "đa dạng hóa"
+    ]
   }
 ]

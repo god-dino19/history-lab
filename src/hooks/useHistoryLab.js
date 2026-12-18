@@ -4,9 +4,12 @@ const STORAGE_KEYS = {
   theme: 'history_lab_theme',
   level: 'history_lab_level',
   completedLessons: 'history_lab_completed_lessons',
+  lessonMastery: 'history_lab_lesson_mastery',
   glossaryStatus: 'history_lab_glossary_status',
   uiuxChecklist: 'history_lab_uiux_checklist',
   examDrafts: 'history_lab_exam_drafts',
+  examScope: 'history_lab_exam_scope',
+  lessonViewMode: 'history_lab_lesson_view_mode',
 };
 
 export const EXAM_LEVELS = [
@@ -33,6 +36,10 @@ export const EXAM_LEVELS = [
   },
 ];
 
+export const VALID_SCOPES = ['11', '12', '10', 'ALL'];
+export const VALID_VIEW_MODES = ['study', 'cheatsheet', 'recall'];
+export const VALID_MASTERY = ['unseen', 'shaky', 'mastered'];
+
 export function levelRank(levelId) {
   const found = EXAM_LEVELS.find((l) => l.id === levelId);
   return found ? found.rank : 1;
@@ -47,6 +54,20 @@ function readJson(key, fallback) {
   }
 }
 
+function buildInitialMastery() {
+  const savedMastery = readJson(STORAGE_KEYS.lessonMastery, {});
+  const savedCompleted = readJson(STORAGE_KEYS.completedLessons, []);
+  const merged = { ...(typeof savedMastery === 'object' && savedMastery ? savedMastery : {}) };
+  if (Array.isArray(savedCompleted)) {
+    for (const id of savedCompleted) {
+      if (!merged[id] || merged[id] === 'unseen') {
+        merged[id] = 'mastered';
+      }
+    }
+  }
+  return merged;
+}
+
 export function useHistoryLab() {
   const [darkMode, setDarkMode] = useState(() => {
     try {
@@ -59,15 +80,38 @@ export function useHistoryLab() {
   const [level, setLevel] = useState(() => {
     try {
       const saved = window.localStorage.getItem(STORAGE_KEYS.level);
-      return EXAM_LEVELS.some((l) => l.id === saved) ? saved : 'CAP_TINH';
+      return EXAM_LEVELS.some((l) => l.id === saved) ? saved : 'CAP_TRUONG';
     } catch {
-      return 'CAP_TINH';
+      return 'CAP_TRUONG';
     }
   });
 
-  const [completedLessons, setCompletedLessons] = useState(() =>
-    readJson(STORAGE_KEYS.completedLessons, []),
-  );
+  const [lessonMastery, setLessonMastery] = useState(() => buildInitialMastery());
+
+  const [completedLessons, setCompletedLessons] = useState(() => {
+    const mastery = buildInitialMastery();
+    return Object.entries(mastery)
+      .filter(([, st]) => st === 'mastered')
+      .map(([id]) => id);
+  });
+
+  const [examScope, setExamScope] = useState(() => {
+    try {
+      const saved = window.localStorage.getItem(STORAGE_KEYS.examScope);
+      return VALID_SCOPES.includes(saved) ? saved : '11';
+    } catch {
+      return '11';
+    }
+  });
+
+  const [lessonViewMode, setLessonViewMode] = useState(() => {
+    try {
+      const saved = window.localStorage.getItem(STORAGE_KEYS.lessonViewMode);
+      return VALID_VIEW_MODES.includes(saved) ? saved : 'study';
+    } catch {
+      return 'study';
+    }
+  });
 
   const [glossaryStatus, setGlossaryStatus] = useState(() =>
     readJson(STORAGE_KEYS.glossaryStatus, {}),
@@ -105,11 +149,35 @@ export function useHistoryLab() {
 
   useEffect(() => {
     try {
+      window.localStorage.setItem(STORAGE_KEYS.lessonMastery, JSON.stringify(lessonMastery));
+    } catch {
+      // ignore
+    }
+  }, [lessonMastery]);
+
+  useEffect(() => {
+    try {
       window.localStorage.setItem(STORAGE_KEYS.completedLessons, JSON.stringify(completedLessons));
     } catch {
       // ignore
     }
   }, [completedLessons]);
+
+  useEffect(() => {
+    try {
+      window.localStorage.setItem(STORAGE_KEYS.examScope, examScope);
+    } catch {
+      // ignore
+    }
+  }, [examScope]);
+
+  useEffect(() => {
+    try {
+      window.localStorage.setItem(STORAGE_KEYS.lessonViewMode, lessonViewMode);
+    } catch {
+      // ignore
+    }
+  }, [lessonViewMode]);
 
   useEffect(() => {
     try {
@@ -135,10 +203,21 @@ export function useHistoryLab() {
     }
   }, [examDrafts]);
 
+  const setLessonMasteryStatus = (lessonId, status) => {
+    const nextStatus = VALID_MASTERY.includes(status) ? status : 'unseen';
+    setLessonMastery((prev) => {
+      const next = { ...prev, [lessonId]: nextStatus };
+      const masteredList = Object.entries(next)
+        .filter(([, st]) => st === 'mastered')
+        .map(([id]) => id);
+      setCompletedLessons(masteredList);
+      return next;
+    });
+  };
+
   const toggleLessonComplete = (lessonId) => {
-    setCompletedLessons((prev) =>
-      prev.includes(lessonId) ? prev.filter((id) => id !== lessonId) : [...prev, lessonId],
-    );
+    const current = lessonMastery[lessonId] || 'unseen';
+    setLessonMasteryStatus(lessonId, current === 'mastered' ? 'unseen' : 'mastered');
   };
 
   const setTermStatus = (termId, status) => {
@@ -161,9 +240,12 @@ export function useHistoryLab() {
 
   const exportData = () => {
     const payload = {
-      version: 1,
+      version: 2,
       exportedAt: new Date().toISOString(),
       level,
+      examScope,
+      lessonViewMode,
+      lessonMastery,
       completedLessons,
       glossaryStatus,
       uiuxChecklist,
@@ -182,10 +264,44 @@ export function useHistoryLab() {
   const importData = (jsonText) => {
     const data = JSON.parse(jsonText);
     if (data.level && EXAM_LEVELS.some((l) => l.id === data.level)) setLevel(data.level);
-    if (Array.isArray(data.completedLessons)) setCompletedLessons(data.completedLessons);
-    if (data.glossaryStatus && typeof data.glossaryStatus === 'object') setGlossaryStatus(data.glossaryStatus);
-    if (data.uiuxChecklist && typeof data.uiuxChecklist === 'object') setUiuxChecklist(data.uiuxChecklist);
-    if (data.examDrafts && typeof data.examDrafts === 'object') setExamDrafts(data.examDrafts);
+    if (data.examScope && VALID_SCOPES.includes(data.examScope)) setExamScope(data.examScope);
+    if (data.lessonViewMode && VALID_VIEW_MODES.includes(data.lessonViewMode)) {
+      setLessonViewMode(data.lessonViewMode);
+    }
+
+    if (data.lessonMastery && typeof data.lessonMastery === 'object') {
+      const nextMastery = { ...data.lessonMastery };
+      if (Array.isArray(data.completedLessons)) {
+        for (const id of data.completedLessons) {
+          if (!nextMastery[id] || nextMastery[id] === 'unseen') {
+            nextMastery[id] = 'mastered';
+          }
+        }
+      }
+      setLessonMastery(nextMastery);
+      setCompletedLessons(
+        Object.entries(nextMastery)
+          .filter(([, st]) => st === 'mastered')
+          .map(([id]) => id),
+      );
+    } else if (Array.isArray(data.completedLessons)) {
+      const migrated = {};
+      for (const id of data.completedLessons) {
+        migrated[id] = 'mastered';
+      }
+      setLessonMastery(migrated);
+      setCompletedLessons(data.completedLessons);
+    }
+
+    if (data.glossaryStatus && typeof data.glossaryStatus === 'object') {
+      setGlossaryStatus(data.glossaryStatus);
+    }
+    if (data.uiuxChecklist && typeof data.uiuxChecklist === 'object') {
+      setUiuxChecklist(data.uiuxChecklist);
+    }
+    if (data.examDrafts && typeof data.examDrafts === 'object') {
+      setExamDrafts(data.examDrafts);
+    }
     if (data.checkedBarem && typeof data.checkedBarem === 'object') {
       try {
         window.localStorage.setItem('history_lab_checked_barem', JSON.stringify(data.checkedBarem));
@@ -200,6 +316,12 @@ export function useHistoryLab() {
     toggleDarkMode: () => setDarkMode((d) => !d),
     level,
     setLevel,
+    examScope,
+    setExamScope,
+    lessonViewMode,
+    setLessonViewMode,
+    lessonMastery,
+    setLessonMasteryStatus,
     completedLessons,
     toggleLessonComplete,
     glossaryStatus,

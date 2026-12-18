@@ -1,0 +1,328 @@
+{
+  "lesson-11-1": {
+    "timelineIds": [
+      "tl-12",
+      "tl-14",
+      "tl-16"
+    ],
+    "comparisonIds": [
+      "comp-1"
+    ],
+    "examIds": [
+      "exam-4"
+    ],
+    "glossaryIds": [
+      "term-10",
+      "term-11",
+      "term-12",
+      "term-13"
+    ]
+  },
+  "lesson-11-2": {
+    "timelineIds": [
+      "tl-21",
+      "tl-37",
+      "tl-40"
+    ],
+    "comparisonIds": [
+      "comp-7"
+    ],
+    "examIds": [
+      "exam-7",
+      "exam-16"
+    ],
+    "glossaryIds": [
+      "term-14"
+    ]
+  },
+  "lesson-11-3": {
+    "timelineIds": [
+      "tl-18"
+    ],
+    "comparisonIds": [],
+    "examIds": [
+      "exam-6"
+    ],
+    "glossaryIds": [
+      "term-15",
+      "term-16"
+    ]
+  },
+  "lesson-11-4": {
+    "timelineIds": [
+      "tl-6",
+      "tl-7",
+      "tl-9",
+      "tl-15"
+    ],
+    "comparisonIds": [
+      "comp-2"
+    ],
+    "examIds": [
+      "exam-5"
+    ],
+    "glossaryIds": [
+      "term-17",
+      "term-18",
+      "term-19",
+      "term-20"
+    ]
+  },
+  "lesson-11-5": {
+    "timelineIds": [
+      "tl-8",
+      "tl-10",
+      "tl-17"
+    ],
+    "comparisonIds": [
+      "comp-3"
+    ],
+    "examIds": [
+      "exam-9"
+    ],
+    "glossaryIds": [
+      "term-21",
+      "term-22"
+    ]
+  },
+  "lesson-11-6": {
+    "timelineIds": [
+      "tl-11",
+      "tl-38"
+    ],
+    "comparisonIds": [],
+    "examIds": [
+      "exam-8",
+      "exam-17"
+    ],
+    "glossaryIds": [
+      "term-23"
+    ]
+  },
+  "lesson-12-1": {
+    "timelineIds": [
+      "tl-25",
+      "tl-28",
+      "tl-36",
+      "tl-40"
+    ],
+    "comparisonIds": [
+      "comp-4"
+    ],
+    "examIds": [
+      "exam-10"
+    ],
+    "glossaryIds": [
+      "term-24",
+      "term-25",
+      "term-26"
+    ]
+  },
+  "lesson-12-2": {
+    "timelineIds": [
+      "tl-32",
+      "tl-41",
+      "tl-44",
+      "tl-46"
+    ],
+    "comparisonIds": [],
+    "examIds": [
+      "exam-11"
+    ],
+    "glossaryIds": [
+      "term-27"
+    ]
+  },
+  "lesson-12-3": {
+    "timelineIds": [
+      "tl-24",
+      "tl-26"
+    ],
+    "comparisonIds": [
+      "comp-5"
+    ],
+    "examIds": [
+      "exam-12"
+    ],
+    "glossaryIds": [
+      "term-28"
+    ]
+  },
+  "lesson-12-4": {
+    "timelineIds": [
+      "tl-27",
+      "tl-29",
+      "tl-30"
+    ],
+    "comparisonIds": [
+      "comp-5",
+      "comp-6"
+    ],
+    "examIds": [
+      "exam-13",
+      "exam-14",
+      "exam-15"
+    ],
+    "glossaryIds": [
+      "term-17",
+      "term-18"
+    ]
+  },
+  "lesson-12-5": {
+    "timelineIds": [
+      "tl-31",
+      "tl-34",
+      "tl-35"
+    ],
+    "comparisonIds": [
+      "comp-6"
+    ],
+    "examIds": [
+      "exam-14",
+      "exam-15"
+    ],
+    "glossaryIds": [
+      "term-29"
+    ]
+  },
+  "lesson-12-6": {
+    "timelineIds": [
+      "tl-38"
+    ],
+    "comparisonIds": [],
+    "examIds": [
+      "exam-17"
+    ],
+    "glossaryIds": [
+      "term-17",
+      "term-23"
+    ]
+  },
+  "lesson-12-7": {
+    "timelineIds": [
+      "tl-39",
+      "tl-45",
+      "tl-47"
+    ],
+    "comparisonIds": [
+      "comp-7"
+    ],
+    "examIds": [
+      "exam-7",
+      "exam-16",
+      "exam-18"
+    ],
+    "glossaryIds": [
+      "term-14",
+      "term-30"
+    ]
+  },
+  "lesson-12-8": {
+    "timelineIds": [
+      "tl-36",
+      "tl-41",
+      "tl-43",
+      "tl-47"
+    ],
+    "comparisonIds": [],
+    "examIds": [
+      "exam-18"
+    ],
+    "glossaryIds": [
+      "term-30"
+    ]
+  },
+  "lesson-12-9": {
+    "timelineIds": [
+      "tl-20",
+      "tl-22",
+      "tl-23",
+      "tl-24",
+      "tl-26"
+    ],
+    "comparisonIds": [
+      "comp-5"
+    ],
+    "examIds": [
+      "exam-12"
+    ],
+    "glossaryIds": [
+      "term-28"
+    ]
+  },
+  "lesson-10-1": {
+    "timelineIds": [
+      "tl-1",
+      "tl-2",
+      "tl-3",
+      "tl-4",
+      "tl-5"
+    ],
+    "comparisonIds": [
+      "comp-8"
+    ],
+    "examIds": [
+      "exam-1",
+      "exam-2"
+    ],
+    "glossaryIds": [
+      "term-1",
+      "term-2",
+      "term-3",
+      "term-4",
+      "term-5",
+      "term-6"
+    ]
+  },
+  "lesson-10-2": {
+    "timelineIds": [
+      "tl-1",
+      "tl-7"
+    ],
+    "comparisonIds": [
+      "comp-8"
+    ],
+    "examIds": [
+      "exam-1"
+    ],
+    "glossaryIds": [
+      "term-7",
+      "term-8"
+    ]
+  },
+  "lesson-10-3": {
+    "timelineIds": [
+      "tl-13",
+      "tl-19",
+      "tl-33",
+      "tl-42",
+      "tl-45"
+    ],
+    "comparisonIds": [],
+    "examIds": [
+      "exam-3"
+    ],
+    "glossaryIds": [
+      "term-9"
+    ]
+  },
+  "lesson-nc": {
+    "timelineIds": [
+      "tl-4",
+      "tl-5",
+      "tl-10",
+      "tl-17",
+      "tl-43"
+    ],
+    "comparisonIds": [
+      "comp-3"
+    ],
+    "examIds": [
+      "exam-9"
+    ],
+    "glossaryIds": [
+      "term-21",
+      "term-22"
+    ]
+  }
+}

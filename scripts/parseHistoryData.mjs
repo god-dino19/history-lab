@@ -1,6 +1,15 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
+if (!process.argv.includes('--force')) {
+  console.warn(
+    '[parseHistoryData] Dữ liệu trong src/data/ đã được nâng cấp lên History Lab v2.0.\n' +
+      'Để tránh ghi đè mất các trường v2.0, script mặc định sẽ dừng lại.\n' +
+      'Nếu bạn thực sự muốn tái tạo lại toàn bộ từ "Tài liệu Sử.md", hãy chạy: node scripts/parseHistoryData.mjs --force',
+  );
+  process.exit(0);
+}
+
 const ROOT = process.cwd();
 const SOURCE_PATH = path.join(ROOT, 'Tài liệu Sử.md');
 const OUT_DIR = path.join(ROOT, 'src', 'data');

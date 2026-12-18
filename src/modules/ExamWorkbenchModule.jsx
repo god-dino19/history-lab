@@ -1,5 +1,8 @@
 import { useEffect, useMemo, useState } from 'react';
 import {
+  ArrowRight,
+  BookOpen,
+  Check,
   CheckSquare,
   Clock,
   Eye,
@@ -10,9 +13,13 @@ import {
   Quote,
   RotateCcw,
   Scale,
+  ScanSearch,
+  ScrollText,
   Square,
+  X,
 } from 'lucide-react';
 import examBank from '../data/examBank.json';
+import microLessons from '../data/microLessons.json';
 import { levelRank } from '../hooks/useHistoryLab';
 
 const LEVEL_LABELS = {
@@ -26,6 +33,14 @@ function parseVietnameseScore(ptStr) {
   const cleaned = ptStr.replace(/đ/g, '').replace(',', '.').trim();
   const num = Number.parseFloat(cleaned);
   return Number.isNaN(num) ? 0 : num;
+}
+
+function normalizeForMatch(str = '') {
+  return String(str)
+    .toLowerCase()
+    .replace(/[–—\-_,.;:!?()[\]{}"'“”‘’/\\]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
 }
 
 // Highlight quoted terms or prefix labels before ":" as barem keywords
@@ -182,11 +197,23 @@ function getOutlineTemplateByType(questionType = '') {
   };
 }
 
-export default function ExamWorkbenchModule({ level, examDrafts, updateExamDraft }) {
+export default function ExamWorkbenchModule({
+  level,
+  examDrafts,
+  updateExamDraft,
+  initialExamId = null,
+  onNavigateToLesson,
+  onOpenStrategyDrawer,
+}) {
   const [levelFilter, setLevelFilter] = useState('ALL');
   const [typeFilter, setTypeFilter] = useState('ALL');
-  const [selectedExamId, setSelectedExamId] = useState(examBank[0]?.id || 'exam-1');
+  const [selectedExamId, setSelectedExamId] = useState(
+    initialExamId && examBank.some((e) => e.id === initialExamId)
+      ? initialExamId
+      : examBank[0]?.id || 'exam-1',
+  );
   const [showBarem, setShowBarem] = useState(false);
+  const [showScanner, setShowScanner] = useState(false);
   const [checkedBarem, setCheckedBarem] = useState(() => {
     try {
       const saved = window.localStorage.getItem('history_lab_checked_barem');
@@ -258,11 +285,30 @@ export default function ExamWorkbenchModule({ level, examDrafts, updateExamDraft
     filteredQuestions[0] ||
     examBank[0];
 
-  const draft = examDrafts[activeExam.id] || {};
+  const draft = useMemo(
+    () => examDrafts[activeExam.id] || {},
+    [examDrafts, activeExam.id],
+  );
   const outlineConfig = useMemo(
     () => getOutlineTemplateByType(activeExam.type),
     [activeExam.type],
   );
+
+  const keywordScan = useMemo(() => {
+    const required = Array.isArray(activeExam.requiredKeywords) ? activeExam.requiredKeywords : [];
+    const combinedDraft = normalizeForMatch(
+      outlineConfig.fields.map((f) => draft[f.key] || '').join(' '),
+    );
+    const items = required.map((kw) => {
+      const normKw = normalizeForMatch(kw);
+      const matched = Boolean(normKw) && combinedDraft.includes(normKw);
+      return { keyword: kw, matched };
+    });
+    const matchedCount = items.filter((i) => i.matched).length;
+    const total = items.length;
+    const percent = total > 0 ? Math.round((matchedCount / total) * 100) : 0;
+    return { items, matchedCount, total, percent };
+  }, [activeExam, draft, outlineConfig.fields]);
 
   const selfScore = useMemo(() => {
     let total = 0;
@@ -394,6 +440,30 @@ export default function ExamWorkbenchModule({ level, examDrafts, updateExamDraft
                   : activeExam.questionTask}
               </p>
             </div>
+
+            {activeExam.lessonIds?.length > 0 && onNavigateToLesson && (
+              <div className="mt-4 flex flex-wrap items-center gap-1.5 border-t border-[var(--border-ink)] pt-3">
+                <span className="text-[11px] font-semibold text-[var(--text-muted)]">
+                  Bài học nền tảng:
+                </span>
+                {activeExam.lessonIds.map((lid) => {
+                  const foundLesson = microLessons.find((l) => l.id === lid);
+                  if (!foundLesson) return null;
+                  return (
+                    <button
+                      key={lid}
+                      type="button"
+                      onClick={() => onNavigateToLesson(lid)}
+                      className="crimson-pill inline-flex cursor-pointer items-center gap-1 rounded-lg px-2.5 py-1 text-[11px] font-semibold transition hover:opacity-85"
+                    >
+                      <BookOpen className="h-3 w-3" />
+                      <span>Xem lại Tờ phao Bài {foundLesson.code}</span>
+                      <ArrowRight className="h-3 w-3" />
+                    </button>
+                  );
+                })}
+              </div>
+            )}
           </div>
 
           <div className="mt-6 rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)]/60 p-4 text-xs leading-relaxed text-[var(--text-secondary)]">
@@ -407,7 +477,7 @@ export default function ExamWorkbenchModule({ level, examDrafts, updateExamDraft
         {/* RIGHT: 3-Layer Outline + Barem Reveal */}
         <section className="space-y-5 lg:col-span-7">
           <div className="archival-card p-6">
-            <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="flex flex-wrap items-start justify-between gap-2">
               <div>
                 <h3 className="font-serif-editorial text-lg font-bold">
                   Khung lập dàn ý — Tự động khớp Dạng bài
@@ -416,9 +486,21 @@ export default function ExamWorkbenchModule({ level, examDrafts, updateExamDraft
                   {outlineConfig.templateLabel}
                 </div>
               </div>
-              <span className="text-[11px] text-[var(--text-muted)]">
-                Tự động lưu vào trình duyệt
-              </span>
+              <div className="flex flex-wrap items-center gap-2">
+                {onOpenStrategyDrawer && (
+                  <button
+                    type="button"
+                    onClick={onOpenStrategyDrawer}
+                    className="barem-pill inline-flex cursor-pointer items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-[11px] font-semibold transition hover:opacity-85"
+                  >
+                    <ScrollText className="h-3.5 w-3.5" />
+                    <span>📘 Mở Sổ tay 3 tầng &amp; Bộ khung Liên hệ</span>
+                  </button>
+                )}
+                <span className="text-[11px] text-[var(--text-muted)]">
+                  Tự động lưu
+                </span>
+              </div>
             </div>
 
             <div className="mt-4 space-y-4">
@@ -493,22 +575,77 @@ export default function ExamWorkbenchModule({ level, examDrafts, updateExamDraft
             </div>
 
             <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
-              <button
-                type="button"
-                onClick={() => setShowBarem((s) => !s)}
-                className="inline-flex cursor-pointer items-center gap-2 rounded-xl bg-[var(--accent-crimson)] px-5 py-2.5 text-sm font-bold text-white transition hover:bg-[var(--accent-crimson-hover)]"
-              >
-                {showBarem ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
-                {showBarem ? 'Ẩn Barem Chấm Điểm' : 'Mở Barem Chấm Điểm (0,25đ)'}
-              </button>
+              <div className="flex flex-wrap items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => setShowScanner((s) => !s)}
+                  className={`inline-flex cursor-pointer items-center gap-1.5 rounded-xl border px-4 py-2.5 text-xs font-bold transition sm:text-sm ${
+                    showScanner || showBarem
+                      ? 'border-[var(--accent-bronze)] bg-[var(--accent-bronze-bg)] text-[var(--accent-bronze)]'
+                      : 'border-[var(--border-ink)] bg-[var(--bg-subtle)] text-[var(--text-primary)] hover:bg-[var(--bg-hover)]'
+                  }`}
+                >
+                  <ScanSearch className="h-4 w-4" />
+                  <span>Quét Từ khóa Barem</span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => setShowBarem((s) => !s)}
+                  className="inline-flex cursor-pointer items-center gap-2 rounded-xl bg-[var(--accent-crimson)] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[var(--accent-crimson-hover)] sm:text-sm"
+                >
+                  {showBarem ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
+                  {showBarem ? 'Ẩn Barem' : 'Mở Barem (0,25đ)'}
+                </button>
+              </div>
 
               {showBarem && (
-                <div className="barem-pill font-mono-archival inline-flex items-center gap-2 rounded-xl px-3.5 py-2 text-xs font-bold">
+                <div className="emerald-pill font-mono-archival inline-flex items-center gap-2 rounded-xl px-3.5 py-2 text-xs font-bold tabular-nums">
                   <Scale className="h-4 w-4" />
                   Tự chấm: {selfScore.toFixed(2).replace('.', ',')} / 3,00 điểm
                 </div>
               )}
             </div>
+
+            {/* Barem Keyword Scanner Panel */}
+            {(showScanner || showBarem) && keywordScan.total > 0 && (
+              <div className="mt-5 rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)]/70 p-4">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div className="flex items-center gap-2 text-xs font-bold text-[var(--text-primary)]">
+                    <ScanSearch className="h-4 w-4 text-[var(--accent-bronze)]" />
+                    <span>Bộ quét Từ khóa Barem tự động</span>
+                  </div>
+                  <span className="emerald-pill font-mono-archival rounded-full px-2.5 py-0.5 text-xs font-bold tabular-nums">
+                    Trúng {keywordScan.matchedCount} / {keywordScan.total} từ khóa ăn điểm ({keywordScan.percent}%)
+                  </span>
+                </div>
+
+                <div className="mt-2.5 h-2 w-full overflow-hidden rounded-full bg-[var(--border-ink)]">
+                  <div
+                    className="h-full bg-[var(--accent-emerald)] transition-all duration-300"
+                    style={{ width: `${keywordScan.percent}%` }}
+                  />
+                </div>
+
+                <div className="mt-3 flex flex-wrap gap-1.5">
+                  {keywordScan.items.map((item, idx) => (
+                    <span
+                      key={idx}
+                      className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-semibold ${
+                        item.matched ? 'emerald-pill' : 'crimson-pill'
+                      }`}
+                    >
+                      {item.matched ? (
+                        <Check className="h-3 w-3 shrink-0" />
+                      ) : (
+                        <X className="h-3 w-3 shrink-0" />
+                      )}
+                      <span>{item.keyword}</span>
+                    </span>
+                  ))}
+                </div>
+              </div>
+            )}
           </div>
 
           {/* Barem Panel */}
