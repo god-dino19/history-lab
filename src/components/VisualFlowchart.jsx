@@ -13,12 +13,12 @@ export default function VisualFlowchart({ steps = [] }) {
         return (
           <div key={item.step || idx} className="relative flex flex-col lg:flex-row lg:items-stretch">
             <div
-              className={`flex flex-1 flex-col justify-between rounded-xl border p-4 transition ${
+              className={`flex flex-1 flex-col justify-between rounded-lg border p-4 transition ${
                 isPivot
-                  ? 'border-[var(--accent-crimson-border)] bg-[var(--accent-crimson-soft)]/60'
+                  ? 'border-[var(--accent-border)] bg-[var(--accent-soft)]/55 archival-accent-top'
                   : isOutput
-                    ? 'border-[var(--accent-emerald-border)] bg-[var(--accent-emerald-bg)]/35'
-                    : 'border-[var(--border-ink)] bg-[var(--bg-surface)]'
+                    ? 'border-[var(--brass-border)] bg-[var(--brass-soft)]/45 archival-brass-top'
+                    : 'border-[var(--border)] bg-[var(--bg-surface)]'
               }`}
             >
               <div>
@@ -26,10 +26,10 @@ export default function VisualFlowchart({ steps = [] }) {
                   <span
                     className={`font-mono-archival rounded px-2 py-0.5 text-[11px] font-bold ${
                       isPivot
-                        ? 'bg-[var(--accent-crimson)] text-white'
+                        ? 'bg-[var(--accent)] text-[var(--accent-on)]'
                         : isOutput
-                          ? 'emerald-pill'
-                          : 'barem-pill'
+                          ? 'brass-pill'
+                          : 'accent-pill'
                     }`}
                   >
                     {item.step}
@@ -53,12 +53,12 @@ export default function VisualFlowchart({ steps = [] }) {
               <>
                 {/* Mobile / Tablet vertical connector */}
                 <div className="my-1 flex items-center justify-center text-[var(--text-muted)] lg:hidden">
-                  <ArrowDown className="h-4 w-4 text-[var(--accent-crimson)]" />
+                  <ArrowDown className="h-4 w-4 text-[var(--accent-text)]" />
                 </div>
 
                 {/* Desktop horizontal arrow */}
-                <div className="pointer-events-none absolute top-1/2 -right-3.5 z-10 hidden -translate-y-1/2 items-center justify-center rounded-full border border-[var(--border-ink)] bg-[var(--bg-canvas)] p-1 shadow-xs lg:flex">
-                  <ArrowRight className="h-3.5 w-3.5 text-[var(--accent-crimson)]" />
+                <div className="pointer-events-none absolute top-1/2 -right-3.5 z-10 hidden -translate-y-1/2 items-center justify-center rounded-full border border-[var(--border)] bg-[var(--bg-page)] p-1 lg:flex">
+                  <ArrowRight className="h-3.5 w-3.5 text-[var(--accent-text)]" />
                 </div>
               </>
             )}

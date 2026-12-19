@@ -1,13 +1,17 @@
 import { useEffect, useMemo, useState } from 'react';
 import {
+  AlertCircle,
   ArrowRight,
   BookOpen,
   Check,
   CheckSquare,
+  ChevronDown,
+  ChevronUp,
   Clock,
   Eye,
   EyeOff,
   FileCheck2,
+  ListChecks,
   Pause,
   Play,
   Quote,
@@ -15,18 +19,31 @@ import {
   Scale,
   ScanSearch,
   ScrollText,
+  Sparkles,
   Square,
   X,
 } from 'lucide-react';
 import examBank from '../data/examBank.json';
 import microLessons from '../data/microLessons.json';
 import { levelRank } from '../hooks/useHistoryLab';
+import {
+  buildMTKOutliner,
+  classifyExamType,
+  scanExamDraft,
+} from '../utils/baremEngine';
 
 const LEVEL_LABELS = {
   CAP_TRUONG: 'Cấp Trường',
   CAP_CUM: 'Cấp Cụm',
   CAP_TINH: 'Cấp Tỉnh/TP',
 };
+
+function levelPillClass(lvl) {
+  if (lvl === 'CAP_TRUONG') return 'grade-11-pill';
+  if (lvl === 'CAP_CUM') return 'grade-12-pill';
+  if (lvl === 'CAP_TINH') return 'grade-10-pill';
+  return 'brass-pill';
+}
 
 function parseVietnameseScore(ptStr) {
   if (!ptStr) return 0;
@@ -35,15 +52,6 @@ function parseVietnameseScore(ptStr) {
   return Number.isNaN(num) ? 0 : num;
 }
 
-function normalizeForMatch(str = '') {
-  return String(str)
-    .toLowerCase()
-    .replace(/[–—\-_,.;:!?()[\]{}"'“”‘’/\\]/g, ' ')
-    .replace(/\s+/g, ' ')
-    .trim();
-}
-
-// Highlight quoted terms or prefix labels before ":" as barem keywords
 function renderHighlightedBaremText(text) {
   const colonIdx = text.indexOf(':');
   if (colonIdx > 0 && colonIdx < 48) {
@@ -51,7 +59,7 @@ function renderHighlightedBaremText(text) {
     const tail = text.slice(colonIdx + 1);
     return (
       <>
-        <strong className="barem-pill mr-1 rounded px-1.5 py-0.5 font-semibold">{head}</strong>
+        <strong className="brass-pill mr-1 rounded px-1.5 py-0.5 font-semibold">{head}</strong>
         {tail}
       </>
     );
@@ -59,72 +67,77 @@ function renderHighlightedBaremText(text) {
   return text;
 }
 
+function getPacingPhase(elapsedPct) {
+  if (elapsedPct < 15) return { id: 'plan', label: 'Lập dàn ý (15%)', pill: 'grade-12-pill' };
+  if (elapsedPct < 90) return { id: 'write', label: 'Viết ý chính (75%)', pill: 'grade-11-pill' };
+  return { id: 'review', label: 'Soát mốc năm (10%)', pill: 'crit-pill' };
+}
+
 function getOutlineTemplateByType(questionType = '') {
   const t = questionType.toLowerCase();
 
   if (t.includes('so sánh')) {
     const isHybridLink = t.includes('liên hệ');
-    const fields = [
-      {
-        key: 'compare_opening',
-        badge: 'Bước 1',
-        title: 'Mở bài — Giới thiệu đối tượng A & B',
-        placeholder:
-          'Nêu ngắn gọn bối cảnh ra đời, vị trí lịch sử của hai đối tượng và khẳng định vừa có nét chung vừa có điểm khác biệt...',
-      },
-      {
-        key: 'compare_similar',
-        badge: 'Bước 2',
-        title: 'Điểm giống nhau',
-        placeholder:
-          'Gạch đầu dòng 2–3 nét tương đồng về mục tiêu cốt lõi, bối cảnh lịch sử, động lực hoặc ý nghĩa...',
-      },
-      {
-        key: 'compare_table',
-        badge: 'Bước 3',
-        title: 'Bảng tiêu chí khác nhau (Tiêu chí | A | B)',
-        placeholder:
-          'Phác nhanh các tiêu chí đối chiếu ngang: Lãnh đạo | Lực lượng | Hình thức/Quy mô | Tính chất | Kết quả...',
-      },
-      {
-        key: 'compare_causes',
-        badge: 'Bước 4',
-        title: isHybridLink
-          ? '3 nguyên nhân khác biệt & Liên hệ thực tiễn'
-          : '3 nguyên nhân dẫn đến sự khác biệt',
-        placeholder: isHybridLink
-          ? '1) Điều kiện lịch sử - xã hội; 2) Lực lượng lãnh đạo; 3) Bối cảnh quốc tế + Rút ra liên hệ hiện nay...'
-          : '1) Điều kiện lịch sử - xã hội; 2) Giai cấp/Lực lượng lãnh đạo; 3) Tương quan lực lượng & Bối cảnh quốc tế...',
-      },
-    ];
     return {
-      templateLabel: 'Khuôn mẫu Dạng 2: So sánh đa chiều (4 bước cứng)',
-      fields,
+      templateLabel: 'Khuôn mẫu So sánh đa chiều (4 bước cứng)',
+      fields: [
+        {
+          key: 'compare_opening',
+          badge: 'Mở bài',
+          title: 'Giới thiệu đối tượng A & B (2–3 dòng trực diện)',
+          placeholder:
+            'Nêu ngắn gọn bối cảnh ra đời, vị trí lịch sử của hai đối tượng và khẳng định vừa có nét chung vừa có điểm khác biệt...',
+        },
+        {
+          key: 'compare_similar',
+          badge: 'Thân 1',
+          title: 'Điểm giống nhau cốt lõi',
+          placeholder:
+            'Gạch đầu dòng 2–3 nét tương đồng về mục tiêu cốt lõi, bối cảnh lịch sử, động lực hoặc ý nghĩa...',
+        },
+        {
+          key: 'compare_table',
+          badge: 'Thân 2',
+          title: 'Bảng tiêu chí khác nhau (Tiêu chí | A | B)',
+          placeholder:
+            'Phác nhanh các tiêu chí đối chiếu ngang: Lãnh đạo | Lực lượng | Hình thức/Quy mô | Tính chất | Kết quả...',
+        },
+        {
+          key: 'compare_causes',
+          badge: 'Kết / Lý giải',
+          title: isHybridLink
+            ? '3 nguyên nhân khác biệt & Liên hệ thực tiễn'
+            : '3 nguyên nhân dẫn đến sự khác biệt & Kết bài',
+          placeholder: isHybridLink
+            ? '1) Điều kiện lịch sử - xã hội; 2) Lực lượng lãnh đạo; 3) Bối cảnh quốc tế + Rút ra liên hệ hiện nay...'
+            : '1) Điều kiện lịch sử - xã hội; 2) Giai cấp/Lực lượng lãnh đạo; 3) Tương quan lực lượng & Bối cảnh quốc tế...',
+        },
+      ],
     };
   }
 
   if (t.includes('tư liệu')) {
     const isHybridLink = t.includes('liên hệ');
     return {
-      templateLabel: 'Khuôn mẫu Dạng 3: Khai thác tư liệu lịch sử (3 bước)',
+      templateLabel: 'Khuôn mẫu Khai thác tư liệu / Nhận định (3 bước)',
       fields: [
         {
           key: 'source_decode',
-          badge: 'Bước 1',
-          title: 'Giải mã nguồn tư liệu (Mở bài)',
+          badge: 'Mở bài',
+          title: 'Giải mã nguồn tư liệu / nhận định',
           placeholder:
             'Xác định đoạn trích thuộc văn kiện nào, tác giả/cơ quan nào ban hành và ra đời trong bối cảnh lịch sử nào...',
         },
         {
           key: 'source_keywords',
-          badge: 'Bước 2',
+          badge: 'Thân 1',
           title: 'Bóc tách từ khóa ngay trên đề',
           placeholder:
             'Nhặt các cụm từ đắt giá trong ngoặc kép của tư liệu, giải thích nghĩa đen & nghĩa bóng lịch sử để trả lời trực diện...',
         },
         {
           key: 'source_expand',
-          badge: 'Bước 3',
+          badge: 'Thân 2 + Kết',
           title: isHybridLink
             ? 'Mở rộng kiến thức nền & Liên hệ thực tiễn'
             : 'Mở rộng kiến thức nền & Đánh giá tầm vóc',
@@ -138,14 +151,14 @@ function getOutlineTemplateByType(questionType = '') {
 
   if (t.includes('liên hệ') && !t.includes('phân tích')) {
     return {
-      templateLabel: 'Khuôn mẫu Dạng 4: Liên hệ thực tiễn & Bài học (3 vế)',
+      templateLabel: 'Khuôn mẫu Liên hệ thực tiễn & Bài học (3 vế)',
       fields: [
         {
           key: 'link_past',
           badge: 'Vế 1',
-          title: 'Bài học kinh nghiệm từ quá khứ',
+          title: 'Kiến thức nền & Bài học từ quá khứ',
           placeholder:
-            'Chốt 2–3 bài học cốt lõi rút ra trực tiếp từ sự kiện (lấy dân làm gốc, chớp thời cơ, kết hợp nội lực – ngoại lực...)',
+            'Chốt kiến thức cốt lõi và 2–3 bài học rút ra trực tiếp từ sự kiện (lấy dân làm gốc, chớp thời cơ, pháp lý UNCLOS 1982...)',
         },
         {
           key: 'link_present',
@@ -156,10 +169,10 @@ function getOutlineTemplateByType(questionType = '') {
         },
         {
           key: 'link_youth',
-          badge: 'Vế 3',
-          title: 'Hành động cụ thể của thế hệ trẻ',
+          badge: 'Vế 3 + Kết',
+          title: 'Hành động cụ thể của thế hệ trẻ & Chốt ý',
           placeholder:
-            'Nêu 2–3 việc làm thiết thực của học sinh/sinh viên (làm chủ công nghệ/AI, giữ bản sắc văn hóa, phản bác tin giả...)',
+            'Nêu 2–3 việc làm thiết thực của học sinh (làm chủ công nghệ/AI, giữ bản sắc văn hóa, phản bác tin giả)...',
         },
       ],
     };
@@ -167,28 +180,28 @@ function getOutlineTemplateByType(questionType = '') {
 
   const isHybridLink = t.includes('liên hệ');
   return {
-    templateLabel: 'Khuôn mẫu Dạng 1: Phân tích – Hệ thống hóa (Hệ 2 trục)',
+    templateLabel: 'Khuôn mẫu Phân tích – Hệ thống hóa (Hệ 2 trục)',
     fields: [
       {
         key: 'analyze_axis_v',
-        badge: 'Trục dọc',
-        title: 'Chia giai đoạn & Chốt từ khóa bản chất (Mở đoạn)',
+        badge: 'Mở + Trục dọc',
+        title: 'Chia giai đoạn & Chốt từ khóa bản chất',
         placeholder:
-          'Tách quá trình thành 2–3 chặng thời gian rõ ràng và chốt thẳng các từ khóa barem cho từng chặng...',
+          'Mở bài 2–3 dòng trực diện → Tách quá trình thành 2–3 chặng rõ ràng và chốt thẳng từ khóa barem...',
       },
       {
         key: 'analyze_axis_h',
-        badge: 'Trục ngang',
-        title: 'Bóc tách 4 mặt P-M-E-D & Dẫn chứng cốt lõi',
+        badge: 'Thân (P-M-E-D)',
+        title: 'Bóc tách luận điểm & Dẫn chứng cốt lõi',
         placeholder:
           'Rà đủ Chính trị (P) – Quân sự (M) – Kinh tế (E) – Ngoại giao (D), mỗi ý gắn 1–2 sự kiện/mốc năm chính xác...',
       },
       {
         key: 'analyze_conclusion',
-        badge: 'Kết luận',
+        badge: 'Kết bài',
         title: isHybridLink
           ? 'Ý nghĩa lịch sử & Liên hệ thực tiễn 2024–2026'
-          : 'Ý nghĩa, Quy luật lịch sử & Kết bài',
+          : 'Ý nghĩa, Quy luật lịch sử & Chốt lệnh hỏi',
         placeholder: isHybridLink
           ? 'Chốt tác động cục diện, quy luật lịch sử và liên hệ thực tiễn xây dựng/bảo vệ Tổ quốc hiện nay...'
           : 'Chốt tác động cục diện, ý nghĩa lịch sử lâu dài và trả lời trực tiếp lệnh hỏi của đề bài...',
@@ -204,6 +217,7 @@ export default function ExamWorkbenchModule({
   initialExamId = null,
   onNavigateToLesson,
   onOpenStrategyDrawer,
+  logError,
 }) {
   const [levelFilter, setLevelFilter] = useState('ALL');
   const [typeFilter, setTypeFilter] = useState('ALL');
@@ -213,7 +227,12 @@ export default function ExamWorkbenchModule({
       : examBank[0]?.id || 'exam-1',
   );
   const [showBarem, setShowBarem] = useState(false);
-  const [showScanner, setShowScanner] = useState(false);
+  const [showScanner, setShowScanner] = useState(true);
+  const [outlinerOpen, setOutlinerOpen] = useState(false);
+  const [showSkeletonCompare, setShowSkeletonCompare] = useState(false);
+  const [mtkChecked, setMtkChecked] = useState({});
+  const [savedMissingNotice, setSavedMissingNotice] = useState(false);
+
   const [checkedBarem, setCheckedBarem] = useState(() => {
     try {
       const saved = window.localStorage.getItem('history_lab_checked_barem');
@@ -222,6 +241,7 @@ export default function ExamWorkbenchModule({
       return {};
     }
   });
+
   const [timerPresetSec, setTimerPresetSec] = useState(30 * 60);
   const [secondsLeft, setSecondsLeft] = useState(30 * 60);
   const [timerRunning, setTimerRunning] = useState(false);
@@ -260,19 +280,13 @@ export default function ExamWorkbenchModule({
     setSecondsLeft(mins * 60);
   };
 
-  const examTypes = useMemo(() => {
-    return [...new Set(examBank.map((q) => q.type))];
-  }, []);
+  const examTypes = useMemo(() => [...new Set(examBank.map((q) => q.type))], []);
 
   const filteredQuestions = useMemo(() => {
     const globalRank = levelRank(level);
     return examBank.filter((q) => {
       if (levelFilter === 'GLOBAL' && levelRank(q.level) > globalRank) return false;
-      if (
-        levelFilter !== 'ALL' &&
-        levelFilter !== 'GLOBAL' &&
-        q.level !== levelFilter
-      ) {
+      if (levelFilter !== 'ALL' && levelFilter !== 'GLOBAL' && q.level !== levelFilter) {
         return false;
       }
       if (typeFilter !== 'ALL' && q.type !== typeFilter) return false;
@@ -293,22 +307,19 @@ export default function ExamWorkbenchModule({
     () => getOutlineTemplateByType(activeExam.type),
     [activeExam.type],
   );
+  const examCategory = useMemo(() => classifyExamType(activeExam), [activeExam]);
+  const mtkOutliner = useMemo(() => buildMTKOutliner(activeExam), [activeExam]);
 
-  const keywordScan = useMemo(() => {
-    const required = Array.isArray(activeExam.requiredKeywords) ? activeExam.requiredKeywords : [];
-    const combinedDraft = normalizeForMatch(
-      outlineConfig.fields.map((f) => draft[f.key] || '').join(' '),
-    );
-    const items = required.map((kw) => {
-      const normKw = normalizeForMatch(kw);
-      const matched = Boolean(normKw) && combinedDraft.includes(normKw);
-      return { keyword: kw, matched };
-    });
-    const matchedCount = items.filter((i) => i.matched).length;
-    const total = items.length;
-    const percent = total > 0 ? Math.round((matchedCount / total) * 100) : 0;
-    return { items, matchedCount, total, percent };
-  }, [activeExam, draft, outlineConfig.fields]);
+  const combinedDraftText = useMemo(
+    () => outlineConfig.fields.map((f) => draft[f.key] || '').join('\n'),
+    [draft, outlineConfig.fields],
+  );
+
+  // Upgraded Barem Scanner v2.0 (3-bucket diagnostics)
+  const baremScan = useMemo(
+    () => scanExamDraft(activeExam, combinedDraftText),
+    [activeExam, combinedDraftText],
+  );
 
   const selfScore = useMemo(() => {
     let total = 0;
@@ -327,17 +338,39 @@ export default function ExamWorkbenchModule({
     setCheckedBarem((prev) => ({ ...prev, [key]: !prev[key] }));
   };
 
+  const handleSaveMissingToErrors = () => {
+    if (!logError || baremScan.missing.length === 0) return;
+    for (const m of baremScan.missing) {
+      logError({
+        source: 'barem',
+        refId: `${activeExam.id}::${m.keyword}`,
+        title: m.keyword,
+        context: `Đề #${activeExam.number} (${examCategory.label}) • ${m.sectionTitle || 'Thiếu từ khóa Barem'}`,
+        expectedAnswer: m.hint || m.keyword,
+        lessonId: activeExam.lessonIds?.[0] || null,
+        examId: activeExam.id,
+        grade: microLessons.find((l) => l.id === activeExam.lessonIds?.[0])?.grade || '',
+      });
+    }
+    setSavedMissingNotice(true);
+    window.setTimeout(() => setSavedMissingNotice(false), 2400);
+  };
+
+  const elapsedPct = Math.round(((timerPresetSec - secondsLeft) / timerPresetSec) * 100);
+  const currentPhase = getPacingPhase(elapsedPct);
+  const primaryLesson = microLessons.find((l) => l.id === activeExam.lessonIds?.[0]) || null;
+
   return (
     <div className="space-y-8">
       {/* Editorial Header & Filters */}
-      <section className="space-y-5 border-b border-[var(--border-ink)] pb-6">
+      <section className="hero-emerald-banner space-y-5 p-5 sm:p-6">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div className="space-y-2">
-            <p className="font-mono-archival inline-flex items-center gap-1.5 text-xs font-semibold tracking-wider text-[var(--accent-crimson)] uppercase">
+            <p className="font-mono-archival inline-flex items-center gap-1.5 text-xs font-bold tracking-wider text-[var(--accent-text)] uppercase">
               <FileCheck2 className="h-3.5 w-3.5" />
-              Phân hệ 6 • Phòng Luyện đề &amp; Soi Barem 0,25đ
+              Essay Mastery Studio • Barem Scanner v2.0 &amp; Khung M–T–K
             </p>
-            <h2 className="font-serif-editorial text-3xl font-semibold tracking-tight text-[var(--text-primary)] sm:text-4xl">
+            <h2 className="font-serif-editorial text-2xl font-bold tracking-tight text-[var(--text-primary)] sm:text-4xl">
               Ngân hàng 18 đề tự luận chuẩn GDPT 2018
             </h2>
           </div>
@@ -346,7 +379,7 @@ export default function ExamWorkbenchModule({
             <select
               value={levelFilter}
               onChange={(e) => setLevelFilter(e.target.value)}
-              className="rounded-lg border border-[var(--border-ink)] bg-[var(--bg-surface)] px-3 py-2 text-xs font-semibold text-[var(--text-primary)]"
+              className="rounded-lg border border-[var(--border)] bg-[var(--bg-surface)] px-3 py-2 text-xs font-semibold text-[var(--text-primary)]"
             >
               <option value="ALL">Tất cả 18 câu</option>
               <option value="GLOBAL">Phù hợp cấp độ Header ({LEVEL_LABELS[level]})</option>
@@ -358,7 +391,7 @@ export default function ExamWorkbenchModule({
             <select
               value={typeFilter}
               onChange={(e) => setTypeFilter(e.target.value)}
-              className="rounded-lg border border-[var(--border-ink)] bg-[var(--bg-surface)] px-3 py-2 text-xs font-semibold text-[var(--text-primary)]"
+              className="rounded-lg border border-[var(--border)] bg-[var(--bg-surface)] px-3 py-2 text-xs font-semibold text-[var(--text-primary)]"
             >
               <option value="ALL">Mọi dạng câu hỏi</option>
               {examTypes.map((t) => (
@@ -381,11 +414,13 @@ export default function ExamWorkbenchModule({
                 onClick={() => {
                   setSelectedExamId(q.id);
                   setShowBarem(false);
+                  setShowSkeletonCompare(false);
+                  setSavedMissingNotice(false);
                 }}
                 className={`font-mono-archival cursor-pointer rounded-lg border px-3 py-1.5 text-xs font-bold transition ${
                   isSelected
-                    ? 'border-[var(--accent-crimson)] bg-[var(--accent-crimson)] text-white'
-                    : 'border-[var(--border-ink)] bg-[var(--bg-subtle)] text-[var(--text-primary)] hover:bg-[var(--bg-hover)]'
+                    ? 'border-[var(--accent)] bg-[var(--accent)] text-[var(--accent-on)]'
+                    : 'border-[var(--border)] bg-[var(--bg-subtle)] text-[var(--text-primary)] hover:bg-[var(--bg-hover)]'
                 }`}
               >
                 Câu {q.number}
@@ -397,92 +432,223 @@ export default function ExamWorkbenchModule({
 
       {/* Split-Screen Workbench */}
       <div className="grid items-start gap-6 lg:grid-cols-12">
-        {/* LEFT: Prompt & Source Excerpt */}
-        <section className="archival-card flex flex-col justify-between p-6 lg:sticky lg:top-28 lg:col-span-5">
-          <div>
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="font-mono-archival rounded bg-[var(--accent-crimson)] px-2.5 py-0.5 text-xs font-bold text-white">
-                Câu {activeExam.number}
-              </span>
-              <span className="barem-pill rounded px-2.5 py-0.5 text-xs font-semibold">
-                {LEVEL_LABELS[activeExam.level]}
-              </span>
-              <span className="font-mono-archival rounded border border-[var(--border-ink)] bg-[var(--bg-subtle)] px-2.5 py-0.5 text-xs font-semibold">
-                {activeExam.maxScore}
-              </span>
-            </div>
-
-            <div className="mt-2 text-xs font-semibold text-[var(--text-muted)]">
-              {activeExam.type}
-            </div>
-
-            {activeExam.sourceExcerpt && (
-              <blockquote className="mt-4 rounded-xl border-l-4 border-[var(--accent-crimson)] bg-[var(--bg-subtle)] p-4">
-                <div className="mb-1.5 flex items-center gap-1.5 text-[11px] font-bold tracking-wide text-[var(--accent-crimson)] uppercase">
-                  <Quote className="h-3.5 w-3.5" />
-                  Đoạn trích tư liệu lịch sử
-                </div>
-                <p className="font-serif-editorial text-sm italic leading-relaxed text-[var(--text-primary)]">
-                  {activeExam.sourceExcerpt}
-                </p>
-              </blockquote>
-            )}
-
-            <div className="mt-4">
-              <div className="text-xs font-bold tracking-wide text-[var(--text-muted)] uppercase">
-                Yêu cầu đề bài
-              </div>
-              <p className="font-serif-editorial mt-2 text-base font-semibold leading-relaxed text-[var(--text-primary)] md:text-lg">
-                {activeExam.sourceExcerpt
-                  ? activeExam.questionTask
-                      .replace(/^Đọc đoạn [^:]+:\s*"[^"]+"\s*/i, '')
-                      .replace(/^\s*([a-zà-ỹ])/, (_, c) => c.toUpperCase())
-                  : activeExam.questionTask}
-              </p>
-            </div>
-
-            {activeExam.lessonIds?.length > 0 && onNavigateToLesson && (
-              <div className="mt-4 flex flex-wrap items-center gap-1.5 border-t border-[var(--border-ink)] pt-3">
-                <span className="text-[11px] font-semibold text-[var(--text-muted)]">
-                  Bài học nền tảng:
+        {/* LEFT: Prompt, GDPT 2018 Type Badge, Source Excerpt & Collapsible M-T-K Outliner */}
+        <section className="space-y-4 lg:sticky lg:top-20 lg:col-span-5">
+          <div className="archival-card archival-accent-top flex flex-col justify-between p-5 sm:p-6">
+            <div>
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="font-mono-archival rounded bg-[var(--accent)] px-2.5 py-0.5 text-xs font-bold text-[var(--accent-on)]">
+                  Câu {activeExam.number}
                 </span>
-                {activeExam.lessonIds.map((lid) => {
-                  const foundLesson = microLessons.find((l) => l.id === lid);
-                  if (!foundLesson) return null;
-                  return (
-                    <button
-                      key={lid}
-                      type="button"
-                      onClick={() => onNavigateToLesson(lid)}
-                      className="crimson-pill inline-flex cursor-pointer items-center gap-1 rounded-lg px-2.5 py-1 text-[11px] font-semibold transition hover:opacity-85"
-                    >
-                      <BookOpen className="h-3 w-3" />
-                      <span>Xem lại Tờ phao Bài {foundLesson.code}</span>
-                      <ArrowRight className="h-3 w-3" />
-                    </button>
-                  );
-                })}
+                <span className={`${levelPillClass(activeExam.level)} rounded px-2.5 py-0.5 text-xs font-bold`}>
+                  {LEVEL_LABELS[activeExam.level]}
+                </span>
+                <span className={`${examCategory.badgeClass} rounded px-2.5 py-0.5 text-xs font-bold`}>
+                  {examCategory.label}
+                </span>
+                <span className="font-mono-archival rounded border border-[var(--border)] bg-[var(--bg-subtle)] px-2 py-0.5 text-xs font-semibold">
+                  {activeExam.maxScore}
+                </span>
               </div>
-            )}
+
+              <div className="mt-2 text-[11px] font-medium text-[var(--text-muted)]">
+                {activeExam.type} • {examCategory.shortHint}
+              </div>
+
+              {activeExam.sourceExcerpt && (
+                <blockquote className="archival-brass-rule mt-4 rounded-r-lg p-4">
+                  <div className="mb-1.5 flex items-center gap-1.5 text-[11px] font-bold tracking-wide text-[var(--brass-text)] uppercase">
+                    <Quote className="h-3.5 w-3.5" />
+                    Đoạn trích tư liệu lịch sử
+                  </div>
+                  <p className="font-serif-editorial text-sm italic leading-relaxed text-[var(--text-primary)]">
+                    {activeExam.sourceExcerpt}
+                  </p>
+                </blockquote>
+              )}
+
+              <div className="mt-4">
+                <div className="text-xs font-bold tracking-wide text-[var(--text-muted)] uppercase">
+                  Yêu cầu đề bài
+                </div>
+                <p className="font-serif-editorial mt-2 text-base font-semibold leading-relaxed text-[var(--text-primary)] md:text-lg">
+                  {activeExam.questionTask}
+                </p>
+              </div>
+
+              {activeExam.lessonIds?.length > 0 && onNavigateToLesson && (
+                <div className="mt-4 flex flex-wrap items-center gap-1.5 border-t border-[var(--border)] pt-3">
+                  <span className="text-[11px] font-semibold text-[var(--text-muted)]">
+                    Bài học nền tảng:
+                  </span>
+                  {activeExam.lessonIds.map((lid) => {
+                    const foundLesson = microLessons.find((l) => l.id === lid);
+                    if (!foundLesson) return null;
+                    return (
+                      <button
+                        key={lid}
+                        type="button"
+                        onClick={() => onNavigateToLesson(lid)}
+                        className="accent-pill inline-flex cursor-pointer items-center gap-1 rounded-lg px-2.5 py-1 text-[11px] font-semibold transition hover:opacity-85"
+                      >
+                        <BookOpen className="h-3 w-3" />
+                        <span>Xem lại Tờ phao Bài {foundLesson.code}</span>
+                        <ArrowRight className="h-3 w-3" />
+                      </button>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
           </div>
 
-          <div className="mt-6 rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)]/60 p-4 text-xs leading-relaxed text-[var(--text-secondary)]">
-            <strong>Quy trình luyện tập khuyến nghị:</strong> Lập dàn ý nhanh theo Khối lập luận 3
-            tầng ở khung bên phải trong 5–8 phút, sau đó bấm{' '}
-            <strong>&ldquo;Mở Barem Chấm Điểm&rdquo;</strong> và tự tích từng ý lẻ{' '}
-            <span className="font-mono-archival font-semibold">0,25đ</span> để đo độ phủ từ khóa.
+          {/* Collapsible Interactive M–T–K Outliner + Toggleable Skeleton Compare */}
+          <div className="archival-card overflow-hidden">
+            <button
+              type="button"
+              onClick={() => setOutlinerOpen((v) => !v)}
+              className="flex w-full cursor-pointer items-center justify-between gap-2 bg-[var(--bg-subtle)]/80 px-4 py-3 text-left transition hover:bg-[var(--bg-hover)]"
+            >
+              <div className="flex items-center gap-2">
+                <ListChecks className="h-4 w-4 text-[var(--accent-text)]" />
+                <span className="font-serif-editorial text-sm font-bold text-[var(--text-primary)]">
+                  Khung dàn ý M–T–K (Mở → Thân → Kết)
+                </span>
+              </div>
+              {outlinerOpen ? <ChevronUp className="h-4 w-4" /> : <ChevronDown className="h-4 w-4" />}
+            </button>
+
+            {outlinerOpen && (
+              <div className="space-y-3 p-4 text-xs">
+                {/* Mở bài */}
+                <div className="rounded-lg border border-[var(--border)] bg-[var(--bg-subtle)]/50 p-3">
+                  <div className="font-bold text-[var(--accent-text)]">{mtkOutliner.opening.title}</div>
+                  <ul className="mt-1.5 space-y-1 text-[var(--text-secondary)]">
+                    {mtkOutliner.opening.checklist.map((c, i) => {
+                      const k = `${activeExam.id}-m-${i}`;
+                      return (
+                        <li key={k}>
+                          <button
+                            type="button"
+                            onClick={() => setMtkChecked((p) => ({ ...p, [k]: !p[k] }))}
+                            className="flex cursor-pointer items-start gap-1.5 text-left"
+                          >
+                            {mtkChecked[k] ? (
+                              <CheckSquare className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[var(--match-text)]" />
+                            ) : (
+                              <Square className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[var(--text-muted)]" />
+                            )}
+                            <span className={mtkChecked[k] ? 'line-through opacity-65' : ''}>{c}</span>
+                          </button>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </div>
+
+                {/* Thân bài */}
+                <div className="rounded-lg border border-[var(--border)] bg-[var(--bg-subtle)]/50 p-3">
+                  <div className="font-bold text-[var(--brass-text)]">{mtkOutliner.body.title}</div>
+                  <div className="mt-2 space-y-1.5">
+                    {mtkOutliner.body.sections.map((sec) => {
+                      const k = `${activeExam.id}-t-${sec.index}`;
+                      return (
+                        <button
+                          key={k}
+                          type="button"
+                          onClick={() => setMtkChecked((p) => ({ ...p, [k]: !p[k] }))}
+                          className="flex w-full cursor-pointer items-center justify-between gap-2 rounded border border-[var(--border)] bg-[var(--bg-surface)] px-2.5 py-1.5 text-left"
+                        >
+                          <span className="flex items-center gap-1.5">
+                            {mtkChecked[k] ? (
+                              <CheckSquare className="h-3.5 w-3.5 shrink-0 text-[var(--match-text)]" />
+                            ) : (
+                              <Square className="h-3.5 w-3.5 shrink-0 text-[var(--text-muted)]" />
+                            )}
+                            <span className={`font-semibold text-[var(--text-primary)] ${mtkChecked[k] ? 'line-through opacity-65' : ''}`}>
+                              Luận điểm {sec.index}: {sec.title} ({sec.itemCount} ý)
+                            </span>
+                          </span>
+                          <span className="font-mono-archival text-[10px] font-bold text-[var(--accent-text)]">
+                            {sec.score}
+                          </span>
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+
+                {/* Kết bài */}
+                <div className="rounded-lg border border-[var(--border)] bg-[var(--bg-subtle)]/50 p-3">
+                  <div className="font-bold text-[var(--match-text)]">{mtkOutliner.closing.title}</div>
+                  <ul className="mt-1.5 space-y-1 text-[var(--text-secondary)]">
+                    {mtkOutliner.closing.checklist.map((c, i) => {
+                      const k = `${activeExam.id}-k-${i}`;
+                      return (
+                        <li key={k}>
+                          <button
+                            type="button"
+                            onClick={() => setMtkChecked((p) => ({ ...p, [k]: !p[k] }))}
+                            className="flex cursor-pointer items-start gap-1.5 text-left"
+                          >
+                            {mtkChecked[k] ? (
+                              <CheckSquare className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[var(--match-text)]" />
+                            ) : (
+                              <Square className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[var(--text-muted)]" />
+                            )}
+                            <span className={mtkChecked[k] ? 'line-through opacity-65' : ''}>{c}</span>
+                          </button>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </div>
+
+                {/* Toggleable "So sánh với sườn ý chuẩn" (purely from verified baremSections) */}
+                <div className="pt-1">
+                  <button
+                    type="button"
+                    onClick={() => setShowSkeletonCompare((v) => !v)}
+                    className="brass-pill inline-flex w-full cursor-pointer items-center justify-center gap-1.5 rounded-lg px-3 py-2 text-xs font-bold"
+                  >
+                    {showSkeletonCompare ? <EyeOff className="h-3.5 w-3.5" /> : <Eye className="h-3.5 w-3.5" />}
+                    <span>{showSkeletonCompare ? 'Ẩn sườn ý chuẩn' : 'So sánh với sườn ý chuẩn'}</span>
+                  </button>
+
+                  {showSkeletonCompare && (
+                    <div className="mt-2.5 space-y-2 rounded-lg border border-[var(--brass-border)] bg-[var(--brass-soft)]/45 p-3">
+                      {mtkOutliner.body.sections.map((sec) => (
+                        <div key={sec.index}>
+                          <div className="font-bold text-[var(--text-primary)]">
+                            {sec.index}. {sec.title} ({sec.score})
+                          </div>
+                          <ul className="mt-1 space-y-1 pl-3 text-[11px] text-[var(--text-secondary)]">
+                            {sec.bulletPreviews.map((bp, i) => (
+                              <li key={i}>
+                                • <span className="font-mono-archival font-semibold text-[var(--brass-text)]">[{bp.points}]</span>{' '}
+                                {bp.text}
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              </div>
+            )}
           </div>
         </section>
 
-        {/* RIGHT: 3-Layer Outline + Barem Reveal */}
+        {/* RIGHT: Outline Draft Inputs + Split Pacing Timer + 3-Bucket Barem Scanner v2.0 + Full Barem */}
         <section className="space-y-5 lg:col-span-7">
-          <div className="archival-card p-6">
+          <div className="archival-card p-5 sm:p-6">
             <div className="flex flex-wrap items-start justify-between gap-2">
               <div>
                 <h3 className="font-serif-editorial text-lg font-bold">
                   Khung lập dàn ý — Tự động khớp Dạng bài
                 </h3>
-                <div className="mt-1 inline-flex items-center gap-1.5 rounded-md border border-[var(--accent-bronze-border)] bg-[var(--accent-bronze-bg)]/50 px-2.5 py-0.5 text-[11px] font-semibold text-[var(--accent-bronze)]">
+                <div className="brass-pill mt-1 inline-flex items-center gap-1.5 rounded-md px-2.5 py-0.5 text-[11px] font-semibold">
                   {outlineConfig.templateLabel}
                 </div>
               </div>
@@ -491,15 +657,13 @@ export default function ExamWorkbenchModule({
                   <button
                     type="button"
                     onClick={onOpenStrategyDrawer}
-                    className="barem-pill inline-flex cursor-pointer items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-[11px] font-semibold transition hover:opacity-85"
+                    className="brass-pill inline-flex cursor-pointer items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-[11px] font-semibold transition hover:opacity-85"
                   >
                     <ScrollText className="h-3.5 w-3.5" />
-                    <span>📘 Mở Sổ tay 3 tầng &amp; Bộ khung Liên hệ</span>
+                    <span>Sổ tay 3 tầng &amp; Chống dính chữ</span>
                   </button>
                 )}
-                <span className="text-[11px] text-[var(--text-muted)]">
-                  Tự động lưu
-                </span>
+                <span className="text-[11px] text-[var(--text-muted)]">Tự động lưu</span>
               </div>
             </div>
 
@@ -507,7 +671,7 @@ export default function ExamWorkbenchModule({
               {outlineConfig.fields.map((field) => (
                 <div key={field.key}>
                   <label className="mb-1.5 flex items-center gap-2 text-xs font-bold text-[var(--text-primary)]">
-                    <span className="barem-pill font-mono-archival rounded px-2 py-0.5 text-[11px]">
+                    <span className="brass-pill font-mono-archival rounded px-2 py-0.5 text-[11px]">
                       {field.badge}
                     </span>
                     {field.title}
@@ -517,60 +681,84 @@ export default function ExamWorkbenchModule({
                     value={draft[field.key] || ''}
                     onChange={(e) => updateExamDraft(activeExam.id, field.key, e.target.value)}
                     placeholder={field.placeholder}
-                    className="w-full rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)]/70 p-3 text-sm text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:border-[var(--accent-crimson)] focus:bg-[var(--bg-surface)] focus:outline-none"
+                    className="w-full rounded-lg border border-[var(--border)] bg-[var(--bg-subtle)]/70 p-3 text-sm text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:border-[var(--border-strong)] focus:bg-[var(--bg-surface)] focus:outline-none"
                   />
                 </div>
               ))}
             </div>
 
-            <div className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)]/70 px-4 py-2.5">
-              <div className="flex items-center gap-2 text-xs font-semibold text-[var(--text-primary)]">
-                <Clock className="h-4 w-4 text-[var(--accent-crimson)]" />
-                <span>Đồng hồ luyện đề:</span>
-                <span
-                  className={`font-mono-archival rounded-md px-2 py-0.5 text-sm font-bold ${
-                    secondsLeft === 0
-                      ? 'bg-[var(--accent-crimson)] text-white'
-                      : 'bg-[var(--bg-surface)] text-[var(--text-primary)]'
-                  }`}
-                >
-                  {formatClock(secondsLeft)}
-                </span>
-              </div>
-              <div className="flex flex-wrap items-center gap-1.5">
-                {[15, 30, 45].map((mins) => (
-                  <button
-                    key={mins}
-                    type="button"
-                    onClick={() => applyPreset(mins)}
-                    className={`cursor-pointer rounded-lg border px-2.5 py-1 text-[11px] font-semibold transition ${
-                      timerPresetSec === mins * 60
-                        ? 'border-[var(--accent-crimson)] bg-[var(--accent-crimson-soft)] text-[var(--accent-crimson)]'
-                        : 'border-[var(--border-ink)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:bg-[var(--bg-hover)]'
+            {/* Split Pacing Timer: 20p / 30p / 45p with 15% Dàn ý -> 75% Viết -> 10% Soát mốc */}
+            <div className="mt-4 space-y-2.5 rounded-lg border border-[var(--border)] bg-[var(--bg-subtle)]/70 px-4 py-3">
+              <div className="flex flex-wrap items-center justify-between gap-2.5">
+                <div className="flex flex-wrap items-center gap-2 text-xs font-semibold text-[var(--text-primary)]">
+                  <Clock className="h-4 w-4 text-[var(--accent-text)]" />
+                  <span>Đồng hồ chia pha:</span>
+                  <span
+                    className={`font-mono-archival rounded-md px-2 py-0.5 text-sm font-bold ${
+                      secondsLeft === 0
+                        ? 'border border-[var(--crit-border)] bg-[var(--crit-bg)] text-[var(--crit-text)]'
+                        : 'border border-[var(--border)] bg-[var(--bg-surface)] text-[var(--text-primary)]'
                     }`}
                   >
-                    {mins}p
+                    {formatClock(secondsLeft)}
+                  </span>
+                  <span className={`${currentPhase.pill} font-mono-archival rounded px-2 py-0.5 text-[10px] font-bold`}>
+                    {currentPhase.label}
+                  </span>
+                </div>
+
+                <div className="flex flex-wrap items-center gap-1.5">
+                  {[20, 30, 45].map((mins) => (
+                    <button
+                      key={mins}
+                      type="button"
+                      onClick={() => applyPreset(mins)}
+                      className={`cursor-pointer rounded-lg border px-2.5 py-1 text-[11px] font-semibold transition ${
+                        timerPresetSec === mins * 60
+                          ? 'border-[var(--accent-border)] bg-[var(--accent-soft)] text-[var(--accent-text)]'
+                          : 'border-[var(--border)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:bg-[var(--bg-hover)]'
+                      }`}
+                    >
+                      {mins}p
+                    </button>
+                  ))}
+                  <button
+                    type="button"
+                    onClick={() => setTimerRunning((r) => !r)}
+                    className="btn-accent inline-flex cursor-pointer items-center gap-1 rounded-lg px-3 py-1 text-[11px]"
+                  >
+                    {timerRunning ? <Pause className="h-3 w-3" /> : <Play className="h-3 w-3" />}
+                    {timerRunning ? 'Tạm dừng' : 'Bắt đầu'}
                   </button>
-                ))}
-                <button
-                  type="button"
-                  onClick={() => setTimerRunning((r) => !r)}
-                  className="inline-flex cursor-pointer items-center gap-1 rounded-lg bg-[var(--accent-crimson)] px-3 py-1 text-[11px] font-semibold text-white transition hover:bg-[var(--accent-crimson-hover)]"
-                >
-                  {timerRunning ? <Pause className="h-3 w-3" /> : <Play className="h-3 w-3" />}
-                  {timerRunning ? 'Tạm dừng' : 'Bắt đầu'}
-                </button>
-                <button
-                  type="button"
-                  onClick={() => {
-                    setTimerRunning(false);
-                    setSecondsLeft(timerPresetSec);
-                  }}
-                  title="Đặt lại đồng hồ"
-                  className="inline-flex cursor-pointer items-center rounded-lg border border-[var(--border-ink)] bg-[var(--bg-surface)] p-1.5 text-[var(--text-secondary)] transition hover:bg-[var(--bg-hover)]"
-                >
-                  <RotateCcw className="h-3.5 w-3.5" />
-                </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setTimerRunning(false);
+                      setSecondsLeft(timerPresetSec);
+                    }}
+                    title="Đặt lại đồng hồ"
+                    className="inline-flex cursor-pointer items-center rounded-lg border border-[var(--border)] bg-[var(--bg-surface)] p-1.5 text-[var(--text-secondary)] transition hover:bg-[var(--bg-hover)]"
+                  >
+                    <RotateCcw className="h-3.5 w-3.5" />
+                  </button>
+                </div>
+              </div>
+
+              {/* 15% / 75% / 10% Split Track */}
+              <div className="space-y-1">
+                <div className="relative h-2 w-full overflow-hidden rounded-full bg-[var(--border)]">
+                  <div
+                    className="progress-fill-rich h-full transition-all duration-300"
+                    style={{ width: `${elapsedPct}%` }}
+                  />
+                  <span className="pointer-events-none absolute top-0 bottom-0 left-[15%] w-0.5 bg-[var(--bg-surface)]" />
+                  <span className="pointer-events-none absolute top-0 bottom-0 left-[90%] w-0.5 bg-[var(--bg-surface)]" />
+                </div>
+                <div className="font-mono-archival flex flex-wrap justify-between gap-1 text-[10px] text-[var(--text-muted)]">
+                  <span>1. Lập dàn ý 15% ({(timerPresetSec * 0.15 / 60).toFixed(1).replace('.0', '')}p)</span>
+                  <span>2. Viết ý chính 75% ({(timerPresetSec * 0.75 / 60).toFixed(1).replace('.0', '')}p)</span>
+                  <span>3. Soát mốc năm 10% ({(timerPresetSec * 0.1 / 60).toFixed(1).replace('.0', '')}p)</span>
+                </div>
               </div>
             </div>
 
@@ -579,20 +767,20 @@ export default function ExamWorkbenchModule({
                 <button
                   type="button"
                   onClick={() => setShowScanner((s) => !s)}
-                  className={`inline-flex cursor-pointer items-center gap-1.5 rounded-xl border px-4 py-2.5 text-xs font-bold transition sm:text-sm ${
+                  className={`inline-flex cursor-pointer items-center gap-1.5 rounded-lg border px-4 py-2.5 text-xs font-bold transition sm:text-sm ${
                     showScanner || showBarem
-                      ? 'border-[var(--accent-bronze)] bg-[var(--accent-bronze-bg)] text-[var(--accent-bronze)]'
-                      : 'border-[var(--border-ink)] bg-[var(--bg-subtle)] text-[var(--text-primary)] hover:bg-[var(--bg-hover)]'
+                      ? 'border-[var(--brass)] bg-[var(--brass-soft)] text-[var(--brass-text)]'
+                      : 'border-[var(--border)] bg-[var(--bg-subtle)] text-[var(--text-primary)] hover:bg-[var(--bg-hover)]'
                   }`}
                 >
                   <ScanSearch className="h-4 w-4" />
-                  <span>Quét Từ khóa Barem</span>
+                  <span>{showScanner ? 'Ẩn Barem Scanner v2.0' : 'Quét Từ khóa Barem v2.0'}</span>
                 </button>
 
                 <button
                   type="button"
                   onClick={() => setShowBarem((s) => !s)}
-                  className="inline-flex cursor-pointer items-center gap-2 rounded-xl bg-[var(--accent-crimson)] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[var(--accent-crimson-hover)] sm:text-sm"
+                  className="btn-accent inline-flex cursor-pointer items-center gap-2 rounded-lg px-4 py-2.5 text-xs sm:text-sm"
                 >
                   {showBarem ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
                   {showBarem ? 'Ẩn Barem' : 'Mở Barem (0,25đ)'}
@@ -600,59 +788,158 @@ export default function ExamWorkbenchModule({
               </div>
 
               {showBarem && (
-                <div className="emerald-pill font-mono-archival inline-flex items-center gap-2 rounded-xl px-3.5 py-2 text-xs font-bold tabular-nums">
+                <div className="match-pill font-mono-archival inline-flex items-center gap-2 rounded-lg px-3.5 py-2 text-xs font-bold tabular-nums">
                   <Scale className="h-4 w-4" />
                   Tự chấm: {selfScore.toFixed(2).replace('.', ',')} / 3,00 điểm
                 </div>
               )}
             </div>
 
-            {/* Barem Keyword Scanner Panel */}
-            {(showScanner || showBarem) && keywordScan.total > 0 && (
-              <div className="mt-5 rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)]/70 p-4">
+            {/* 3-BUCKET BAREM SCANNER v2.0 */}
+            {(showScanner || showBarem) && baremScan.total > 0 && (
+              <div className="mt-5 space-y-4 rounded-lg border border-[var(--border)] bg-[var(--bg-subtle)]/70 p-4">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div className="flex items-center gap-2 text-xs font-bold text-[var(--text-primary)]">
-                    <ScanSearch className="h-4 w-4 text-[var(--accent-bronze)]" />
-                    <span>Bộ quét Từ khóa Barem tự động</span>
+                    <ScanSearch className="h-4 w-4 text-[var(--brass)]" />
+                    <span>Barem Scanner v2.0 — Chuẩn dấu cũ/mới &amp; Bảo vệ mốc năm tuyệt đối</span>
                   </div>
-                  <span className="emerald-pill font-mono-archival rounded-full px-2.5 py-0.5 text-xs font-bold tabular-nums">
-                    Trúng {keywordScan.matchedCount} / {keywordScan.total} từ khóa ăn điểm ({keywordScan.percent}%)
-                  </span>
+                  <div className="flex flex-wrap items-center gap-1.5">
+                    <span className="match-pill font-mono-archival rounded-full px-2.5 py-0.5 text-xs font-bold tabular-nums">
+                      Trúng {baremScan.matchedCount}/{baremScan.total} ý lõi ({baremScan.percent}%)
+                    </span>
+                    <span className="grade-12-pill font-mono-archival rounded-full px-2.5 py-0.5 text-xs font-bold tabular-nums">
+                      Khung ý: {baremScan.estimatedBand.toFixed(1).replace('.', ',')}/10 (~{baremScan.estimatedScore3.toFixed(2).replace('.', ',')}đ)
+                    </span>
+                  </div>
                 </div>
 
-                <div className="mt-2.5 h-2 w-full overflow-hidden rounded-full bg-[var(--border-ink)]">
+                <div className="progress-track h-2.5 w-full overflow-hidden rounded-full">
                   <div
-                    className="h-full bg-[var(--accent-emerald)] transition-all duration-300"
-                    style={{ width: `${keywordScan.percent}%` }}
+                    className="progress-fill-rich h-full rounded-full transition-all duration-300"
+                    style={{ width: `${baremScan.percent}%` }}
                   />
                 </div>
 
-                <div className="mt-3 flex flex-wrap gap-1.5">
-                  {keywordScan.items.map((item, idx) => (
-                    <span
-                      key={idx}
-                      className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-semibold ${
-                        item.matched ? 'emerald-pill' : 'crimson-pill'
-                      }`}
-                    >
-                      {item.matched ? (
-                        <Check className="h-3 w-3 shrink-0" />
-                      ) : (
-                        <X className="h-3 w-3 shrink-0" />
-                      )}
-                      <span>{item.keyword}</span>
-                    </span>
-                  ))}
+                {/* Bucket 1: Đã trúng ý lõi */}
+                <div className="space-y-1.5">
+                  <div className="text-[11px] font-bold text-[var(--match-text)] uppercase">
+                    1. Đã trúng ý lõi ({baremScan.hit.length})
+                  </div>
+                  {baremScan.hit.length === 0 ? (
+                    <p className="text-xs text-[var(--text-muted)]">
+                      Gõ dàn ý ở các ô phía trên để hệ thống quét tự động theo thời gian thực.
+                    </p>
+                  ) : (
+                    <div className="flex flex-wrap gap-1.5">
+                      {baremScan.hit.map((item) => (
+                        <span
+                          key={item.keyword}
+                          className="match-pill inline-flex items-center gap-1 rounded-md px-2.5 py-1 text-xs font-semibold"
+                          title={
+                            item.matchedVia && item.matchedVia !== item.keyword
+                              ? `Khớp đồng nghĩa chuẩn qua: "${item.matchedVia}"`
+                              : 'Khớp trực tiếp'
+                          }
+                        >
+                          <Check className="h-3 w-3 shrink-0" />
+                          <span>{item.keyword}</span>
+                        </span>
+                      ))}
+                    </div>
+                  )}
                 </div>
+
+                {/* Bucket 2: Thiếu — cần bổ sung */}
+                <div className="space-y-1.5">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <div className="text-[11px] font-bold text-[var(--miss-text)] uppercase">
+                      2. Thiếu — cần bổ sung ({baremScan.missing.length})
+                    </div>
+                    <div className="flex flex-wrap items-center gap-1.5">
+                      {baremScan.missing.length > 0 && logError && (
+                        <button
+                          type="button"
+                          onClick={handleSaveMissingToErrors}
+                          className="crit-pill inline-flex cursor-pointer items-center gap-1 rounded-md px-2.5 py-0.5 text-[11px] font-bold transition hover:opacity-90"
+                        >
+                          <AlertCircle className="h-3 w-3" />
+                          <span>
+                            {savedMissingNotice ? 'Đã lưu vào Sổ tay lỗi!' : 'Lưu ý thiếu vào Sổ tay lỗi'}
+                          </span>
+                        </button>
+                      )}
+                      {primaryLesson && onNavigateToLesson && (
+                        <button
+                          type="button"
+                          onClick={() => onNavigateToLesson(primaryLesson.id)}
+                          className="accent-pill inline-flex cursor-pointer items-center gap-1 rounded-md px-2.5 py-0.5 text-[11px] font-semibold"
+                        >
+                          <BookOpen className="h-3 w-3" />
+                          <span>Ôn nhanh Bài {primaryLesson.code}</span>
+                        </button>
+                      )}
+                    </div>
+                  </div>
+                  {baremScan.missing.length === 0 ? (
+                    <p className="text-xs font-semibold text-[var(--match-text)]">
+                      ✓ Đã phủ đủ 100% từ khóa lõi của câu này!
+                    </p>
+                  ) : (
+                    <div className="flex flex-wrap gap-1.5">
+                      {baremScan.missing.map((item) => (
+                        <span
+                          key={item.keyword}
+                          className="miss-pill inline-flex items-center gap-1 rounded-md px-2.5 py-1 text-xs font-semibold"
+                        >
+                          <X className="h-3 w-3 shrink-0" />
+                          <span>{item.keyword}</span>
+                        </span>
+                      ))}
+                    </div>
+                  )}
+                </div>
+
+                {/* Bucket 3: Mốc / từ khóa ăn điểm cao */}
+                {(baremScan.bonusHit.length > 0 || baremScan.bonusMissing.length > 0) && (
+                  <div className="space-y-1.5 border-t border-[var(--border)] pt-3">
+                    <div className="flex items-center gap-1 text-[11px] font-bold text-[var(--brass-text)] uppercase">
+                      <Sparkles className="h-3 w-3" />
+                      3. Mốc năm &amp; cụm neo ăn điểm cao ({baremScan.bonusHit.length}/
+                      {baremScan.bonusHit.length + baremScan.bonusMissing.length})
+                    </div>
+                    <div className="flex flex-wrap gap-1.5">
+                      {baremScan.bonusHit.map((b) => (
+                        <span
+                          key={`bh-${b.keyword}`}
+                          className="match-pill font-mono-archival inline-flex items-center gap-1 rounded-md px-2 py-0.5 text-[11px] font-semibold"
+                        >
+                          <Check className="h-3 w-3" /> {b.keyword}
+                        </span>
+                      ))}
+                      {baremScan.bonusMissing.map((b) => (
+                        <span
+                          key={`bm-${b.keyword}`}
+                          className="unseen-pill font-mono-archival inline-flex items-center gap-1 rounded-md px-2 py-0.5 text-[11px] font-semibold"
+                        >
+                          + {b.keyword}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+                <p className="border-t border-[var(--border)] pt-2 text-[11px] italic text-[var(--text-muted)]">
+                  * Lưu ý: {baremScan.disclaimer}
+                </p>
               </div>
             )}
           </div>
 
-          {/* Barem Panel */}
+          {/* Full Barem Panel */}
           {showBarem && (
-            <div className="archival-card border-[var(--accent-bronze-border)] p-6">
-              <div className="flex items-center justify-between border-b border-[var(--border-ink)] pb-3">
-                <h4 className="font-serif-editorial text-lg font-bold text-[var(--accent-crimson)]">
+            <div className="archival-card archival-brass-top p-5 sm:p-6">
+              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border)] pb-3">
+                <h4 className="font-serif-editorial text-lg font-bold text-[var(--accent-text)]">
                   Đáp án chuẩn Barem — Câu {activeExam.number}
                 </h4>
                 <span className="text-xs text-[var(--text-muted)]">
@@ -663,9 +950,9 @@ export default function ExamWorkbenchModule({
               <div className="mt-4 space-y-5">
                 {activeExam.baremSections.map((sec, sIdx) => (
                   <div key={sIdx} className="space-y-2">
-                    <div className="flex items-center justify-between">
+                    <div className="flex items-center justify-between gap-2">
                       <h5 className="text-sm font-bold text-[var(--text-primary)]">{sec.title}</h5>
-                      <span className="font-mono-archival rounded bg-[var(--bg-subtle)] px-2 py-0.5 text-xs font-bold text-[var(--accent-crimson)]">
+                      <span className="font-mono-archival rounded border border-[var(--accent-border)] bg-[var(--accent-soft)] px-2 py-0.5 text-xs font-bold text-[var(--accent-text)]">
                         {sec.score}
                       </span>
                     </div>
@@ -679,15 +966,15 @@ export default function ExamWorkbenchModule({
                             key={key}
                             type="button"
                             onClick={() => toggleBaremItem(key)}
-                            className={`flex w-full cursor-pointer items-start justify-between gap-3 rounded-xl border p-3.5 text-left transition ${
+                            className={`flex w-full cursor-pointer items-start justify-between gap-3 rounded-lg border p-3.5 text-left transition ${
                               checked
-                                ? 'border-[var(--accent-emerald)]/50 bg-[var(--accent-emerald-bg)]/45'
-                                : 'border-[var(--border-ink)] bg-[var(--bg-subtle)]/50 hover:bg-[var(--bg-subtle)]'
+                                ? 'border-[var(--match-border)] bg-[var(--match-bg)]/65'
+                                : 'border-[var(--border)] bg-[var(--bg-subtle)]/50 hover:bg-[var(--bg-subtle)]'
                             }`}
                           >
                             <div className="flex items-start gap-2.5">
                               {checked ? (
-                                <CheckSquare className="mt-0.5 h-4 w-4 shrink-0 text-[var(--accent-emerald)]" />
+                                <CheckSquare className="mt-0.5 h-4 w-4 shrink-0 text-[var(--match-text)]" />
                               ) : (
                                 <Square className="mt-0.5 h-4 w-4 shrink-0 text-[var(--text-muted)]" />
                               )}
@@ -697,7 +984,7 @@ export default function ExamWorkbenchModule({
                             </div>
 
                             {item.points && (
-                              <span className="font-mono-archival shrink-0 rounded bg-[var(--accent-bronze-bg)] px-2 py-0.5 text-xs font-bold text-[var(--accent-bronze)]">
+                              <span className="brass-pill font-mono-archival shrink-0 rounded px-2 py-0.5 text-xs font-bold">
                                 +{item.points}
                               </span>
                             )}

@@ -1,11 +1,14 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
+  AlertCircle,
   ArrowRight,
   BookMarked,
   BookOpen,
   Calendar,
   Columns3,
   FileCheck2,
+  Printer,
+  ScrollText,
   Search,
   X,
 } from 'lucide-react';
@@ -14,80 +17,26 @@ import glossaryData from '../data/glossary.json';
 import timelineData from '../data/timeline.json';
 import comparisonsData from '../data/comparisons.json';
 import examBank from '../data/examBank.json';
+import { buildSearchIndex, searchIndex } from '../utils/searchEngine';
 
 const CATEGORY_META = {
-  lesson: { label: 'Bài học', icon: BookOpen, badgeClass: 'crimson-pill' },
-  exam: { label: 'Đề thi & Barem', icon: FileCheck2, badgeClass: 'emerald-pill' },
-  glossary: { label: 'Thuật ngữ', icon: BookMarked, badgeClass: 'barem-pill' },
-  timeline: { label: 'Niên biểu', icon: Calendar, badgeClass: 'barem-pill' },
-  compare: { label: 'So sánh', icon: Columns3, badgeClass: 'crimson-pill' },
+  lesson: { label: 'Bài học', icon: BookOpen, badgeClass: 'grade-11-pill' },
+  exam: { label: 'Đề thi & Barem', icon: FileCheck2, badgeClass: 'match-pill' },
+  glossary: { label: 'Thuật ngữ', icon: BookMarked, badgeClass: 'brass-pill' },
+  timeline: { label: 'Niên biểu', icon: Calendar, badgeClass: 'grade-12-pill' },
+  compare: { label: 'So sánh', icon: Columns3, badgeClass: 'accent-pill' },
+  errors: { label: 'Sổ tay lỗi', icon: AlertCircle, badgeClass: 'crit-pill' },
+  print: { label: 'Bản in A4', icon: Printer, badgeClass: 'brass-pill' },
+  strategy: { label: 'Chiến thuật', icon: ScrollText, badgeClass: 'grade-12-pill' },
 };
 
-const SEARCH_INDEX = (() => {
-  const items = [];
-
-  for (const l of microLessons) {
-    items.push({
-      uid: `lesson:${l.id}`,
-      kind: 'lesson',
-      id: l.id,
-      badge: `Bài ${l.code} • Lớp ${l.grade}`,
-      title: l.title,
-      subtitle: l.oneLineHook || l.topicTitle,
-      searchText: `${l.code} ${l.title} ${l.topicTitle} ${l.oneLineHook || ''} ${(l.step4BaremTraps?.keywords || []).join(' ')}`.toLowerCase(),
-    });
-  }
-
-  for (const e of examBank) {
-    items.push({
-      uid: `exam:${e.id}`,
-      kind: 'exam',
-      id: e.id,
-      badge: `Đề #${e.number} • ${e.maxScore}`,
-      title: e.questionTask,
-      subtitle: `${e.type} • ${(e.requiredKeywords || []).slice(0, 4).join(', ')}`,
-      searchText: `đề ${e.number} ${e.type} ${e.questionTask} ${e.sourceExcerpt || ''} ${(e.requiredKeywords || []).join(' ')}`.toLowerCase(),
-    });
-  }
-
-  for (const g of glossaryData) {
-    items.push({
-      uid: `glossary:${g.id}`,
-      kind: 'glossary',
-      id: g.id,
-      badge: g.gradeLabel,
-      title: g.term,
-      subtitle: g.plainMeaning || g.definition,
-      searchText: `${g.term} ${(g.aliases || []).join(' ')} ${g.plainMeaning || ''} ${g.definition}`.toLowerCase(),
-    });
-  }
-
-  for (const t of timelineData) {
-    items.push({
-      uid: `timeline:${t.id}`,
-      kind: 'timeline',
-      id: t.id,
-      badge: `${t.year} • Lớp ${t.grade}`,
-      title: t.title,
-      subtitle: t.memoryCue || t.summary,
-      searchText: `${t.year} ${t.title} ${t.memoryCue || ''} ${t.summary}`.toLowerCase(),
-    });
-  }
-
-  for (const c of comparisonsData) {
-    items.push({
-      uid: `compare:${c.id}`,
-      kind: 'compare',
-      id: c.id,
-      badge: `Cặp #${c.number}`,
-      title: c.title.replace(/^Cặp \d+:\s*/, ''),
-      subtitle: c.quickTakeaway || c.similarities,
-      searchText: `${c.title} ${c.quickTakeaway || ''} ${c.similarities}`.toLowerCase(),
-    });
-  }
-
-  return items;
-})();
+const SEARCH_INDEX = buildSearchIndex({
+  microLessons,
+  glossary: glossaryData,
+  timeline: timelineData,
+  comparisons: comparisonsData,
+  examBank,
+});
 
 function GlobalSearchDialog({ onClose, onSelect }) {
   const [query, setQuery] = useState('');
@@ -99,25 +48,7 @@ function GlobalSearchDialog({ onClose, onSelect }) {
     return () => window.clearTimeout(id);
   }, []);
 
-  const results = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    if (!q) {
-      // Default quick picks across all 5 categories
-      return [
-        ...SEARCH_INDEX.filter((x) => x.kind === 'lesson').slice(0, 4),
-        ...SEARCH_INDEX.filter((x) => x.kind === 'exam').slice(0, 2),
-        ...SEARCH_INDEX.filter((x) => x.kind === 'glossary').slice(0, 2),
-        ...SEARCH_INDEX.filter((x) => x.kind === 'timeline').slice(0, 2),
-        ...SEARCH_INDEX.filter((x) => x.kind === 'compare').slice(0, 2),
-      ];
-    }
-
-    const terms = q.split(/\s+/).filter(Boolean);
-    return SEARCH_INDEX.filter((item) => terms.every((t) => item.searchText.includes(t))).slice(
-      0,
-      24,
-    );
-  }, [query]);
+  const results = useMemo(() => searchIndex(SEARCH_INDEX, query, { limit: 24 }), [query]);
 
   const safeIndex = results.length > 0 ? Math.min(activeIndex, results.length - 1) : 0;
 
@@ -156,10 +87,13 @@ function GlobalSearchDialog({ onClose, onSelect }) {
         onClick={onClose}
       />
 
-      <div className="archival-card relative z-10 flex max-h-[78vh] w-full max-w-2xl flex-col overflow-hidden shadow-2xl">
+      <div
+        style={{ boxShadow: 'var(--shadow-overlay)' }}
+        className="archival-card archival-accent-top relative z-10 flex max-h-[78vh] w-full max-w-2xl flex-col overflow-hidden"
+      >
         {/* Search Input */}
-        <div className="flex items-center gap-2.5 border-b border-[var(--border-ink)] bg-[var(--bg-surface)] px-4 py-3">
-          <Search className="h-4 w-4 shrink-0 text-[var(--accent-crimson)]" />
+        <div className="flex items-center gap-2.5 border-b border-[var(--border)] bg-[var(--bg-surface)] px-4 py-3">
+          <Search className="h-4 w-4 shrink-0 text-[var(--accent-text)]" />
           <input
             ref={inputRef}
             type="text"
@@ -168,13 +102,13 @@ function GlobalSearchDialog({ onClose, onSelect }) {
               setQuery(e.target.value);
               setActiveIndex(0);
             }}
-            placeholder="Tìm trong 19 bài học, 30 thuật ngữ, 47 mốc năm, 8 so sánh, 18 đề thi..."
+            placeholder="Tìm không dấu (vd: chien tranh lanh, dien bien phu, hoi ty, so tay loi, in a4)..."
             className="w-full bg-transparent text-sm text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:outline-none"
           />
           <button
             type="button"
             onClick={onClose}
-            className="cursor-pointer rounded-md border border-[var(--border-ink)] bg-[var(--bg-subtle)] p-1 text-[var(--text-muted)] hover:text-[var(--text-primary)]"
+            className="cursor-pointer rounded-md border border-[var(--border)] bg-[var(--bg-subtle)] p-1 text-[var(--text-muted)] hover:text-[var(--text-primary)]"
             aria-label="Đóng tìm kiếm"
           >
             <X className="h-3.5 w-3.5" />
@@ -190,7 +124,7 @@ function GlobalSearchDialog({ onClose, onSelect }) {
           ) : (
             <div className="space-y-1">
               {results.map((item, idx) => {
-                const meta = CATEGORY_META[item.kind];
+                const meta = CATEGORY_META[item.kind] || CATEGORY_META.lesson;
                 const Icon = meta.icon;
                 const active = idx === safeIndex;
 
@@ -203,14 +137,14 @@ function GlobalSearchDialog({ onClose, onSelect }) {
                       onSelect(item);
                       onClose();
                     }}
-                    className={`flex w-full cursor-pointer items-center justify-between gap-3 rounded-xl px-3 py-2.5 text-left transition ${
+                    className={`flex w-full cursor-pointer items-center justify-between gap-3 rounded-lg px-3 py-2.5 text-left transition ${
                       active
-                        ? 'bg-[var(--bg-subtle)] ring-1 ring-[var(--accent-crimson)]'
+                        ? 'bg-[var(--bg-subtle)] ring-1 ring-[var(--border-strong)]'
                         : 'hover:bg-[var(--bg-subtle)]/60'
                     }`}
                   >
                     <div className="flex min-w-0 items-start gap-2.5">
-                      <Icon className="mt-0.5 h-4 w-4 shrink-0 text-[var(--accent-crimson)]" />
+                      <Icon className="mt-0.5 h-4 w-4 shrink-0 text-[var(--accent-text)]" />
                       <div className="min-w-0">
                         <div className="flex flex-wrap items-center gap-1.5">
                           <span
@@ -233,7 +167,7 @@ function GlobalSearchDialog({ onClose, onSelect }) {
 
                     <ArrowRight
                       className={`h-3.5 w-3.5 shrink-0 transition ${
-                        active ? 'text-[var(--accent-crimson)]' : 'text-[var(--text-muted)]'
+                        active ? 'text-[var(--accent-text)]' : 'text-[var(--text-muted)]'
                       }`}
                     />
                   </button>
@@ -244,8 +178,8 @@ function GlobalSearchDialog({ onClose, onSelect }) {
         </div>
 
         {/* Footer Hints */}
-        <div className="flex items-center justify-between border-t border-[var(--border-ink)] bg-[var(--bg-subtle)]/70 px-4 py-2 text-[11px] text-[var(--text-muted)]">
-          <span>↑↓ Di chuyển • Enter Mở ngay • Esc Đóng</span>
+        <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[var(--border)] bg-[var(--bg-subtle)]/70 px-4 py-2 text-[11px] text-[var(--text-muted)]">
+          <span>↑↓ Di chuyển • Enter Mở ngay • Esc Đóng • Hỗ trợ gõ không dấu</span>
           <span className="font-mono-archival">19 Bài • 30 Từ • 47 Mốc • 8 Cặp • 18 Đề</span>
         </div>
       </div>

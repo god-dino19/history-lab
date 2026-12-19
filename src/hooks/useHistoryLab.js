@@ -1,4 +1,22 @@
-import { useEffect, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
+import microLessons from '../data/microLessons.json';
+import glossaryData from '../data/glossary.json';
+import lessonRelations from '../data/lessonRelations.json';
+import {
+  computeReadinessMetrics,
+  getExamCountdown,
+  hydrateSrsStore,
+  recordSrsReview,
+  SRS_STORAGE_KEY,
+  toGlossaryLegacyStatus,
+  toLessonLegacyStatus,
+} from '../utils/srsEngine';
+import {
+  buildUnifiedErrorList,
+  ERROR_NOTEBOOK_KEY,
+  markErrorResolved,
+  recordErrorEntry,
+} from '../utils/drillGenerator';
 
 const STORAGE_KEYS = {
   theme: 'history_lab_theme',
@@ -10,6 +28,8 @@ const STORAGE_KEYS = {
   examDrafts: 'history_lab_exam_drafts',
   examScope: 'history_lab_exam_scope',
   lessonViewMode: 'history_lab_lesson_view_mode',
+  srsStore: SRS_STORAGE_KEY,
+  errorNotebook: ERROR_NOTEBOOK_KEY,
 };
 
 export const EXAM_LEVELS = [
@@ -125,6 +145,21 @@ export function useHistoryLab() {
     readJson(STORAGE_KEYS.examDrafts, {}),
   );
 
+  const [srsStore, setSrsStore] = useState(() =>
+    hydrateSrsStore({
+      rawSrsStore: readJson(STORAGE_KEYS.srsStore, {}),
+      lessonMastery: buildInitialMastery(),
+      glossaryStatus: readJson(STORAGE_KEYS.glossaryStatus, {}),
+      lessons: microLessons,
+      glossary: glossaryData,
+    }),
+  );
+
+  const [errorStore, setErrorStore] = useState(() => {
+    const saved = readJson(STORAGE_KEYS.errorNotebook, {});
+    return saved && typeof saved === 'object' && !Array.isArray(saved) ? saved : {};
+  });
+
   useEffect(() => {
     const root = document.documentElement;
     if (darkMode) {
@@ -203,8 +238,25 @@ export function useHistoryLab() {
     }
   }, [examDrafts]);
 
-  const setLessonMasteryStatus = (lessonId, status) => {
-    const nextStatus = VALID_MASTERY.includes(status) ? status : 'unseen';
+  useEffect(() => {
+    try {
+      window.localStorage.setItem(STORAGE_KEYS.srsStore, JSON.stringify(srsStore));
+    } catch {
+      // ignore
+    }
+  }, [srsStore]);
+
+  useEffect(() => {
+    try {
+      window.localStorage.setItem(STORAGE_KEYS.errorNotebook, JSON.stringify(errorStore));
+    } catch {
+      // ignore
+    }
+  }, [errorStore]);
+
+  const setLessonMasteryStatus = useCallback((lessonId, status) => {
+    const legacyStatus = toLessonLegacyStatus(status);
+    const nextStatus = VALID_MASTERY.includes(legacyStatus) ? legacyStatus : 'unseen';
     setLessonMastery((prev) => {
       const next = { ...prev, [lessonId]: nextStatus };
       const masteredList = Object.entries(next)
@@ -213,22 +265,40 @@ export function useHistoryLab() {
       setCompletedLessons(masteredList);
       return next;
     });
-  };
+    setSrsStore((prev) => {
+      const key = `lesson:${lessonId}`;
+      return {
+        ...prev,
+        [key]: recordSrsReview(prev[key], nextStatus, Date.now()),
+      };
+    });
+  }, []);
 
-  const toggleLessonComplete = (lessonId) => {
-    const current = lessonMastery[lessonId] || 'unseen';
-    setLessonMasteryStatus(lessonId, current === 'mastered' ? 'unseen' : 'mastered');
-  };
+  const toggleLessonComplete = useCallback(
+    (lessonId) => {
+      const current = lessonMastery[lessonId] || 'unseen';
+      setLessonMasteryStatus(lessonId, current === 'mastered' ? 'unseen' : 'mastered');
+    },
+    [lessonMastery, setLessonMasteryStatus],
+  );
 
-  const setTermStatus = (termId, status) => {
-    setGlossaryStatus((prev) => ({ ...prev, [termId]: status }));
-  };
+  const setTermStatus = useCallback((termId, status) => {
+    const legacyStatus = toGlossaryLegacyStatus(status);
+    setGlossaryStatus((prev) => ({ ...prev, [termId]: legacyStatus }));
+    setSrsStore((prev) => {
+      const key = `glossary:${termId}`;
+      return {
+        ...prev,
+        [key]: recordSrsReview(prev[key], legacyStatus, Date.now()),
+      };
+    });
+  }, []);
 
-  const toggleChecklistItem = (ruleId) => {
+  const toggleChecklistItem = useCallback((ruleId) => {
     setUiuxChecklist((prev) => ({ ...prev, [ruleId]: !prev[ruleId] }));
-  };
+  }, []);
 
-  const updateExamDraft = (examId, field, value) => {
+  const updateExamDraft = useCallback((examId, field, value) => {
     setExamDrafts((prev) => ({
       ...prev,
       [examId]: {
@@ -236,11 +306,64 @@ export function useHistoryLab() {
         [field]: value,
       },
     }));
-  };
+  }, []);
 
-  const exportData = () => {
+  const logError = useCallback((payload) => {
+    setErrorStore((prev) => recordErrorEntry(prev, payload, Date.now()));
+  }, []);
+
+  const toggleErrorResolved = useCallback(
+    (entryId, resolved = true) => {
+      setErrorStore((prev) => markErrorResolved(prev, entryId, resolved));
+      if (resolved && typeof entryId === 'string' && entryId.startsWith('flashcard:')) {
+        const termId = entryId.slice('flashcard:'.length);
+        if (termId) {
+          setTermStatus(termId, 'mastered');
+        }
+      }
+    },
+    [setTermStatus],
+  );
+
+  const unifiedErrors = useMemo(
+    () =>
+      buildUnifiedErrorList({
+        errorStore,
+        glossaryStatus,
+        glossary: glossaryData,
+        lessonRelations,
+        includeResolved: false,
+      }),
+    [errorStore, glossaryStatus],
+  );
+
+  const allErrorsWithResolved = useMemo(
+    () =>
+      buildUnifiedErrorList({
+        errorStore,
+        glossaryStatus,
+        glossary: glossaryData,
+        lessonRelations,
+        includeResolved: true,
+      }),
+    [errorStore, glossaryStatus],
+  );
+
+  const readiness = useMemo(
+    () =>
+      computeReadinessMetrics({
+        lessons: microLessons,
+        glossary: glossaryData,
+        srsStore,
+      }),
+    [srsStore],
+  );
+
+  const countdown = useMemo(() => getExamCountdown(), []);
+
+  const exportData = useCallback(() => {
     const payload = {
-      version: 2,
+      version: 3,
       exportedAt: new Date().toISOString(),
       level,
       examScope,
@@ -250,6 +373,8 @@ export function useHistoryLab() {
       glossaryStatus,
       uiuxChecklist,
       examDrafts,
+      srsStore,
+      errorStore,
       checkedBarem: readJson('history_lab_checked_barem', {}),
     };
     const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
@@ -259,18 +384,34 @@ export function useHistoryLab() {
     a.download = `history-lab-backup-${new Date().toISOString().slice(0, 10)}.json`;
     a.click();
     URL.revokeObjectURL(url);
-  };
+  }, [
+    level,
+    examScope,
+    lessonViewMode,
+    lessonMastery,
+    completedLessons,
+    glossaryStatus,
+    uiuxChecklist,
+    examDrafts,
+    srsStore,
+    errorStore,
+  ]);
 
-  const importData = (jsonText) => {
+  const importData = useCallback((jsonText) => {
     const data = JSON.parse(jsonText);
+    if (!data || typeof data !== 'object') {
+      throw new Error('Tệp JSON không hợp lệ.');
+    }
+
     if (data.level && EXAM_LEVELS.some((l) => l.id === data.level)) setLevel(data.level);
     if (data.examScope && VALID_SCOPES.includes(data.examScope)) setExamScope(data.examScope);
     if (data.lessonViewMode && VALID_VIEW_MODES.includes(data.lessonViewMode)) {
       setLessonViewMode(data.lessonViewMode);
     }
 
+    let nextMastery = lessonMastery;
     if (data.lessonMastery && typeof data.lessonMastery === 'object') {
-      const nextMastery = { ...data.lessonMastery };
+      nextMastery = { ...data.lessonMastery };
       if (Array.isArray(data.completedLessons)) {
         for (const id of data.completedLessons) {
           if (!nextMastery[id] || nextMastery[id] === 'unseen') {
@@ -289,12 +430,15 @@ export function useHistoryLab() {
       for (const id of data.completedLessons) {
         migrated[id] = 'mastered';
       }
+      nextMastery = migrated;
       setLessonMastery(migrated);
       setCompletedLessons(data.completedLessons);
     }
 
+    let nextGlossary = glossaryStatus;
     if (data.glossaryStatus && typeof data.glossaryStatus === 'object') {
-      setGlossaryStatus(data.glossaryStatus);
+      nextGlossary = data.glossaryStatus;
+      setGlossaryStatus(nextGlossary);
     }
     if (data.uiuxChecklist && typeof data.uiuxChecklist === 'object') {
       setUiuxChecklist(data.uiuxChecklist);
@@ -302,6 +446,19 @@ export function useHistoryLab() {
     if (data.examDrafts && typeof data.examDrafts === 'object') {
       setExamDrafts(data.examDrafts);
     }
+    if (data.errorStore && typeof data.errorStore === 'object' && !Array.isArray(data.errorStore)) {
+      setErrorStore(data.errorStore);
+    }
+    setSrsStore(
+      hydrateSrsStore({
+        rawSrsStore: data.srsStore && typeof data.srsStore === 'object' ? data.srsStore : {},
+        lessonMastery: nextMastery,
+        glossaryStatus: nextGlossary,
+        lessons: microLessons,
+        glossary: glossaryData,
+      }),
+    );
+
     if (data.checkedBarem && typeof data.checkedBarem === 'object') {
       try {
         window.localStorage.setItem('history_lab_checked_barem', JSON.stringify(data.checkedBarem));
@@ -309,7 +466,12 @@ export function useHistoryLab() {
         // ignore
       }
     }
-  };
+
+    return {
+      ok: true,
+      version: data.version || 1,
+    };
+  }, [glossaryStatus, lessonMastery]);
 
   return {
     darkMode,
@@ -330,6 +492,15 @@ export function useHistoryLab() {
     toggleChecklistItem,
     examDrafts,
     updateExamDraft,
+    srsStore,
+    readiness,
+    countdown,
+    errorStore,
+    unifiedErrors,
+    allErrorsWithResolved,
+    activeErrorCount: unifiedErrors.length,
+    logError,
+    toggleErrorResolved,
     exportData,
     importData,
   };

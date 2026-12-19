@@ -173,7 +173,7 @@ export default function GlossaryHighlighter({ text = '', className = '' }) {
           className={`leading-relaxed ${line.isBullet ? 'flex items-start gap-2' : ''}`}
         >
           {line.isBullet && (
-            <span className="font-mono-archival mt-1 shrink-0 text-xs font-bold text-[var(--accent-bronze)]">
+            <span className="font-mono-archival mt-1 shrink-0 text-xs font-bold text-[var(--brass)]">
               •
             </span>
           )}
@@ -195,8 +195,8 @@ export default function GlossaryHighlighter({ text = '', className = '' }) {
                   }}
                   className={`inline cursor-pointer rounded-xs border-b border-dashed px-0.5 font-medium transition ${
                     isOpen
-                      ? 'border-[var(--accent-bronze)] bg-[var(--accent-bronze-bg)] text-[var(--accent-bronze)]'
-                      : 'border-[var(--accent-bronze)] text-[var(--text-primary)] hover:bg-[var(--accent-bronze-bg)]/60'
+                      ? 'border-[var(--brass)] bg-[var(--brass-soft)] text-[var(--brass-text)]'
+                      : 'border-[var(--brass)] text-[var(--text-primary)] hover:bg-[var(--brass-soft)]'
                   }`}
                   title={`Thuật ngữ: ${tok.termObj.term}`}
                 >
@@ -226,16 +226,17 @@ export default function GlossaryHighlighter({ text = '', className = '' }) {
             width: `${activePopover.width}px`,
             transform: activePopover.showAbove ? 'translateY(-100%)' : 'none',
             zIndex: 60,
+            boxShadow: 'var(--shadow-overlay)',
           }}
-          className="archival-card border-[var(--accent-bronze-border)] p-3.5 text-left shadow-xl"
+          className="archival-card archival-brass-top p-3.5 text-left"
         >
           <div className="flex items-start justify-between gap-2">
-            <div className="flex items-center gap-1.5">
-              <BookMarked className="h-3.5 w-3.5 shrink-0 text-[var(--accent-bronze)]" />
+            <div className="flex flex-wrap items-center gap-1.5">
+              <BookMarked className="h-3.5 w-3.5 shrink-0 text-[var(--brass)]" />
               <span className="font-serif-editorial text-sm font-bold text-[var(--text-primary)]">
                 {activePopover.termObj.term}
               </span>
-              <span className="barem-pill font-mono-archival rounded px-1.5 py-0.5 text-[10px] font-semibold">
+              <span className="brass-pill font-mono-archival rounded px-1.5 py-0.5 text-[10px] font-semibold">
                 {activePopover.termObj.gradeLabel}
               </span>
             </div>
@@ -254,11 +255,11 @@ export default function GlossaryHighlighter({ text = '', className = '' }) {
           </p>
 
           {activePopover.expanded && (
-            <div className="mt-2.5 space-y-2 border-t border-[var(--border-ink)] pt-2 text-xs leading-relaxed">
+            <div className="mt-2.5 space-y-2 border-t border-[var(--border)] pt-2 text-xs leading-relaxed">
               <p className="text-[var(--text-secondary)]">{activePopover.termObj.definition}</p>
               {activePopover.termObj.examUsage && (
-                <div className="rounded-lg border border-[var(--accent-emerald-border)] bg-[var(--accent-emerald-bg)]/50 px-2.5 py-1.5 text-[11px] text-[var(--text-primary)]">
-                  <strong className="text-[var(--accent-emerald)]">Câu mẫu ăn điểm: </strong>
+                <div className="rounded-lg border border-[var(--match-border)] bg-[var(--match-bg)] px-2.5 py-1.5 text-[11px] text-[var(--match-text)]">
+                  <strong className="font-bold">Câu mẫu ăn điểm: </strong>
                   {activePopover.termObj.examUsage}
                 </div>
               )}
@@ -272,7 +273,7 @@ export default function GlossaryHighlighter({ text = '', className = '' }) {
                 prev ? { ...prev, pinned: true, expanded: !prev.expanded } : null,
               )
             }
-            className="mt-2 inline-flex cursor-pointer items-center gap-1 text-[11px] font-semibold text-[var(--accent-bronze)] hover:underline"
+            className="mt-2 inline-flex cursor-pointer items-center gap-1 text-[11px] font-semibold text-[var(--brass-text)] hover:underline"
           >
             {activePopover.expanded ? (
               <>

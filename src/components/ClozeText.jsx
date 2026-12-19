@@ -46,7 +46,7 @@ export default function ClozeText({
           return (
             <strong
               key={seg.id}
-              className="barem-pill mx-0.5 inline-block rounded-md px-1.5 py-0.5 text-[0.92em] font-semibold"
+              className="brass-pill mx-0.5 inline-block rounded-md px-1.5 py-0.5 text-[0.92em] font-semibold"
             >
               {seg.value}
             </strong>
@@ -63,7 +63,7 @@ export default function ClozeText({
               type="button"
               onClick={() => handleToggle(seg.id)}
               title="Bấm để che lại từ khóa này"
-              className="emerald-pill mx-0.5 inline-flex cursor-pointer items-center gap-1 rounded-md px-2 py-0.5 text-[0.92em] font-semibold transition hover:opacity-85"
+              className="match-pill mx-0.5 inline-flex cursor-pointer items-center gap-1 rounded-md px-2 py-0.5 text-[0.92em] font-semibold transition hover:opacity-85"
             >
               <Check className="h-3 w-3 shrink-0" />
               <span>{seg.value}</span>
@@ -78,7 +78,7 @@ export default function ClozeText({
             onClick={() => handleToggle(seg.id)}
             style={{ minWidth: `${approxRem}rem` }}
             title="Tự nhẩm trong đầu rồi bấm để lật từ khóa Barem"
-            className="font-mono-archival mx-0.5 inline-flex cursor-pointer items-center justify-center rounded-md border border-dashed border-[var(--accent-bronze)] bg-[var(--accent-bronze-bg)]/70 px-2 py-0.5 text-xs font-bold text-[var(--accent-bronze)] transition hover:bg-[var(--accent-bronze-bg)]"
+            className="font-mono-archival mx-0.5 inline-flex cursor-pointer items-center justify-center rounded-md border border-dashed border-[var(--brass)] bg-[var(--brass-soft)] px-2 py-0.5 text-xs font-bold text-[var(--brass-text)] transition hover:opacity-90"
           >
             [ ? ••• ]
           </button>

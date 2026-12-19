@@ -25,11 +25,13 @@ import {
   Zap,
 } from 'lucide-react';
 import microLessons from '../data/microLessons.json';
+import glossaryData from '../data/glossary.json';
 import lessonRelations from '../data/lessonRelations.json';
 import timelineData from '../data/timeline.json';
 import comparisonsData from '../data/comparisons.json';
 import examBank from '../data/examBank.json';
 import { levelRank } from '../hooks/useHistoryLab';
+import { buildDailySprintQueue, isSrsItemDue } from '../utils/srsEngine';
 import GlossaryHighlighter from '../components/GlossaryHighlighter';
 import ClozeText from '../components/ClozeText';
 import { extractClozeIdsFromList } from '../utils/cloze';
@@ -51,20 +53,41 @@ const VIEW_MODES = [
 const MASTERY_META = {
   unseen: {
     label: 'Chưa học',
-    badgeClass: 'border border-[var(--border-ink)] bg-[var(--bg-subtle)] text-[var(--text-muted)]',
+    badgeClass: 'unseen-pill',
     icon: Circle,
   },
   shaky: {
     label: 'Mơ hồ',
-    badgeClass: 'barem-pill',
+    badgeClass: 'miss-pill',
     icon: HelpCircle,
   },
   mastered: {
     label: 'Thuộc cứng',
-    badgeClass: 'emerald-pill',
+    badgeClass: 'match-pill',
     icon: CheckCircle2,
   },
 };
+
+function gradeCardClass(grade) {
+  if (grade === '11') return 'grade-11-card';
+  if (grade === '12') return 'grade-12-card';
+  if (grade === '10') return 'grade-10-card';
+  return 'archival-index-card';
+}
+
+function gradePillClass(grade) {
+  if (grade === '11') return 'grade-11-pill';
+  if (grade === '12') return 'grade-12-pill';
+  if (grade === '10') return 'grade-10-pill';
+  return 'accent-pill';
+}
+
+function gradeActiveChipClass(id) {
+  if (id === '11') return 'grade-11-active';
+  if (id === '12') return 'grade-12-active';
+  if (id === '10') return 'grade-10-active';
+  return 'bg-[var(--accent)] font-bold text-[var(--accent-on)]';
+}
 
 const LEVEL_LABELS = {
   CAP_TRUONG: 'Cấp Trường',
@@ -80,11 +103,17 @@ export default function MicroLessonsModule({
   setLessonViewMode,
   lessonMastery = {},
   setLessonMasteryStatus,
+  srsStore = {},
+  readiness = null,
+  countdown = null,
   initialLessonId = null,
   onNavigateToExam,
+  onNavigateToArena,
+  onOpenPrintPack,
 }) {
   const [searchQuery, setSearchQuery] = useState('');
   const [shakyOnly, setShakyOnly] = useState(false);
+  const [sprintMode, setSprintMode] = useState('45m'); // '45m' | '15m'
   const [activeLessonId, setActiveLessonId] = useState(initialLessonId);
   const [printSheetMode, setPrintSheetMode] = useState(false);
 
@@ -138,12 +167,32 @@ export default function MicroLessonsModule({
     return { total, mastered, shaky, unseen };
   }, [scopeLessons, lessonMastery]);
 
-  // Smart 15-minute queue: up to 3 lessons prioritizing 'shaky', then 'unseen'
-  const dailyQueue = useMemo(() => {
-    const shakyList = scopeLessons.filter((l) => (lessonMastery[l.id] || 'unseen') === 'shaky');
-    const unseenList = scopeLessons.filter((l) => (lessonMastery[l.id] || 'unseen') === 'unseen');
-    return [...shakyList, ...unseenList].slice(0, 3);
-  }, [scopeLessons, lessonMastery]);
+  // Smart SRS Daily Sprint Queue (45m / 15m) weighted by active tier, due urgency & Grade 11 core bonus
+  const sprintQueue = useMemo(
+    () =>
+      buildDailySprintQueue({
+        lessons: microLessons,
+        glossary: glossaryData,
+        exams: examBank,
+        lessonRelations,
+        srsStore,
+        level,
+        examScope,
+        mode: sprintMode,
+      }),
+    [srsStore, level, examScope, sprintMode],
+  );
+
+  const launchSprintItem = (item) => {
+    if (!item) return;
+    if (item.kind === 'lesson') {
+      openLesson(item.id);
+    } else if (item.kind === 'exam') {
+      onNavigateToExam?.(item.id);
+    } else if (item.kind === 'glossary') {
+      onNavigateToArena?.('glossary', item.id);
+    }
+  };
 
   const filteredLessons = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
@@ -236,12 +285,12 @@ export default function MicroLessonsModule({
     return (
       <div className="space-y-6">
         {/* Sticky Reader Control Bar */}
-        <div className="sticky top-15 z-20 -mx-4 border-b border-[var(--border-ink)] bg-[var(--bg-canvas)]/95 px-4 py-2.5 backdrop-blur-md sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8">
+        <div className="sticky top-14 lg:top-15 z-20 -mx-4 border-b border-[var(--border)] bg-[var(--bg-page)]/95 px-4 py-2.5 backdrop-blur-md sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8">
           <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2.5">
             <button
               type="button"
               onClick={() => setActiveLessonId(null)}
-              className="inline-flex cursor-pointer items-center gap-1.5 rounded-lg border border-[var(--border-ink)] bg-[var(--bg-surface)] px-3 py-1.5 text-xs font-semibold text-[var(--text-secondary)] transition hover:bg-[var(--bg-subtle)] hover:text-[var(--text-primary)]"
+              className="inline-flex cursor-pointer items-center gap-1.5 rounded-lg border border-[var(--border)] bg-[var(--bg-surface)] px-3 py-1.5 text-xs font-semibold text-[var(--text-secondary)] transition hover:bg-[var(--bg-subtle)] hover:text-[var(--text-primary)]"
             >
               <ArrowLeft className="h-3.5 w-3.5" />
               <span>Danh sách bài</span>
@@ -249,7 +298,7 @@ export default function MicroLessonsModule({
 
             {/* 3 View Modes Switcher */}
             <div
-              className="flex flex-wrap items-center rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)] p-1"
+              className="flex flex-wrap items-center rounded-lg border border-[var(--border)] bg-[var(--bg-subtle)] p-1"
               role="group"
               aria-label="Chế độ đọc bài học"
             >
@@ -263,7 +312,7 @@ export default function MicroLessonsModule({
                     title={m.desc}
                     className={`cursor-pointer rounded-lg px-2.5 py-1 text-xs font-semibold whitespace-nowrap transition ${
                       active
-                        ? 'bg-[var(--accent-crimson)] text-white shadow-xs'
+                        ? 'bg-[var(--accent)] font-bold text-[var(--accent-on)]'
                         : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
                     }`}
                   >
@@ -285,8 +334,8 @@ export default function MicroLessonsModule({
                 }
                 className={`inline-flex cursor-pointer items-center gap-1 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition ${
                   masteryStatus === 'shaky'
-                    ? 'barem-pill shadow-xs'
-                    : 'border-[var(--border-ink)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)]'
+                    ? 'brass-pill shadow-xs'
+                    : 'border-[var(--border)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)]'
                 }`}
               >
                 <HelpCircle className="h-3.5 w-3.5" />
@@ -303,8 +352,8 @@ export default function MicroLessonsModule({
                 }
                 className={`inline-flex cursor-pointer items-center gap-1 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition ${
                   masteryStatus === 'mastered'
-                    ? 'emerald-pill shadow-xs'
-                    : 'border-[var(--border-ink)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)]'
+                    ? 'match-pill shadow-xs'
+                    : 'border-[var(--border)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)]'
                 }`}
               >
                 <CheckCircle2 className="h-3.5 w-3.5" />
@@ -328,14 +377,14 @@ export default function MicroLessonsModule({
                     key={sec.id}
                     type="button"
                     onClick={() => scrollToSection(sec.id)}
-                    className="block w-full cursor-pointer rounded-lg px-2.5 py-1.5 text-left text-xs font-medium text-[var(--text-secondary)] transition hover:bg-[var(--bg-subtle)] hover:text-[var(--accent-crimson)]"
+                    className="block w-full cursor-pointer rounded-lg px-2.5 py-1.5 text-left text-xs font-medium text-[var(--text-secondary)] transition hover:bg-[var(--bg-subtle)] hover:text-[var(--accent-text)]"
                   >
                     {sec.label}
                   </button>
                 ))}
               </nav>
 
-              <div className="border-t border-[var(--border-ink)] pt-3 text-[11px] text-[var(--text-muted)]">
+              <div className="border-t border-[var(--border)] pt-3 text-[11px] text-[var(--text-muted)]">
                 <div className="flex items-center justify-between">
                   <span>Thời lượng đọc:</span>
                   <strong className="font-mono-archival text-[var(--text-primary)]">
@@ -344,7 +393,7 @@ export default function MicroLessonsModule({
                 </div>
                 <div className="mt-1 flex items-center justify-between">
                   <span>Từ khóa Barem:</span>
-                  <strong className="font-mono-archival text-[var(--accent-bronze)]">
+                  <strong className="font-mono-archival text-[var(--brass-text)]">
                     {activeLesson.step4BaremTraps?.keywords?.length || 0} cụm
                   </strong>
                 </div>
@@ -354,10 +403,10 @@ export default function MicroLessonsModule({
 
           {/* Lesson Content Column */}
           <div className="space-y-6 xl:col-span-9">
-            {/* Lesson Title Banner */}
-            <header className="archival-card p-6">
+            {/* Lesson Title Banner — Color-coded by grade */}
+            <header className={`archival-card ${gradeCardClass(activeLesson.grade)} p-5 sm:p-6`}>
               <div className="flex flex-wrap items-center gap-2">
-                <span className="crimson-pill font-mono-archival rounded px-2.5 py-0.5 text-xs font-bold">
+                <span className={`${gradePillClass(activeLesson.grade)} font-mono-archival rounded px-2.5 py-0.5 text-xs font-bold`}>
                   Bài {activeLesson.code} • Lớp {activeLesson.grade}
                 </span>
                 <span className="text-xs font-medium text-[var(--text-muted)]">
@@ -376,16 +425,16 @@ export default function MicroLessonsModule({
             {activeLesson.cheatSheet?.examPatterns?.length > 0 && (
               <section
                 id="sec-target"
-                className="scroll-mt-32 rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)]/75 p-5"
+                className="scroll-mt-32 rounded-lg border border-[var(--border)] bg-[var(--bg-subtle)]/75 p-5"
               >
-                <div className="flex items-center gap-2 text-xs font-bold tracking-wider text-[var(--accent-crimson)] uppercase">
+                <div className="flex items-center gap-2 text-xs font-bold tracking-wider text-[var(--accent-text)] uppercase">
                   <Target className="h-4 w-4" />
                   Khối 0 • Đích đề thi HSG thường hỏi bài này như thế nào?
                 </div>
                 <ul className="mt-2.5 space-y-1.5 text-xs leading-relaxed text-[var(--text-primary)] sm:text-sm">
                   {activeLesson.cheatSheet.examPatterns.map((pat, idx) => (
                     <li key={idx} className="flex items-start gap-2">
-                      <span className="font-mono-archival mt-0.5 text-xs font-bold text-[var(--accent-crimson)]">
+                      <span className="font-mono-archival mt-0.5 text-xs font-bold text-[var(--accent-text)]">
                         {idx + 1}.
                       </span>
                       <span>{pat}</span>
@@ -397,18 +446,18 @@ export default function MicroLessonsModule({
 
             {/* BLOCK 1: Bản chất 10 giây & Công thức nhớ */}
             <section id="sec-hook" className="archival-card scroll-mt-32 space-y-4 p-6">
-              <div className="flex items-center gap-2 text-xs font-bold tracking-wider text-[var(--accent-bronze)] uppercase">
+              <div className="flex items-center gap-2 text-xs font-bold tracking-wider text-[var(--brass-text)] uppercase">
                 <Sparkles className="h-4 w-4" />
                 Khối 1 • Bản chất 10 giây &amp; Công thức neo trí nhớ
               </div>
 
-              <p className="font-serif-editorial text-lg font-semibold leading-relaxed text-[var(--text-primary)] sm:text-xl">
+              <blockquote className="archival-brass-rule rounded-r-lg px-4 py-3 font-serif-editorial text-lg font-semibold leading-relaxed text-[var(--text-primary)] sm:text-xl">
                 &ldquo;{activeLesson.oneLineHook}&rdquo;
-              </p>
+              </blockquote>
 
               {activeLesson.memoryFormula && (
-                <div className="rounded-xl border border-[var(--accent-bronze-border)] bg-[var(--accent-bronze-bg)]/55 p-4">
-                  <div className="font-mono-archival text-[11px] font-bold tracking-wider text-[var(--accent-bronze)] uppercase">
+                <div className="rounded-lg border border-[var(--brass-border)] bg-[var(--brass-soft)]/55 p-4">
+                  <div className="font-mono-archival text-[11px] font-bold tracking-wider text-[var(--brass-text)] uppercase">
                     Công thức khung xương toàn bài
                   </div>
                   <div className="font-mono-archival mt-1 text-xs font-bold leading-relaxed text-[var(--text-primary)] sm:text-sm">
@@ -422,7 +471,7 @@ export default function MicroLessonsModule({
             {activeLesson.visualFlow?.length > 0 && (
               <section id="sec-flow" className="archival-card scroll-mt-32 space-y-4 p-6">
                 <div className="flex items-center justify-between gap-2">
-                  <div className="flex items-center gap-2 text-xs font-bold tracking-wider text-[var(--accent-crimson)] uppercase">
+                  <div className="flex items-center gap-2 text-xs font-bold tracking-wider text-[var(--accent-text)] uppercase">
                     <Layers className="h-4 w-4" />
                     Khối 2 • Sơ đồ Nhân – Quả 4 Bước
                   </div>
@@ -437,17 +486,17 @@ export default function MicroLessonsModule({
             {/* BLOCK 3: Tờ Phao 60 giây (ClozeText) */}
             <section
               id="sec-cheatsheet"
-              className="archival-card scroll-mt-32 border-[var(--accent-bronze-border)] p-6"
+              className="archival-card archival-brass-top scroll-mt-32 p-5 sm:p-6"
             >
               <div className="flex flex-wrap items-center justify-between gap-2">
-                <div className="flex items-center gap-2 text-xs font-bold tracking-wider text-[var(--accent-bronze)] uppercase">
+                <div className="flex items-center gap-2 text-xs font-bold tracking-wider text-[var(--brass-text)] uppercase">
                   <Zap className="h-4 w-4" />
                   Khối 3 • Tờ Phao 60 giây (Khung xương ăn điểm 0,25đ)
                 </div>
 
                 {lessonViewMode === 'recall' ? (
                   <div className="flex flex-wrap items-center gap-2">
-                    <span className="emerald-pill font-mono-archival rounded-full px-3 py-1 text-xs font-bold tabular-nums">
+                    <span className="match-pill font-mono-archival rounded-full px-3 py-1 text-xs font-bold tabular-nums">
                       Đã tự nhớ {revealedClozeCount} / {allClozeIds.length} từ khóa
                     </span>
                     <button
@@ -461,7 +510,7 @@ export default function MicroLessonsModule({
                           setClozeRevealedMap(full);
                         }
                       }}
-                      className="inline-flex cursor-pointer items-center gap-1 rounded-lg border border-[var(--border-ink)] bg-[var(--bg-subtle)] px-2.5 py-1 text-xs font-semibold text-[var(--text-primary)] hover:bg-[var(--bg-hover)]"
+                      className="inline-flex cursor-pointer items-center gap-1 rounded-lg border border-[var(--border)] bg-[var(--bg-subtle)] px-2.5 py-1 text-xs font-semibold text-[var(--text-primary)] hover:bg-[var(--bg-hover)]"
                     >
                       {allClozeRevealed ? (
                         <>
@@ -478,7 +527,7 @@ export default function MicroLessonsModule({
                   <button
                     type="button"
                     onClick={() => handleSelectViewMode('recall')}
-                    className="barem-pill inline-flex cursor-pointer items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-semibold transition hover:opacity-85"
+                    className="brass-pill inline-flex cursor-pointer items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-semibold transition hover:opacity-85"
                   >
                     <Brain className="h-3.5 w-3.5" /> Chuyển sang Test tự nhẩm
                   </button>
@@ -489,9 +538,9 @@ export default function MicroLessonsModule({
                 {corePoints.map((pt, idx) => (
                   <li
                     key={idx}
-                    className="flex items-start gap-3 rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)]/55 p-3.5 text-sm"
+                    className="flex items-start gap-3 rounded-lg border border-[var(--border)] bg-[var(--bg-subtle)]/55 p-3.5 text-sm"
                   >
-                    <span className="barem-pill font-mono-archival mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[11px] font-bold">
+                    <span className="brass-pill font-mono-archival mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[11px] font-bold">
                       {idx + 1}
                     </span>
                     <ClozeText
@@ -511,9 +560,9 @@ export default function MicroLessonsModule({
             {/* BLOCK 4: Phân tích phân tầng (Hidden in cheatsheet / recall modes) */}
             {lessonViewMode === 'study' && (
               <section id="sec-analysis" className="archival-card scroll-mt-32 space-y-6 p-6">
-                <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border-ink)] pb-4">
+                <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border)] pb-4">
                   <div>
-                    <div className="flex items-center gap-2 text-xs font-bold tracking-wider text-[var(--accent-crimson)] uppercase">
+                    <div className="flex items-center gap-2 text-xs font-bold tracking-wider text-[var(--accent-text)] uppercase">
                       <BookOpen className="h-4 w-4" />
                       Khối 4 • Phân tích phân tầng (Trường → Cụm → Tỉnh)
                     </div>
@@ -521,15 +570,15 @@ export default function MicroLessonsModule({
                       Các thuật ngữ gạch chân nét đứt có thể bấm vào để xem giải nghĩa nhanh.
                     </p>
                   </div>
-                  <span className="crimson-pill font-mono-archival rounded-full px-3 py-1 text-xs font-semibold">
+                  <span className="accent-pill font-mono-archival rounded-full px-3 py-1 text-xs font-semibold">
                     Đang bật: {LEVEL_LABELS[level] || 'Cấp Trường'}
                   </span>
                 </div>
 
                 {/* Overview + Cấp Trường 4-Box Core Axis */}
                 <div className="space-y-4">
-                  <div className="rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)]/60 p-4">
-                    <div className="font-mono-archival mb-1.5 text-[11px] font-bold text-[var(--accent-crimson)] uppercase">
+                  <div className="rounded-lg border border-[var(--border)] bg-[var(--bg-subtle)]/60 p-4">
+                    <div className="font-mono-archival mb-1.5 text-[11px] font-bold text-[var(--accent-text)] uppercase">
                       Hiểu nhanh toàn cảnh (30 giây)
                     </div>
                     <GlossaryHighlighter
@@ -547,10 +596,10 @@ export default function MicroLessonsModule({
                     ].map((box) => (
                       <div
                         key={box.key}
-                        className="rounded-xl border border-[var(--border-ink)] bg-[var(--bg-surface)] p-4"
+                        className="rounded-lg border border-[var(--border)] bg-[var(--bg-surface)] p-4"
                       >
                         <div className="mb-2 flex items-center gap-2">
-                          <span className="font-mono-archival rounded bg-[var(--accent-crimson)] px-1.5 py-0.5 text-[11px] font-bold text-white">
+                          <span className="font-mono-archival rounded bg-[var(--accent)] px-1.5 py-0.5 text-[11px] font-bold text-[var(--accent-on)]">
                             {box.num}
                           </span>
                           <h4 className="font-serif-editorial text-sm font-bold text-[var(--text-primary)]">
@@ -567,21 +616,21 @@ export default function MicroLessonsModule({
                 </div>
 
                 {/* Accordion: Cấp Cụm */}
-                <div className="overflow-hidden rounded-xl border border-[var(--border-ink)]">
+                <div className="overflow-hidden rounded-lg border border-[var(--border)]">
                   <button
                     type="button"
                     onClick={() => setLocalCumOpen(!isCumExpanded)}
                     className="flex w-full cursor-pointer items-center justify-between gap-3 bg-[var(--bg-subtle)] px-4 py-3 text-left transition hover:bg-[var(--bg-hover)]"
                   >
                     <div className="flex flex-wrap items-center gap-2">
-                      <span className="barem-pill font-mono-archival rounded px-2 py-0.5 text-[11px] font-bold">
+                      <span className="brass-pill font-mono-archival rounded px-2 py-0.5 text-[11px] font-bold">
                         Cấp Cụm • Vận dụng
                       </span>
                       <span className="font-serif-editorial text-sm font-bold text-[var(--text-primary)]">
                         Bản chất, Nghệ thuật chỉ đạo &amp; Ý nghĩa lịch sử
                       </span>
                     </div>
-                    <span className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--accent-crimson)]">
+                    <span className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--accent-text)]">
                       {isCumExpanded ? (
                         <>
                           Thu gọn <ChevronUp className="h-4 w-4" />
@@ -596,8 +645,8 @@ export default function MicroLessonsModule({
 
                   {isCumExpanded && (
                     <div className="grid gap-3.5 bg-[var(--bg-surface)] p-4 md:grid-cols-3">
-                      <div className="rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)]/45 p-3.5">
-                        <div className="mb-1.5 text-xs font-bold text-[var(--accent-crimson)] uppercase">
+                      <div className="rounded-lg border border-[var(--border)] bg-[var(--bg-subtle)]/45 p-3.5">
+                        <div className="mb-1.5 text-xs font-bold text-[var(--accent-text)] uppercase">
                           Bản chất / Tính chất
                         </div>
                         <GlossaryHighlighter
@@ -605,8 +654,8 @@ export default function MicroLessonsModule({
                           className="text-xs text-[var(--text-primary)]"
                         />
                       </div>
-                      <div className="rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)]/45 p-3.5">
-                        <div className="mb-1.5 text-xs font-bold text-[var(--accent-crimson)] uppercase">
+                      <div className="rounded-lg border border-[var(--border)] bg-[var(--bg-subtle)]/45 p-3.5">
+                        <div className="mb-1.5 text-xs font-bold text-[var(--accent-text)] uppercase">
                           Nghệ thuật chỉ đạo
                         </div>
                         <GlossaryHighlighter
@@ -614,8 +663,8 @@ export default function MicroLessonsModule({
                           className="text-xs text-[var(--text-primary)]"
                         />
                       </div>
-                      <div className="rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)]/45 p-3.5">
-                        <div className="mb-1.5 text-xs font-bold text-[var(--accent-crimson)] uppercase">
+                      <div className="rounded-lg border border-[var(--border)] bg-[var(--bg-subtle)]/45 p-3.5">
+                        <div className="mb-1.5 text-xs font-bold text-[var(--accent-text)] uppercase">
                           Ý nghĩa &amp; Tác động
                         </div>
                         <GlossaryHighlighter
@@ -628,21 +677,21 @@ export default function MicroLessonsModule({
                 </div>
 
                 {/* Accordion: Cấp Tỉnh */}
-                <div className="overflow-hidden rounded-xl border border-[var(--border-ink)]">
+                <div className="overflow-hidden rounded-lg border border-[var(--border)]">
                   <button
                     type="button"
                     onClick={() => setLocalTinhOpen(!isTinhExpanded)}
                     className="flex w-full cursor-pointer items-center justify-between gap-3 bg-[var(--bg-subtle)] px-4 py-3 text-left transition hover:bg-[var(--bg-hover)]"
                   >
                     <div className="flex flex-wrap items-center gap-2">
-                      <span className="crimson-pill font-mono-archival rounded px-2 py-0.5 text-[11px] font-bold">
+                      <span className="accent-pill font-mono-archival rounded px-2 py-0.5 text-[11px] font-bold">
                         Cấp Tỉnh/TP • Chuyên sâu
                       </span>
                       <span className="font-serif-editorial text-sm font-bold text-[var(--text-primary)]">
                         Tư duy biện chứng &amp; Liên hệ thực tiễn 2024–2026
                       </span>
                     </div>
-                    <span className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--accent-crimson)]">
+                    <span className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--accent-text)]">
                       {isTinhExpanded ? (
                         <>
                           Thu gọn <ChevronUp className="h-4 w-4" />
@@ -657,8 +706,8 @@ export default function MicroLessonsModule({
 
                   {isTinhExpanded && (
                     <div className="grid gap-3.5 bg-[var(--bg-surface)] p-4 md:grid-cols-2">
-                      <div className="rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)]/45 p-4">
-                        <div className="mb-1.5 text-xs font-bold text-[var(--accent-crimson)] uppercase">
+                      <div className="rounded-lg border border-[var(--border)] bg-[var(--bg-subtle)]/45 p-4">
+                        <div className="mb-1.5 text-xs font-bold text-[var(--accent-text)] uppercase">
                           Phân tích chuyên sâu &amp; Mở rộng
                         </div>
                         <GlossaryHighlighter
@@ -666,8 +715,8 @@ export default function MicroLessonsModule({
                           className="text-xs text-[var(--text-primary)] sm:text-sm"
                         />
                       </div>
-                      <div className="rounded-xl border border-[var(--accent-emerald-border)] bg-[var(--accent-emerald-bg)]/30 p-4">
-                        <div className="mb-1.5 text-xs font-bold text-[var(--accent-emerald)] uppercase">
+                      <div className="rounded-lg border border-[var(--match-border)] bg-[var(--match-bg)]/30 p-4">
+                        <div className="mb-1.5 text-xs font-bold text-[var(--match-text)] uppercase">
                           Liên hệ thực tiễn 2024–2026
                         </div>
                         <GlossaryHighlighter
@@ -684,10 +733,10 @@ export default function MicroLessonsModule({
             {/* BLOCK 5: Kho Từ khóa Barem (Vàng) & Hộp Bẫy Mất Điểm (Đỏ Son) */}
             <section id="sec-traps" className="scroll-mt-32 space-y-5">
               {/* Golden Barem Keywords */}
-              <div className="archival-card border-[var(--accent-bronze-border)] p-6">
+              <div className="archival-card archival-brass-top p-5 sm:p-6">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div>
-                    <div className="text-xs font-bold tracking-wider text-[var(--accent-bronze)] uppercase">
+                    <div className="text-xs font-bold tracking-wider text-[var(--brass-text)] uppercase">
                       Khối 5A • Kho Từ khóa Barem Bắt buộc nhớ (0,25đ / ý)
                     </div>
                     <p className="mt-0.5 text-xs text-[var(--text-secondary)]">
@@ -700,7 +749,7 @@ export default function MicroLessonsModule({
                       setHideBaremKeywords((h) => !h);
                       setRevealedBaremIdx({});
                     }}
-                    className="barem-pill inline-flex cursor-pointer items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition hover:opacity-85"
+                    className="brass-pill inline-flex cursor-pointer items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition hover:opacity-85"
                   >
                     {hideBaremKeywords ? (
                       <>
@@ -728,8 +777,8 @@ export default function MicroLessonsModule({
                         }}
                         className={`rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
                           isHidden
-                            ? 'font-mono-archival cursor-pointer border border-dashed border-[var(--accent-bronze)] bg-[var(--accent-bronze-bg)]/50 text-[var(--accent-bronze)]'
-                            : 'barem-pill'
+                            ? 'font-mono-archival cursor-pointer border border-dashed border-[var(--brass)] bg-[var(--brass-soft)]/50 text-[var(--brass-text)]'
+                            : 'brass-pill'
                         }`}
                       >
                         {isHidden ? `[ Từ khóa #${idx + 1} • Bấm mở ]` : kw}
@@ -740,8 +789,8 @@ export default function MicroLessonsModule({
               </div>
 
               {/* Crimson Trap Warnings (3 parts: mistake -> correction -> whyImportant) */}
-              <div className="archival-card border-[var(--accent-crimson-border)] p-6">
-                <div className="flex items-center gap-2 text-xs font-bold tracking-wider text-[var(--accent-crimson)] uppercase">
+              <div className="archival-card border-[var(--crit-border)] p-5 sm:p-6">
+                <div className="flex items-center gap-2 text-xs font-bold tracking-wider text-[var(--crit-text)] uppercase">
                   <AlertTriangle className="h-4 w-4" />
                   Khối 5B • Bẫy Sai Lầm Mất Điểm Oan Trong Phòng Thi
                 </div>
@@ -752,7 +801,7 @@ export default function MicroLessonsModule({
                       return (
                         <div
                           key={idx}
-                          className="rounded-xl border border-[var(--accent-crimson-border)] bg-[var(--accent-crimson-soft)]/50 p-4 text-xs"
+                          className="rounded-lg border border-[var(--crit-border)] bg-[var(--crit-bg)]/60 p-4 text-xs text-[var(--text-primary)]"
                         >
                           {trap}
                         </div>
@@ -761,22 +810,22 @@ export default function MicroLessonsModule({
                     return (
                       <div
                         key={idx}
-                        className="rounded-xl border border-[var(--accent-crimson-border)] bg-[var(--accent-crimson-soft)]/35 p-4 text-xs leading-relaxed sm:text-sm"
+                        className="rounded-lg border border-[var(--crit-border)] bg-[var(--crit-bg)]/45 p-4 text-xs leading-relaxed sm:text-sm"
                       >
-                        <div className="flex items-start gap-2 text-[var(--accent-crimson)]">
-                          <span className="crimson-pill font-mono-archival shrink-0 rounded px-2 py-0.5 text-[10px] font-bold">
+                        <div className="flex items-start gap-2 text-[var(--crit-text)]">
+                          <span className="crit-pill font-mono-archival shrink-0 rounded px-2 py-0.5 text-[10px] font-bold">
                             Sai lầm #{idx + 1}
                           </span>
                           <strong className="font-semibold">{trap.mistake}</strong>
                         </div>
 
-                        <div className="mt-2.5 rounded-lg border border-[var(--accent-emerald-border)] bg-[var(--accent-emerald-bg)]/45 p-3 text-[var(--text-primary)]">
-                          <strong className="text-[var(--accent-emerald)]">✓ Sửa chuẩn GDPT 2018: </strong>
+                        <div className="mt-2.5 rounded-lg border border-[var(--match-border)] bg-[var(--match-bg)]/45 p-3 text-[var(--text-primary)]">
+                          <strong className="text-[var(--match-text)]">✓ Sửa chuẩn GDPT 2018: </strong>
                           {trap.correction}
                         </div>
 
                         <div className="mt-2 text-xs text-[var(--text-secondary)]">
-                          <strong className="text-[var(--accent-bronze)]">⚠ Lý do mất điểm Barem: </strong>
+                          <strong className="text-[var(--brass-text)]">⚠ Lý do mất điểm Barem: </strong>
                           {trap.whyImportant}
                         </div>
                       </div>
@@ -788,9 +837,9 @@ export default function MicroLessonsModule({
 
             {/* BLOCK 6: Góc Thực chiến ngay (4 Cross-linked Sub-tabs) */}
             <section id="sec-practice" className="archival-card scroll-mt-32 p-6">
-              <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[var(--border-ink)] pb-4">
+              <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[var(--border)] pb-4">
                 <div>
-                  <div className="text-xs font-bold tracking-wider text-[var(--accent-emerald)] uppercase">
+                  <div className="text-xs font-bold tracking-wider text-[var(--match-text)] uppercase">
                     Khối 6 • Góc Thực chiến ngay (Liên kết chéo bài {activeLesson.code})
                   </div>
                   <p className="mt-0.5 text-xs text-[var(--text-muted)]">
@@ -825,8 +874,8 @@ export default function MicroLessonsModule({
                     onClick={() => setPracticeTab(tab.id)}
                     className={`cursor-pointer rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
                       practiceTab === tab.id
-                        ? 'bg-[var(--accent-crimson)] text-white shadow-xs'
-                        : 'border border-[var(--border-ink)] bg-[var(--bg-subtle)] text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
+                        ? 'bg-[var(--accent)] font-bold text-[var(--accent-on)]'
+                        : 'border border-[var(--border)] bg-[var(--bg-subtle)] text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
                     }`}
                   >
                     {tab.label}
@@ -840,7 +889,7 @@ export default function MicroLessonsModule({
                   <div className="space-y-4">
                     <div className="flex flex-wrap items-center justify-between gap-2">
                       <div className="text-xs font-bold text-[var(--text-primary)] sm:text-sm">
-                        <span className="text-[var(--accent-crimson)]">Câu hỏi vận dụng: </span>
+                        <span className="text-[var(--accent-text)]">Câu hỏi vận dụng: </span>
                         {activeLesson.examApplication.question}
                       </div>
 
@@ -848,7 +897,7 @@ export default function MicroLessonsModule({
                         <button
                           type="button"
                           onClick={() => setSplitSampleLayers((s) => !s)}
-                          className="emerald-pill cursor-pointer rounded-lg px-2.5 py-1 text-[11px] font-semibold transition hover:opacity-85"
+                          className="match-pill cursor-pointer rounded-lg px-2.5 py-1 text-[11px] font-semibold transition hover:opacity-85"
                         >
                           {splitSampleLayers
                             ? 'Xem đoạn văn liền mạch như giấy thi'
@@ -859,24 +908,24 @@ export default function MicroLessonsModule({
 
                     {isStructuredSample && splitSampleLayers ? (
                       <div className="space-y-2.5">
-                        <div className="rounded-xl border border-[var(--accent-bronze-border)] bg-[var(--accent-bronze-bg)]/45 p-3.5 text-xs leading-relaxed sm:text-sm">
-                          <span className="barem-pill font-mono-archival mr-2 rounded px-2 py-0.5 text-[10px] font-bold">
+                        <div className="rounded-lg border border-[var(--brass-border)] bg-[var(--brass-soft)]/45 p-3.5 text-xs leading-relaxed sm:text-sm">
+                          <span className="brass-pill font-mono-archival mr-2 rounded px-2 py-0.5 text-[10px] font-bold">
                             Tầng 1 • Chốt từ khóa
                           </span>
                           <span className="font-medium text-[var(--text-primary)]">
                             {samplePara.layer1Keyword}
                           </span>
                         </div>
-                        <div className="rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)]/70 p-3.5 text-xs leading-relaxed sm:text-sm">
-                          <span className="crimson-pill font-mono-archival mr-2 rounded px-2 py-0.5 text-[10px] font-bold">
+                        <div className="rounded-lg border border-[var(--border)] bg-[var(--bg-subtle)]/70 p-3.5 text-xs leading-relaxed sm:text-sm">
+                          <span className="accent-pill font-mono-archival mr-2 rounded px-2 py-0.5 text-[10px] font-bold">
                             Tầng 2 • Dẫn chứng cốt lõi
                           </span>
                           <span className="text-[var(--text-primary)]">
                             {samplePara.layer2Evidence}
                           </span>
                         </div>
-                        <div className="rounded-xl border border-[var(--accent-emerald-border)] bg-[var(--accent-emerald-bg)]/45 p-3.5 text-xs leading-relaxed sm:text-sm">
-                          <span className="emerald-pill font-mono-archival mr-2 rounded px-2 py-0.5 text-[10px] font-bold">
+                        <div className="rounded-lg border border-[var(--match-border)] bg-[var(--match-bg)]/45 p-3.5 text-xs leading-relaxed sm:text-sm">
+                          <span className="match-pill font-mono-archival mr-2 rounded px-2 py-0.5 text-[10px] font-bold">
                             Tầng 3 • Ý nghĩa / Quy luật
                           </span>
                           <span className="font-medium text-[var(--text-primary)]">
@@ -885,7 +934,7 @@ export default function MicroLessonsModule({
                         </div>
                       </div>
                     ) : (
-                      <div className="rounded-xl border border-[var(--accent-emerald-border)] bg-[var(--accent-emerald-bg)]/30 p-4 text-sm leading-relaxed text-[var(--text-primary)]">
+                      <div className="rounded-lg border border-[var(--match-border)] bg-[var(--match-bg)]/30 p-4 text-sm leading-relaxed text-[var(--text-primary)]">
                         {isStructuredSample
                           ? `${samplePara.layer1Keyword} ${samplePara.layer2Evidence} ${samplePara.layer3Significance}`
                           : String(samplePara || '')}
@@ -896,7 +945,7 @@ export default function MicroLessonsModule({
 
                 {/* Sub-tab 2: Mốc năm cốt lõi */}
                 {practiceTab === 'timeline' && (
-                  <div className="space-y-3">
+                  <div className={relatedTimelines.length > 0 ? "timeline-spine space-y-3" : "space-y-3"}>
                     {relatedTimelines.length === 0 ? (
                       <p className="text-xs text-[var(--text-muted)]">
                         Chưa có mốc niên biểu riêng cho bài này.
@@ -905,14 +954,14 @@ export default function MicroLessonsModule({
                       relatedTimelines.map((tl) => (
                         <div
                           key={tl.id}
-                          className="rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)]/55 p-4"
+                          className="timeline-node rounded-lg border border-[var(--border)] bg-[var(--bg-surface)] p-4"
                         >
                           <div className="flex flex-wrap items-center justify-between gap-2">
-                            <span className="crimson-pill font-mono-archival rounded px-2.5 py-0.5 text-xs font-bold">
+                            <span className="brass-pill font-mono-archival rounded px-2.5 py-0.5 text-xs font-bold tabular-nums">
                               {tl.year}
                             </span>
                             {tl.memoryCue && (
-                              <span className="barem-pill font-mono-archival rounded px-2 py-0.5 text-[11px] font-semibold">
+                              <span className="brass-pill font-mono-archival rounded px-2 py-0.5 text-[11px] font-semibold">
                                 {tl.memoryCue}
                               </span>
                             )}
@@ -926,11 +975,11 @@ export default function MicroLessonsModule({
                               {tl.causalChain?.context}
                             </div>
                             <div>
-                              <strong className="text-[var(--accent-crimson)]">Sự kiện: </strong>
+                              <strong className="text-[var(--accent-text)]">Sự kiện: </strong>
                               {tl.causalChain?.action}
                             </div>
                             <div>
-                              <strong className="text-[var(--accent-emerald)]">Hệ quả: </strong>
+                              <strong className="text-[var(--match-text)]">Hệ quả: </strong>
                               {tl.causalChain?.impact}
                             </div>
                           </div>
@@ -951,7 +1000,7 @@ export default function MicroLessonsModule({
                       relatedComparisons.map((comp) => (
                         <div
                           key={comp.id}
-                          className="space-y-3 rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)]/45 p-4"
+                          className="space-y-3 rounded-lg border border-[var(--border)] bg-[var(--bg-subtle)]/45 p-4"
                         >
                           <div className="flex flex-wrap items-center justify-between gap-2">
                             <h4 className="font-serif-editorial text-base font-bold text-[var(--text-primary)]">
@@ -960,8 +1009,8 @@ export default function MicroLessonsModule({
                           </div>
 
                           {comp.quickTakeaway && (
-                            <div className="rounded-lg border border-[var(--accent-bronze-border)] bg-[var(--accent-bronze-bg)]/45 px-3 py-2 text-xs font-medium text-[var(--text-primary)]">
-                              <strong className="text-[var(--accent-bronze)]">Chốt nhanh khác biệt: </strong>
+                            <div className="rounded-lg border border-[var(--brass-border)] bg-[var(--brass-soft)]/45 px-3 py-2 text-xs font-medium text-[var(--text-primary)]">
+                              <strong className="text-[var(--brass-text)]">Chốt nhanh khác biệt: </strong>
                               {comp.quickTakeaway}
                             </div>
                           )}
@@ -971,25 +1020,23 @@ export default function MicroLessonsModule({
                             {comp.similarities}
                           </div>
 
-                          <div className="overflow-x-auto">
-                            <table className="w-full min-w-[540px] border-collapse text-left text-xs">
+                          <div className="overflow-x-auto rounded-lg border border-[var(--border)]">
+                            <table className="archival-table min-w-[540px] text-xs">
                               <thead>
-                                <tr className="border-b border-[var(--border-strong)] bg-[var(--bg-surface)]">
-                                  <th className="p-2.5 font-bold text-[var(--accent-crimson)]">
-                                    Tiêu chí
-                                  </th>
-                                  <th className="p-2.5 font-bold">{comp.headerA}</th>
-                                  <th className="p-2.5 font-bold">{comp.headerB}</th>
+                                <tr>
+                                  <th>Tiêu chí</th>
+                                  <th>{comp.headerA}</th>
+                                  <th>{comp.headerB}</th>
                                 </tr>
                               </thead>
-                              <tbody className="divide-y divide-[var(--border-ink)]">
+                              <tbody>
                                 {comp.rows.map((r, i) => (
-                                  <tr key={i} className="bg-[var(--bg-surface)]/70">
-                                    <td className="p-2.5 font-semibold text-[var(--text-primary)]">
+                                  <tr key={i}>
+                                    <td className="font-semibold text-[var(--text-primary)]">
                                       {r.criterion}
                                     </td>
-                                    <td className="p-2.5 text-[var(--text-secondary)]">{r.sideA}</td>
-                                    <td className="p-2.5 text-[var(--text-secondary)]">{r.sideB}</td>
+                                    <td className="text-[var(--text-secondary)]">{r.sideA}</td>
+                                    <td className="text-[var(--text-secondary)]">{r.sideB}</td>
                                   </tr>
                                 ))}
                               </tbody>
@@ -1012,11 +1059,11 @@ export default function MicroLessonsModule({
                       relatedExams.map((ex) => (
                         <div
                           key={ex.id}
-                          className="rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)]/55 p-4"
+                          className="rounded-lg border border-[var(--border)] bg-[var(--bg-subtle)]/55 p-4"
                         >
                           <div className="flex flex-wrap items-center justify-between gap-2">
                             <div className="flex items-center gap-2">
-                              <span className="crimson-pill font-mono-archival rounded px-2 py-0.5 text-xs font-bold">
+                              <span className="accent-pill font-mono-archival rounded px-2 py-0.5 text-xs font-bold">
                                 Đề #{ex.number} • {LEVEL_LABELS[ex.level] || ex.level}
                               </span>
                               <span className="text-xs font-semibold text-[var(--text-muted)]">
@@ -1027,7 +1074,7 @@ export default function MicroLessonsModule({
                             <button
                               type="button"
                               onClick={() => onNavigateToExam?.(ex.id)}
-                              className="inline-flex cursor-pointer items-center gap-1.5 rounded-lg bg-[var(--accent-crimson)] px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-[var(--accent-crimson-hover)]"
+                              className="inline-flex cursor-pointer items-center gap-1.5 rounded-lg btn-accent px-3 py-1.5 text-xs"
                             >
                               <span>Vào Phòng Luyện đề câu này</span>
                               <ArrowRight className="h-3.5 w-3.5" />
@@ -1046,7 +1093,7 @@ export default function MicroLessonsModule({
                               {ex.requiredKeywords.slice(0, 6).map((kw, i) => (
                                 <span
                                   key={i}
-                                  className="barem-pill font-mono-archival rounded px-1.5 py-0.5 text-[10px] font-semibold"
+                                  className="brass-pill font-mono-archival rounded px-1.5 py-0.5 text-[10px] font-semibold"
                                 >
                                   {kw}
                                 </span>
@@ -1067,9 +1114,9 @@ export default function MicroLessonsModule({
                 <button
                   type="button"
                   onClick={() => openLesson(prevLesson.id)}
-                  className="inline-flex cursor-pointer items-center gap-2 rounded-xl border border-[var(--border-ink)] bg-[var(--bg-surface)] px-4 py-2.5 text-xs font-semibold text-[var(--text-secondary)] transition hover:border-[var(--accent-crimson)] hover:text-[var(--text-primary)]"
+                  className="inline-flex cursor-pointer items-center gap-2 rounded-lg border border-[var(--border)] bg-[var(--bg-surface)] px-4 py-2.5 text-xs font-semibold text-[var(--text-secondary)] transition hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]"
                 >
-                  <ArrowLeft className="h-4 w-4 text-[var(--accent-crimson)]" />
+                  <ArrowLeft className="h-4 w-4 text-[var(--accent-text)]" />
                   <span>
                     Bài {prevLesson.code}: {prevLesson.title}
                   </span>
@@ -1082,7 +1129,7 @@ export default function MicroLessonsModule({
                 <button
                   type="button"
                   onClick={() => openLesson(nextLesson.id)}
-                  className="inline-flex cursor-pointer items-center gap-2 rounded-xl bg-[var(--accent-crimson)] px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-[var(--accent-crimson-hover)]"
+                  className="inline-flex cursor-pointer items-center gap-2 rounded-xl btn-accent px-4 py-2.5 text-xs"
                 >
                   <span>
                     Tiếp theo • Bài {nextLesson.code}
@@ -1111,7 +1158,7 @@ export default function MicroLessonsModule({
             <button
               type="button"
               onClick={() => setPrintSheetMode(false)}
-              className="inline-flex cursor-pointer items-center gap-1.5 rounded-lg border border-[var(--border-ink)] bg-[var(--bg-subtle)] px-3 py-1.5 text-xs font-semibold text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
+              className="inline-flex cursor-pointer items-center gap-1.5 rounded-lg border border-[var(--border)] bg-[var(--bg-subtle)] px-3 py-1.5 text-xs font-semibold text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
             >
               <ArrowLeft className="h-3.5 w-3.5" /> Quay lại danh sách
             </button>
@@ -1128,7 +1175,7 @@ export default function MicroLessonsModule({
           <button
             type="button"
             onClick={() => window.print()}
-            className="inline-flex cursor-pointer items-center gap-1.5 rounded-xl bg-[var(--accent-crimson)] px-4 py-2 text-xs font-bold text-white transition hover:bg-[var(--accent-crimson-hover)]"
+            className="inline-flex cursor-pointer items-center gap-1.5 rounded-xl btn-accent px-4 py-2 text-xs"
           >
             <Printer className="h-4 w-4" />
             <span>In / Lưu PDF ngay</span>
@@ -1152,9 +1199,9 @@ export default function MicroLessonsModule({
               key={lesson.id}
               className="print-lesson-card archival-card space-y-2.5 p-5"
             >
-              <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-[var(--border-ink)] pb-2">
+              <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-[var(--border)] pb-2">
                 <h3 className="font-serif-editorial text-base font-bold text-[var(--text-primary)]">
-                  <span className="font-mono-archival mr-2 text-[var(--accent-crimson)]">
+                  <span className="font-mono-archival mr-2 text-[var(--accent-text)]">
                     [{lesson.code}]
                   </span>
                   {lesson.title}
@@ -1172,7 +1219,7 @@ export default function MicroLessonsModule({
               )}
 
               {lesson.memoryFormula && (
-                <div className="rounded-lg border border-[var(--accent-bronze-border)] bg-[var(--accent-bronze-bg)]/40 px-3 py-1.5 font-mono-archival text-xs font-semibold text-[var(--text-primary)]">
+                <div className="rounded-lg border border-[var(--brass-border)] bg-[var(--brass-soft)]/40 px-3 py-1.5 font-mono-archival text-xs font-semibold text-[var(--text-primary)]">
                   Công thức: {lesson.memoryFormula}
                 </div>
               )}
@@ -1181,7 +1228,7 @@ export default function MicroLessonsModule({
                 <ul className="space-y-1 pl-1 text-xs leading-relaxed text-[var(--text-primary)]">
                   {lesson.cheatSheet.corePoints.map((pt, idx) => (
                     <li key={idx} className="flex items-start gap-1.5">
-                      <span className="font-mono-archival font-bold text-[var(--accent-bronze)]">
+                      <span className="font-mono-archival font-bold text-[var(--brass-text)]">
                         {idx + 1}.
                       </span>
                       <ClozeText text={pt} mode="highlight" tokenPrefix={`print-${lesson.id}-${idx}`} />
@@ -1192,11 +1239,11 @@ export default function MicroLessonsModule({
 
               {lesson.step4BaremTraps?.keywords?.length > 0 && (
                 <div className="flex flex-wrap items-center gap-1 pt-1 text-[11px]">
-                  <strong className="mr-1 text-[var(--accent-bronze)]">Từ khóa Barem:</strong>
+                  <strong className="mr-1 text-[var(--brass-text)]">Từ khóa Barem:</strong>
                   {lesson.step4BaremTraps.keywords.map((kw, i) => (
                     <span
                       key={i}
-                      className="barem-pill rounded px-1.5 py-0.5 font-semibold"
+                      className="brass-pill rounded px-1.5 py-0.5 font-semibold"
                     >
                       {kw}
                     </span>
@@ -1205,8 +1252,8 @@ export default function MicroLessonsModule({
               )}
 
               {lesson.step4BaremTraps?.traps?.length > 0 && (
-                <div className="border-t border-[var(--border-ink)] pt-2 text-[11px] leading-relaxed">
-                  <strong className="text-[var(--accent-crimson)]">Bẫy cần tránh: </strong>
+                <div className="border-t border-[var(--border)] pt-2 text-[11px] leading-relaxed">
+                  <strong className="text-[var(--crit-text)]">Bẫy cần tránh: </strong>
                   {lesson.step4BaremTraps.traps.map((t, i) => (
                     <span key={i} className="mr-2 text-[var(--text-secondary)]">
                       ({i + 1}) {typeof t === 'string' ? t : `${t.mistake} → ${t.correction}`}
@@ -1231,22 +1278,44 @@ export default function MicroLessonsModule({
 
   return (
     <div className="space-y-7">
-      {/* Top Scope Selector & Progress Overview */}
-      <section className="archival-card p-6">
-        <div className="flex flex-col justify-between gap-4 lg:flex-row lg:items-center">
-          <div>
-            <p className="font-mono-archival inline-flex items-center gap-1.5 text-xs font-semibold tracking-wider text-[var(--accent-crimson)] uppercase">
-              <BookOpen className="h-3.5 w-3.5" />
-              Không gian 1 • Học theo bài (Chống ngợp &amp; Găm thẳng từ khóa Barem)
-            </p>
-            <h2 className="font-serif-editorial mt-1 text-2xl font-bold tracking-tight text-[var(--text-primary)] sm:text-3xl">
-              Thư viện 19 Bài học nhỏ chuẩn GDPT 2018
+      {/* Top Command Center Hero — Countdown 06/01/2027 + Live Readiness Meter + Grade Scope Switcher */}
+      <section className="hero-emerald-banner p-5 sm:p-6">
+        <div className="flex flex-col justify-between gap-4 lg:flex-row lg:items-start">
+          <div className="space-y-1.5">
+            <div className="flex flex-wrap items-center gap-2">
+              <p className="font-mono-archival inline-flex items-center gap-1.5 text-xs font-bold tracking-wider text-[var(--accent-text)] uppercase">
+                <BookOpen className="h-3.5 w-3.5" />
+                Trung tâm 17 Ngày Nước rút • GDPT 2018
+              </p>
+              {countdown && (
+                <span className="grade-12-pill font-mono-archival inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[11px] font-bold tabular-nums">
+                  <Calendar className="h-3 w-3" />
+                  {countdown.isExamDay
+                    ? `Hôm nay thi (${countdown.examDateLabel})`
+                    : `Còn ${countdown.daysUntilExam} ngày → ${countdown.examDateLabel}`}
+                </span>
+              )}
+            </div>
+            <h2 className="font-serif-editorial text-2xl font-bold tracking-tight text-[var(--text-primary)] sm:text-3xl">
+              Thư viện 19 Bài học nhỏ &amp; Hệ thống Ôn SRS
             </h2>
+            {readiness && (
+              <p className="font-mono-archival text-xs text-[var(--text-secondary)] tabular-nums">
+                Sẵn sàng tổng thể:{' '}
+                <strong className="text-[var(--match-text)]">
+                  Đã thuộc cứng {readiness.solidCount}/{readiness.totalItems} mục ({readiness.readinessPercent}%)
+                </strong>
+                {' · '}
+                <strong className="text-[var(--miss-text)]">
+                  {readiness.dueCount} mục đến hạn ôn
+                </strong>
+              </p>
+            )}
           </div>
 
-          {/* Scope Switcher */}
+          {/* Color-Coded Grade Scope Switcher */}
           <div
-            className="flex flex-wrap items-center gap-1.5 rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)] p-1"
+            className="flex flex-wrap items-center gap-1.5 rounded-lg border border-[var(--border)] bg-[var(--bg-surface)]/85 p-1"
             role="group"
             aria-label="Chọn phạm vi khối lớp"
           >
@@ -1257,10 +1326,10 @@ export default function MicroLessonsModule({
                   key={tab.id}
                   type="button"
                   onClick={() => setExamScope?.(tab.id)}
-                  className={`cursor-pointer rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
+                  className={`cursor-pointer rounded-md px-3 py-1.5 text-xs font-semibold whitespace-nowrap transition ${
                     active
-                      ? 'bg-[var(--accent-crimson)] text-white shadow-xs'
-                      : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
+                      ? gradeActiveChipClass(tab.id)
+                      : 'text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--text-primary)]'
                   }`}
                 >
                   {tab.label}
@@ -1270,79 +1339,135 @@ export default function MicroLessonsModule({
           </div>
         </div>
 
-        {/* Scope Mastery Progress Bar */}
-        <div className="mt-5 rounded-xl border border-[var(--border-ink)] bg-[var(--bg-subtle)]/65 p-4">
+        {/* Scope Mastery Progress Bar — Rich Emerald-to-Brass Gradient */}
+        <div className="mt-5 rounded-lg border border-[var(--border)] bg-[var(--bg-surface)]/80 p-4">
           <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
-            <span className="font-semibold text-[var(--text-primary)]">
+            <span className="font-bold text-[var(--text-primary)]">
               Tiến độ vùng đang chọn ({scopeStats.total} bài):
             </span>
-            <div className="font-mono-archival flex flex-wrap items-center gap-3 tabular-nums">
-              <span className="font-semibold text-[var(--accent-emerald)]">
+            <div className="font-mono-archival flex flex-wrap items-center gap-2 tabular-nums">
+              <span className="match-pill rounded-full px-2.5 py-0.5 text-[11px] font-bold">
                 ● Thuộc cứng: {scopeStats.mastered}
               </span>
-              <span className="font-semibold text-[var(--accent-bronze)]">
+              <span className="miss-pill rounded-full px-2.5 py-0.5 text-[11px] font-bold">
                 ● Mơ hồ: {scopeStats.shaky}
               </span>
-              <span className="text-[var(--text-muted)]">○ Chưa học: {scopeStats.unseen}</span>
+              <span className="unseen-pill rounded-full px-2.5 py-0.5 text-[11px] font-semibold">
+                ○ Chưa học: {scopeStats.unseen}
+              </span>
             </div>
           </div>
 
-          <div className="mt-2.5 flex h-2 w-full overflow-hidden rounded-full bg-[var(--border-ink)]">
+          <div className="progress-track mt-3 flex h-2.5 w-full overflow-hidden rounded-full">
             <div
-              className="h-full bg-[var(--accent-emerald)] transition-all duration-300"
+              className="progress-fill-rich h-full transition-all duration-300"
               style={{ width: `${masteredPct}%` }}
             />
             <div
-              className="h-full bg-[var(--accent-bronze)] transition-all duration-300"
+              className="h-full bg-[#D97706] transition-all duration-300"
               style={{ width: `${shakyPct}%` }}
             />
           </div>
         </div>
       </section>
 
-      {/* Smart 15-Minute Daily Queue */}
-      {dailyQueue.length > 0 && (
-        <section className="rounded-xl border border-[var(--accent-bronze-border)] bg-[var(--accent-bronze-bg)]/35 p-5">
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <div className="flex items-center gap-2">
-              <Flame className="h-4 w-4 text-[var(--accent-crimson)]" />
-              <h3 className="font-serif-editorial text-base font-bold text-[var(--text-primary)]">
-                Hàng đợi 15 phút hôm nay (Gợi ý chống ngợp)
-              </h3>
+      {/* Smart 45-min / 15-min Daily Sprint Queue — Warm Antique-Amber Panel */}
+      {sprintQueue.items.length > 0 && (
+        <section className="daily-queue-panel space-y-4 p-5">
+          <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-center">
+            <div>
+              <div className="flex flex-wrap items-center gap-2">
+                <Flame className="daily-queue-accent h-4.5 w-4.5 shrink-0" />
+                <h3 className="daily-queue-accent font-serif-editorial text-base font-bold sm:text-lg">
+                  Hàng đợi Sprint hôm nay (~{sprintQueue.totalMinutes} phút)
+                </h3>
+                <span className="font-mono-archival rounded border border-[var(--queue-border)] bg-[var(--bg-surface)] px-2 py-0.5 text-[10px] font-bold text-[var(--text-secondary)]">
+                  Trọng số: {LEVEL_LABELS[level] || 'Cấp Trường'}
+                </span>
+              </div>
+              <p className="mt-0.5 text-xs text-[var(--text-secondary)]">
+                Tự động xếp ưu tiên theo hạn SRS, mục Mơ hồ, trọng tâm Lớp 11 và cấp độ thi đang chọn.
+              </p>
             </div>
-            <span className="font-mono-archival text-[11px] text-[var(--text-secondary)]">
-              Ưu tiên bài &ldquo;Mơ hồ&rdquo; trước → bài &ldquo;Chưa học&rdquo;
-            </span>
+
+            <div className="flex flex-wrap items-center gap-2">
+              <div className="flex rounded-lg border border-[var(--queue-border)] bg-[var(--bg-surface)] p-0.5 text-xs">
+                <button
+                  type="button"
+                  onClick={() => setSprintMode('45m')}
+                  className={`cursor-pointer rounded-md px-2.5 py-1 font-bold transition ${
+                    sprintMode === '45m'
+                      ? 'grade-12-active'
+                      : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
+                  }`}
+                >
+                  Sprint 45p
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setSprintMode('15m')}
+                  className={`cursor-pointer rounded-md px-2.5 py-1 font-bold transition ${
+                    sprintMode === '15m'
+                      ? 'grade-12-active'
+                      : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
+                  }`}
+                >
+                  Nhanh 15p
+                </button>
+              </div>
+
+              <button
+                type="button"
+                onClick={() => launchSprintItem(sprintQueue.items[0])}
+                className="btn-accent inline-flex cursor-pointer items-center gap-1.5 rounded-lg px-3.5 py-2 text-xs shadow-xs"
+              >
+                <Zap className="h-3.5 w-3.5" />
+                <span>Bắt đầu ôn ngay</span>
+              </button>
+            </div>
           </div>
 
-          <div className="mt-3 grid gap-3 md:grid-cols-3">
-            {dailyQueue.map((item) => {
-              const st = lessonMastery[item.id] || 'unseen';
-              const meta = MASTERY_META[st];
+          <div className="grid gap-3 md:grid-cols-3">
+            {sprintQueue.items.map((item) => {
+              const kindBadge =
+                item.kind === 'exam'
+                  ? 'match-pill'
+                  : item.kind === 'glossary'
+                    ? 'brass-pill'
+                    : gradePillClass(item.grade);
               return (
                 <button
-                  key={item.id}
+                  key={`${item.kind}-${item.id}`}
                   type="button"
-                  onClick={() => openLesson(item.id)}
-                  className="archival-card archival-card-interactive flex cursor-pointer flex-col justify-between p-3.5 text-left"
+                  onClick={() => launchSprintItem(item)}
+                  className={`archival-card archival-card-interactive ${gradeCardClass(item.grade)} flex cursor-pointer flex-col justify-between p-3.5 text-left`}
                 >
                   <div>
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="crimson-pill font-mono-archival rounded px-2 py-0.5 text-[10px] font-bold">
-                        Bài {item.code}
+                    <div className="flex flex-wrap items-center justify-between gap-1.5">
+                      <span className={`${kindBadge} font-mono-archival rounded px-2 py-0.5 text-[10px] font-bold`}>
+                        {item.code}
                       </span>
                       <span
-                        className={`${meta.badgeClass} font-mono-archival rounded-full px-2 py-0.5 text-[10px] font-semibold`}
+                        className={`${
+                          item.isDue || item.srsLevel === 'fuzzy' ? 'miss-pill' : 'unseen-pill'
+                        } font-mono-archival rounded-full px-2 py-0.5 text-[10px] font-bold`}
                       >
-                        {meta.label}
+                        {item.reason}
                       </span>
                     </div>
                     <div className="font-serif-editorial mt-2 line-clamp-2 text-sm font-bold text-[var(--text-primary)]">
                       {item.title}
                     </div>
                   </div>
-                  <div className="mt-2.5 inline-flex items-center gap-1 text-[11px] font-semibold text-[var(--accent-crimson)]">
-                    <span>Vào đọc nhanh (~{item.estimatedMinutes}p)</span>
+                  <div className="mt-2.5 inline-flex items-center gap-1 text-[11px] font-semibold text-[var(--accent-text)]">
+                    <span>
+                      {item.kind === 'exam'
+                        ? 'Vào lập dàn ý'
+                        : item.kind === 'glossary'
+                          ? 'Lật thẻ SRS'
+                          : 'Vào học ngay'}{' '}
+                      (~{item.estimatedMinutes}p)
+                    </span>
                     <ArrowRight className="h-3 w-3" />
                   </div>
                 </button>
@@ -1361,7 +1486,7 @@ export default function MicroLessonsModule({
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="Tìm bài học theo mã (11.1, 12.5...), chủ đề hoặc bản chất..."
-            className="w-full rounded-xl border border-[var(--border-ink)] bg-[var(--bg-surface)] py-2.5 pr-4 pl-10 text-sm text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:border-[var(--accent-crimson)] focus:outline-none"
+            className="w-full rounded-lg border border-[var(--border)] bg-[var(--bg-surface)] py-2.5 pr-4 pl-10 text-sm text-[var(--text-primary)] placeholder:text-[var(--text-muted)] focus:border-[var(--border-strong)] focus:outline-none"
           />
         </div>
 
@@ -1370,8 +1495,8 @@ export default function MicroLessonsModule({
           onClick={() => setShakyOnly((s) => !s)}
           className={`inline-flex shrink-0 cursor-pointer items-center gap-1.5 rounded-xl border px-3.5 py-2.5 text-xs font-semibold transition ${
             shakyOnly
-              ? 'barem-pill shadow-xs'
-              : 'border-[var(--border-ink)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)]'
+              ? 'brass-pill shadow-xs'
+              : 'border-[var(--border)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)]'
           }`}
         >
           <HelpCircle className="h-4 w-4" />
@@ -1381,13 +1506,17 @@ export default function MicroLessonsModule({
         <button
           type="button"
           onClick={() => {
-            setPrintSheetMode(true);
-            window.scrollTo({ top: 0, behavior: 'smooth' });
+            if (onOpenPrintPack) {
+              onOpenPrintPack('all');
+            } else {
+              setPrintSheetMode(true);
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
           }}
-          className="inline-flex shrink-0 cursor-pointer items-center gap-1.5 rounded-xl border border-[var(--accent-bronze-border)] bg-[var(--accent-bronze-bg)]/60 px-3.5 py-2.5 text-xs font-bold text-[var(--accent-bronze)] transition hover:bg-[var(--accent-bronze-bg)]"
+          className="inline-flex shrink-0 cursor-pointer items-center gap-1.5 rounded-lg border border-[var(--brass-border)] bg-[var(--brass-soft)]/60 px-3.5 py-2.5 text-xs font-bold text-[var(--brass-text)] transition hover:bg-[var(--brass-soft)]"
         >
           <Printer className="h-4 w-4" />
-          <span>🖨 Bản in Tờ phao</span>
+          <span>Bản in A4</span>
         </button>
       </section>
 
@@ -1400,11 +1529,11 @@ export default function MicroLessonsModule({
         <div className="space-y-8">
           {groupedByTopic.map((group) => (
             <section key={group.topicId} className="space-y-3.5">
-              <div className="flex items-center justify-between border-b border-[var(--border-ink)] pb-2">
+              <div className="flex items-center justify-between border-b border-[var(--border)] pb-2">
                 <h3 className="font-serif-editorial text-lg font-bold text-[var(--text-primary)]">
                   {group.topicTitle}
                 </h3>
-                <span className="font-mono-archival text-xs text-[var(--text-muted)]">
+                <span className={`${gradePillClass(group.grade)} font-mono-archival rounded-full px-2.5 py-0.5 text-[11px] font-bold`}>
                   Khối {group.grade} • {group.lessons.length} bài
                 </span>
               </div>
@@ -1414,6 +1543,7 @@ export default function MicroLessonsModule({
                   const st = lessonMastery[lesson.id] || 'unseen';
                   const meta = MASTERY_META[st];
                   const StatusIcon = meta.icon;
+                  const srsDue = isSrsItemDue(srsStore?.[`lesson:${lesson.id}`]);
                   const rel = lessonRelations[lesson.id] || {};
                   const kwCount = lesson.step4BaremTraps?.keywords?.length || 0;
                   const tlCount = rel.timelineIds?.length || 0;
@@ -1423,15 +1553,22 @@ export default function MicroLessonsModule({
                     <article
                       key={lesson.id}
                       onClick={() => openLesson(lesson.id)}
-                      className="archival-card archival-card-interactive flex cursor-pointer flex-col justify-between p-5"
+                      className={`archival-card archival-card-interactive ${gradeCardClass(lesson.grade)} flex cursor-pointer flex-col justify-between p-5`}
                     >
                       <div className="space-y-2.5">
-                        <div className="flex items-center justify-between gap-2">
-                          <span className="crimson-pill font-mono-archival rounded px-2.5 py-0.5 text-xs font-bold">
-                            Bài {lesson.code}
-                          </span>
+                        <div className="flex flex-wrap items-center justify-between gap-2">
+                          <div className="flex items-center gap-1.5">
+                            <span className={`${gradePillClass(lesson.grade)} font-mono-archival rounded px-2.5 py-0.5 text-xs font-bold`}>
+                              Bài {lesson.code}
+                            </span>
+                            {srsDue && (
+                              <span className="crit-pill font-mono-archival rounded px-1.5 py-0.5 text-[10px] font-bold">
+                                Đến hạn SRS
+                              </span>
+                            )}
+                          </div>
                           <span
-                            className={`${meta.badgeClass} font-mono-archival inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[11px] font-semibold`}
+                            className={`${meta.badgeClass} font-mono-archival inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[11px] font-bold`}
                           >
                             <StatusIcon className="h-3 w-3" />
                             {meta.label}
@@ -1449,11 +1586,11 @@ export default function MicroLessonsModule({
                         )}
                       </div>
 
-                      <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-[var(--border-ink)] pt-3 text-[11px] text-[var(--text-muted)]">
+                      <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-[var(--border)] pt-3 text-[11px] text-[var(--text-muted)]">
                         <span className="font-mono-archival">
                           {kwCount} từ khóa • {tlCount} mốc năm • {exCount} đề thi
                         </span>
-                        <span className="inline-flex items-center gap-1 font-semibold text-[var(--accent-crimson)]">
+                        <span className="inline-flex items-center gap-1 font-semibold text-[var(--accent-text)]">
                           Học bài <ArrowRight className="h-3.5 w-3.5" />
                         </span>
                       </div>

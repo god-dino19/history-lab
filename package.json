@@ -8,7 +8,9 @@
     "build": "vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "parse-data": "node scripts/parseHistoryData.mjs"
+    "parse-data": "node scripts/parseHistoryData.mjs",
+    "verify-data": "node scripts/verifyData.mjs --strict-lessons",
+    "test:engines": "node scripts/testEngines.mjs"
   },
   "dependencies": {
     "highlight.js": "^11.12.0",

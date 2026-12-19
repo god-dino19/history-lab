@@ -1,49 +1,177 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ================================================================
+   ARCHIVAL EMERALD STUDIO — DESIGN SYSTEM TOKENS
+   Light: Warm Archival Linen | Dark: Deep Moss Archive
+   85% Archival Neutral / 15% Emerald Moss & Antique Brass
+   ================================================================ */
 
 :root {
-  --bg-canvas: #faf7f2;
-  --bg-surface: #ffffff;
-  --bg-subtle: #f3ede2;
-  --bg-hover: #ebe3d5;
-  --border-ink: #e2d9c8;
-  --border-strong: #cfc2ac;
-  --text-primary: #1c1917;
-  --text-secondary: #57534e;
-  --text-muted: #78716c;
-  --accent-crimson: #991b1b;
-  --accent-crimson-hover: #7f1d1d;
-  --accent-crimson-soft: #fef2f2;
-  --accent-crimson-border: #fecaca;
-  --accent-bronze: #b45309;
-  --accent-bronze-bg: #fef3c7;
-  --accent-bronze-border: #fde68a;
-  --accent-emerald: #166534;
-  --accent-emerald-bg: #dcfce7;
-  --accent-emerald-border: #86efac;
-  --shadow-card: 0 1px 2px rgba(28, 25, 23, 0.03), 0 4px 16px rgba(28, 25, 23, 0.04);
+  /* Core Surfaces */
+  --bg-page: #f6f3ec;
+  --bg-surface: #fffdf9;
+  --bg-subtle: #ede8dc;
+  --bg-hover: #e3dcd0;
+
+  /* Borders */
+  --border: #d6cebe;
+  --border-strong: #115e59;
+
+  /* Ink Typography */
+  --text-primary: #18221f;
+  --text-secondary: #43524d;
+  --text-muted: #687671;
+
+  /* Primary Accent — Deep Emerald Moss */
+  --accent: #115e59;
+  --accent-hover: #0c4a46;
+  --accent-soft: #e3f2ef;
+  --accent-border: #99cbc3;
+  --accent-text: #115e59;
+  --accent-on: #fffdf9;
+
+  /* Secondary Accent — Antique Brass */
+  --brass: #9a6700;
+  --brass-text: #7a5100;
+  --brass-soft: #fbf3df;
+  --brass-border: #dec183;
+
+  /* Semantic Barem Keyword Scanner & Mastery Colors */
+  --match-bg: #dcfce7;
+  --match-text: #15803d;
+  --match-border: #86efac;
+  --match-solid: #15803d;
+
+  --miss-bg: #fef3c7;
+  --miss-text: #b45309;
+  --miss-border: #f59e0b;
+  --miss-solid: #d97706;
+
+  --crit-bg: #fee2e2;
+  --crit-text: #991b1b;
+  --crit-border: #fca5a5;
+
+  /* Warm Slate (Unseen / Neutral Status) */
+  --unseen-bg: #f1efea;
+  --unseen-text: #475569;
+  --unseen-border: #cbd5e1;
+
+  /* Grade / Category Color Coding */
+  --g11-accent: #0f766e;
+  --g11-bg: #ccfbf1;
+  --g11-text: #0f766e;
+  --g11-border: rgba(15, 118, 110, 0.4);
+
+  --g12-accent: #b45309;
+  --g12-bg: #fef3c7;
+  --g12-text: #b45309;
+  --g12-border: rgba(180, 83, 9, 0.4);
+
+  --g10-accent: #9a3412;
+  --g10-bg: #ffedd5;
+  --g10-text: #9a3412;
+  --g10-border: rgba(154, 52, 18, 0.4);
+
+  /* Rich Hero & Daily Queue Surfaces */
+  --hero-bg: linear-gradient(135deg, #e2f3ef 0%, #f4f8f6 60%, #fbf3e0 100%);
+  --hero-border: #0f766e;
+  --queue-bg: #fcf4e3;
+  --queue-border: rgba(217, 119, 6, 0.5);
+  --queue-accent: #b45309;
+  --progress-track: #e0d8c8;
+  --progress-fill: linear-gradient(90deg, #0f766e 0%, #15803d 55%, #d97706 100%);
+  --table-head-bg: #115e59;
+  --table-head-text: #ffffff;
+  --table-head-border: #0c4a46;
+
+  /* Grounded Crisp Elevation (zero fuzzy AI glow) */
+  --shadow-card: 0 2px 0 rgba(24, 34, 31, 0.05);
+  --shadow-card-hover: 0 4px 0 rgba(17, 94, 89, 0.14);
+  --shadow-overlay: 0 12px 32px rgba(24, 34, 31, 0.14), 0 2px 0 rgba(24, 34, 31, 0.06);
 }
 
 html.dark {
-  --bg-canvas: #141210;
-  --bg-surface: #1e1b18;
-  --bg-subtle: #282420;
-  --bg-hover: #332e29;
-  --border-ink: #36302a;
-  --border-strong: #4a4239;
-  --text-primary: #f5f0e6;
-  --text-secondary: #c7bfb3;
-  --text-muted: #938a7e;
-  --accent-crimson: #dc2626;
-  --accent-crimson-hover: #ef4444;
-  --accent-crimson-soft: rgba(153, 27, 27, 0.24);
-  --accent-crimson-border: rgba(220, 38, 38, 0.4);
-  --accent-bronze: #fbbf24;
-  --accent-bronze-bg: rgba(180, 83, 9, 0.24);
-  --accent-bronze-border: rgba(251, 191, 36, 0.35);
-  --accent-emerald: #4ade80;
-  --accent-emerald-bg: rgba(22, 101, 52, 0.28);
-  --accent-emerald-border: rgba(74, 222, 128, 0.35);
-  --shadow-card: 0 2px 6px rgba(0, 0, 0, 0.28), 0 10px 28px rgba(0, 0, 0, 0.2);
+  /* Core Surfaces — Deep Moss Archive (forest slate, never blue-black/purple) */
+  --bg-page: #0c1413;
+  --bg-surface: #13201e;
+  --bg-subtle: #1b2d2a;
+  --bg-hover: #223834;
+
+  /* Borders */
+  --border: #273d39;
+  --border-strong: #2dd4bf;
+
+  /* Ink Typography */
+  --text-primary: #f2efe7;
+  --text-secondary: #c2ccc8;
+  --text-muted: #8a9b95;
+
+  /* Primary Accent — Bright Moss Teal fill with bold dark text */
+  --accent: #14b8a6;
+  --accent-hover: #2dd4bf;
+  --accent-soft: #102b27;
+  --accent-border: #1e5750;
+  --accent-text: #2dd4bf;
+  --accent-on: #071614;
+
+  /* Secondary Accent — Antique Brass */
+  --brass: #f59e0b;
+  --brass-text: #fbbf24;
+  --brass-soft: #2a210f;
+  --brass-border: rgba(245, 158, 11, 0.45);
+
+  /* Semantic Barem Keyword Scanner & Mastery Colors */
+  --match-bg: #0f2e1e;
+  --match-text: #4ade80;
+  --match-border: #166534;
+  --match-solid: #22c55e;
+
+  --miss-bg: #2e220d;
+  --miss-text: #fbbf24;
+  --miss-border: #b45309;
+  --miss-solid: #f59e0b;
+
+  --crit-bg: #2d1416;
+  --crit-text: #fca5a5;
+  --crit-border: #7a2d33;
+
+  /* Warm Slate (Unseen / Neutral Status) */
+  --unseen-bg: #1c2c2a;
+  --unseen-text: #cbd5e1;
+  --unseen-border: #334e4a;
+
+  /* Grade / Category Color Coding */
+  --g11-accent: #2dd4bf;
+  --g11-bg: #11332e;
+  --g11-text: #2dd4bf;
+  --g11-border: rgba(45, 212, 191, 0.42);
+
+  --g12-accent: #fbbf24;
+  --g12-bg: #2e220d;
+  --g12-text: #fbbf24;
+  --g12-border: rgba(251, 191, 36, 0.42);
+
+  --g10-accent: #fb923c;
+  --g10-bg: #2e1910;
+  --g10-text: #fb923c;
+  --g10-border: rgba(251, 146, 60, 0.42);
+
+  /* Rich Hero & Daily Queue Surfaces */
+  --hero-bg: linear-gradient(135deg, #0e2b27 0%, #132220 65%, #231d11 100%);
+  --hero-border: rgba(45, 212, 191, 0.4);
+  --queue-bg: #211b0f;
+  --queue-border: rgba(217, 119, 6, 0.4);
+  --queue-accent: #fbbf24;
+  --progress-track: #203632;
+  --progress-fill: linear-gradient(90deg, #14b8a6 0%, #22c55e 55%, #f59e0b 100%);
+  --table-head-bg: #153733;
+  --table-head-text: #5eead4;
+  --table-head-border: #2dd4bf;
+
+  --shadow-card: 0 2px 0 rgba(0, 0, 0, 0.34);
+  --shadow-card-hover: 0 4px 0 rgba(45, 212, 191, 0.22);
+  --shadow-overlay: 0 18px 40px rgba(0, 0, 0, 0.48), 0 2px 0 rgba(0, 0, 0, 0.32);
 }
 
 * {
@@ -53,66 +181,290 @@ html.dark {
 body {
   margin: 0;
   font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
-  background-color: var(--bg-canvas);
+  font-size: 15px;
+  background-color: var(--bg-page);
   color: var(--text-primary);
-  line-height: 1.65;
+  line-height: 1.7;
   -webkit-font-smoothing: antialiased;
-  transition: background-color 0.2s ease, color 0.2s ease;
+  overflow-x: hidden;
+  transition: background-color 180ms ease, color 180ms ease;
 }
 
+html.dark body {
+  letter-spacing: 0.005em;
+}
+
+/* Editorial Typography */
 .font-serif-editorial {
   font-family: 'Lora', Georgia, 'Times New Roman', serif;
+  letter-spacing: -0.015em;
 }
 
 .font-mono-archival {
   font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
-}
-
-.archival-card {
-  background-color: var(--bg-surface);
-  border: 1px solid var(--border-ink);
-  box-shadow: var(--shadow-card);
-  border-radius: 12px;
-  transition: border-color 160ms cubic-bezier(0.22, 1, 0.36, 1),
-    box-shadow 160ms cubic-bezier(0.22, 1, 0.36, 1),
-    transform 160ms cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-html.dark .archival-card {
-  box-shadow: var(--shadow-card), inset 0 1px 0 rgba(255, 255, 255, 0.04);
-}
-
-.archival-card-interactive:hover {
-  border-color: var(--accent-crimson);
-  transform: translateY(-2px);
-  box-shadow: 0 8px 24px -8px rgba(153, 27, 27, 0.12), 0 2px 8px -2px rgba(28, 25, 23, 0.05);
+  font-variant-numeric: tabular-nums;
 }
 
 .tabular-nums {
   font-variant-numeric: tabular-nums;
 }
 
+/* Crisp Archival Cards */
+.archival-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-card);
+  border-radius: 10px;
+  transition:
+    border-color 160ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 160ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 160ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.archival-card-interactive:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-card-hover);
+}
+
+/* Rich Hero Banner & Daily Queue Panel */
+.hero-emerald-banner {
+  background: var(--hero-bg);
+  border: 2px solid var(--hero-border);
+  border-radius: 12px;
+  box-shadow: var(--shadow-card);
+}
+
+.daily-queue-panel {
+  background-color: var(--queue-bg);
+  border: 1.5px solid var(--queue-border);
+  border-radius: 12px;
+  box-shadow: var(--shadow-card);
+}
+
+.daily-queue-accent {
+  color: var(--queue-accent);
+}
+
+.progress-track {
+  background-color: var(--progress-track);
+}
+
+.progress-fill-rich {
+  background: var(--progress-fill);
+}
+
+.archival-accent-top {
+  border-top: 3px solid var(--accent);
+}
+
+.archival-brass-top {
+  border-top: 3px solid var(--brass);
+}
+
+.archival-index-card {
+  border-left: 3px solid var(--accent);
+}
+
+.archival-brass-rule {
+  border-left: 3px solid var(--brass);
+  background-color: var(--bg-subtle);
+}
+
 .archival-subtle {
   background-color: var(--bg-subtle);
-  border: 1px solid var(--border-ink);
+  border: 1px solid var(--border);
 }
 
-.barem-pill {
-  background-color: var(--accent-bronze-bg);
-  color: var(--accent-bronze);
-  border: 1px solid var(--accent-bronze-border);
+/* Grade / Category Color Identity Cards & Pills */
+.grade-11-card {
+  border-top: 3px solid var(--g11-accent);
+  border-left: 3px solid var(--g11-accent);
+}
+.grade-11-card:hover {
+  border-color: var(--g11-accent);
+  box-shadow: 0 4px 0 rgba(15, 118, 110, 0.18);
 }
 
-.crimson-pill {
-  background-color: var(--accent-crimson-soft);
-  color: var(--accent-crimson);
-  border: 1px solid var(--accent-crimson-border);
+.grade-12-card {
+  border-top: 3px solid var(--g12-accent);
+  border-left: 3px solid var(--g12-accent);
+}
+.grade-12-card:hover {
+  border-color: var(--g12-accent);
+  box-shadow: 0 4px 0 rgba(180, 83, 9, 0.2);
 }
 
-.emerald-pill {
-  background-color: var(--accent-emerald-bg);
-  color: var(--accent-emerald);
-  border: 1px solid var(--accent-emerald-border);
+.grade-10-card {
+  border-top: 3px solid var(--g10-accent);
+  border-left: 3px solid var(--g10-accent);
+}
+.grade-10-card:hover {
+  border-color: var(--g10-accent);
+  box-shadow: 0 4px 0 rgba(154, 52, 18, 0.2);
+}
+
+.grade-11-pill {
+  background-color: var(--g11-bg);
+  color: var(--g11-text);
+  border: 1px solid var(--g11-border);
+}
+
+.grade-12-pill {
+  background-color: var(--g12-bg);
+  color: var(--g12-text);
+  border: 1px solid var(--g12-border);
+}
+
+.grade-10-pill {
+  background-color: var(--g10-bg);
+  color: var(--g10-text);
+  border: 1px solid var(--g10-border);
+}
+
+.grade-11-active {
+  background-color: #0f766e;
+  color: #ffffff;
+  font-weight: 700;
+}
+html.dark .grade-11-active {
+  background-color: #2dd4bf;
+  color: #071614;
+}
+
+.grade-12-active {
+  background-color: #b45309;
+  color: #ffffff;
+  font-weight: 700;
+}
+html.dark .grade-12-active {
+  background-color: #fbbf24;
+  color: #1f1404;
+}
+
+.grade-10-active {
+  background-color: #9a3412;
+  color: #ffffff;
+  font-weight: 700;
+}
+html.dark .grade-10-active {
+  background-color: #fb923c;
+  color: #1f0d05;
+}
+
+/* Primary CTA Button */
+.btn-accent {
+  background-color: var(--accent);
+  color: var(--accent-on);
+  font-weight: 700;
+  transition:
+    background-color 150ms ease,
+    transform 120ms ease;
+}
+
+.btn-accent:hover {
+  background-color: var(--accent-hover);
+}
+
+/* Semantic Pills & Tags */
+.accent-pill {
+  background-color: var(--accent-soft);
+  color: var(--accent-text);
+  border: 1px solid var(--accent-border);
+}
+
+.brass-pill {
+  background-color: var(--brass-soft);
+  color: var(--brass-text);
+  border: 1px solid var(--brass-border);
+}
+
+.match-pill {
+  background-color: var(--match-bg);
+  color: var(--match-text);
+  border: 1px solid var(--match-border);
+}
+
+.miss-pill {
+  background-color: var(--miss-bg);
+  color: var(--miss-text);
+  border: 1px solid var(--miss-border);
+}
+
+.unseen-pill {
+  background-color: var(--unseen-bg);
+  color: var(--unseen-text);
+  border: 1px solid var(--unseen-border);
+}
+
+.crit-pill {
+  background-color: var(--crit-bg);
+  color: var(--crit-text);
+  border: 1px solid var(--crit-border);
+}
+
+/* Archival Comparison Table — Solid Deep Emerald Header (Dark: #153733 / #5EEAD4) */
+.archival-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.archival-table thead th {
+  background-color: var(--table-head-bg);
+  color: var(--table-head-text);
+  font-family: 'Lora', Georgia, serif;
+  font-weight: 600;
+  padding: 0.8rem 1rem;
+  border-bottom: 2px solid var(--table-head-border);
+}
+
+.archival-table tbody tr {
+  border-bottom: 1px solid var(--border);
+  background-color: var(--bg-surface);
+}
+
+.archival-table tbody tr:nth-child(even) {
+  background-color: var(--bg-page);
+}
+
+.archival-table tbody td {
+  padding: 0.85rem 1rem;
+  vertical-align: top;
+}
+
+/* Archival Timeline Spine — Vibrant Emerald Spine & Rich Brass/Emerald Nodes */
+.timeline-spine {
+  position: relative;
+  padding-left: 1.65rem;
+}
+
+.timeline-spine::before {
+  content: '';
+  position: absolute;
+  top: 0.75rem;
+  bottom: 0.75rem;
+  left: 0.5rem;
+  width: 2.5px;
+  background: linear-gradient(180deg, var(--g11-accent) 0%, var(--g12-accent) 100%);
+  opacity: 0.85;
+}
+
+.timeline-node {
+  position: relative;
+}
+
+.timeline-node::before {
+  content: '';
+  position: absolute;
+  top: 1.35rem;
+  left: -1.4375rem;
+  width: 0.6875rem;
+  height: 0.6875rem;
+  border-radius: 9999px;
+  background-color: var(--g12-accent);
+  border: 2px solid var(--bg-surface);
+  box-shadow: 0 0 0 2px var(--g11-accent);
 }
 
 /* 3D Flashcard Flip */
@@ -143,13 +495,13 @@ html.dark .archival-card {
   transform: rotateY(180deg);
 }
 
-/* UI/UX Pro Max: Accessible keyboard focus & reduced motion */
+/* Accessible keyboard focus & reduced motion */
 button:focus-visible,
 a:focus-visible,
 input:focus-visible,
 select:focus-visible,
 textarea:focus-visible {
-  outline: 2px solid var(--accent-crimson);
+  outline: 2px solid var(--border-strong);
   outline-offset: 2px;
 }
 
@@ -171,18 +523,57 @@ textarea:focus-visible {
 }
 
 ::-webkit-scrollbar-track {
-  background: var(--bg-canvas);
+  background: var(--bg-page);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--border-strong);
+  background: var(--border);
   border-radius: 999px;
 }
 
-/* Print / Exam-Eve PDF Cheat-Sheet */
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+/* Print / Exam-Eve A4 Study Pack (Crisp Black-on-White, Zero Dark Ink Waste) */
 @media print {
   @page {
+    size: A4 portrait;
     margin: 12mm;
+  }
+
+  :root,
+  html,
+  html.dark {
+    --bg-page: #ffffff !important;
+    --bg-surface: #ffffff !important;
+    --bg-subtle: #f8fafc !important;
+    --bg-hover: #f8fafc !important;
+    --border: #94a3b8 !important;
+    --border-strong: #0f172a !important;
+    --text-primary: #000000 !important;
+    --text-secondary: #1e293b !important;
+    --text-muted: #334155 !important;
+    --accent: #0f172a !important;
+    --accent-text: #000000 !important;
+    --accent-soft: #f8fafc !important;
+    --accent-border: #64748b !important;
+    --brass: #0f172a !important;
+    --brass-text: #000000 !important;
+    --brass-soft: #f8fafc !important;
+    --brass-border: #64748b !important;
+    --match-bg: #f8fafc !important;
+    --match-text: #000000 !important;
+    --match-border: #64748b !important;
+    --miss-bg: #f8fafc !important;
+    --miss-text: #000000 !important;
+    --miss-border: #64748b !important;
+    --crit-bg: #f8fafc !important;
+    --crit-text: #000000 !important;
+    --crit-border: #64748b !important;
+    --table-head-bg: #f1f5f9 !important;
+    --table-head-text: #000000 !important;
+    --table-head-border: #0f172a !important;
   }
 
   html,
@@ -190,37 +581,84 @@ textarea:focus-visible {
   body {
     background: #ffffff !important;
     color: #000000 !important;
-    font-size: 11pt !important;
+    font-size: 10.5pt !important;
     line-height: 1.45 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 
   header,
   footer,
+  nav,
+  aside,
   .no-print {
     display: none !important;
   }
 
   main {
     max-width: 100% !important;
+    width: 100% !important;
     padding: 0 !important;
     margin: 0 !important;
   }
 
   .archival-card,
-  .print-lesson-card {
+  .hero-emerald-banner,
+  .daily-queue-panel,
+  .print-lesson-card,
+  .print-section-card {
     background: #ffffff !important;
     color: #000000 !important;
-    border: 1px solid #cbd5e1 !important;
+    border: 1px solid #94a3b8 !important;
     box-shadow: none !important;
+    border-radius: 4px !important;
     break-inside: avoid !important;
     page-break-inside: avoid !important;
   }
 
-  .barem-pill,
-  .crimson-pill,
-  .emerald-pill {
+  .archival-table {
+    width: 100% !important;
+    min-width: 0 !important;
+    border: 1px solid #475569 !important;
+  }
+
+  .archival-table thead th {
+    background: #f1f5f9 !important;
+    color: #000000 !important;
+    border-bottom: 1.5px solid #0f172a !important;
+    border-right: 1px solid #94a3b8 !important;
+    padding: 6px 8px !important;
+  }
+
+  .archival-table tbody tr,
+  .archival-table tbody tr:nth-child(even) {
+    background: #ffffff !important;
+    break-inside: avoid !important;
+  }
+
+  .archival-table tbody td {
+    color: #000000 !important;
+    border-bottom: 1px solid #cbd5e1 !important;
+    border-right: 1px solid #cbd5e1 !important;
+    padding: 6px 8px !important;
+  }
+
+  .accent-pill,
+  .brass-pill,
+  .match-pill,
+  .miss-pill,
+  .unseen-pill,
+  .crit-pill,
+  .grade-11-pill,
+  .grade-12-pill,
+  .grade-10-pill {
     background: #f8fafc !important;
     color: #000000 !important;
-    border: 1px solid #94a3b8 !important;
+    border: 1px solid #64748b !important;
+  }
+
+  .print-page-break {
+    page-break-before: always;
+    break-before: page;
   }
 }

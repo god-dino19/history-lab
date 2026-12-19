@@ -392,7 +392,7 @@
     "maxScore": "3,0 điểm",
     "fullPrompt": "Đọc đoạn nhận định: \"Sự sụp đổ của chế độ xã hội chủ nghĩa ở Liên Xô và Đông Âu cuối thế kỷ XX không phải là sự cáo chung của lý tưởng xã hội chủ nghĩa.\" Bằng kiến thức lịch sử về chủ nghĩa xã hội từ năm 1917 đến nay, hãy chứng minh nhận định trên và rút ra bài học cho Việt Nam hiện nay.",
     "sourceExcerpt": "Sự sụp đổ của chế độ xã hội chủ nghĩa ở Liên Xô và Đông Âu cuối thế kỷ XX không phải là sự cáo chung của lý tưởng xã hội chủ nghĩa.",
-    "questionTask": "Đọc đoạn nhận định: \"Sự sụp đổ của chế độ xã hội chủ nghĩa ở Liên Xô và Đông Âu cuối thế kỷ XX không phải là sự cáo chung của lý tưởng xã hội chủ nghĩa.\" Bằng kiến thức lịch sử về chủ nghĩa xã hội từ năm 1917 đến nay, hãy chứng minh nhận định trên và rút ra bài học cho Việt Nam hiện nay.",
+    "questionTask": "Bằng kiến thức lịch sử về chủ nghĩa xã hội từ năm 1917 đến nay, hãy chứng minh nhận định trên và rút ra bài học cho Việt Nam hiện nay.",
     "baremSections": [
       {
         "title": "Phân tích bản chất sự sụp đổ ở Liên Xô – Đông Âu",
