@@ -37,15 +37,21 @@
   },
   "lesson-11-3": {
     "timelineIds": [
-      "tl-18"
+      "tl-18",
+      "tl-51",
+      "tl-52"
     ],
-    "comparisonIds": [],
+    "comparisonIds": [
+      "comp-11"
+    ],
     "examIds": [
       "exam-6"
     ],
     "glossaryIds": [
       "term-15",
-      "term-16"
+      "term-16",
+      "term-31",
+      "term-32"
     ]
   },
   "lesson-11-4": {
@@ -53,10 +59,14 @@
       "tl-6",
       "tl-7",
       "tl-9",
-      "tl-15"
+      "tl-15",
+      "tl-48",
+      "tl-49",
+      "tl-50"
     ],
     "comparisonIds": [
-      "comp-2"
+      "comp-2",
+      "comp-11"
     ],
     "examIds": [
       "exam-5"
@@ -72,7 +82,8 @@
     "timelineIds": [
       "tl-8",
       "tl-10",
-      "tl-17"
+      "tl-17",
+      "tl-49"
     ],
     "comparisonIds": [
       "comp-3"
@@ -82,7 +93,8 @@
     ],
     "glossaryIds": [
       "term-21",
-      "term-22"
+      "term-22",
+      "term-33"
     ]
   },
   "lesson-11-6": {
@@ -152,20 +164,24 @@
     "timelineIds": [
       "tl-27",
       "tl-29",
-      "tl-30"
+      "tl-30",
+      "tl-53"
     ],
     "comparisonIds": [
       "comp-5",
-      "comp-6"
+      "comp-6",
+      "comp-9"
     ],
     "examIds": [
       "exam-13",
       "exam-14",
-      "exam-15"
+      "exam-15",
+      "exam-20"
     ],
     "glossaryIds": [
       "term-17",
-      "term-18"
+      "term-18",
+      "term-34"
     ]
   },
   "lesson-12-5": {
@@ -175,19 +191,25 @@
       "tl-35"
     ],
     "comparisonIds": [
-      "comp-6"
+      "comp-6",
+      "comp-9",
+      "comp-10"
     ],
     "examIds": [
       "exam-14",
-      "exam-15"
+      "exam-15",
+      "exam-20"
     ],
     "glossaryIds": [
-      "term-29"
+      "term-29",
+      "term-35"
     ]
   },
   "lesson-12-6": {
     "timelineIds": [
-      "tl-38"
+      "tl-38",
+      "tl-54",
+      "tl-55"
     ],
     "comparisonIds": [],
     "examIds": [
@@ -195,7 +217,8 @@
     ],
     "glossaryIds": [
       "term-17",
-      "term-23"
+      "term-23",
+      "term-36"
     ]
   },
   "lesson-12-7": {
@@ -229,7 +252,8 @@
       "exam-18"
     ],
     "glossaryIds": [
-      "term-30"
+      "term-30",
+      "term-36"
     ]
   },
   "lesson-12-9": {
@@ -283,7 +307,7 @@
       "comp-8"
     ],
     "examIds": [
-      "exam-1"
+      "exam-19"
     ],
     "glossaryIds": [
       "term-7",

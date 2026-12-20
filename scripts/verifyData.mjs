@@ -41,10 +41,10 @@ const comparisonIds = new Set((comparisons || []).map((x) => x.id));
 const examIds = new Set((examBank || []).map((x) => x.id));
 const lessonIds = new Set((microLessons || []).map((x) => x.id));
 
-// 1. Verify glossary.json (30 items)
+// 1. Verify glossary.json (36 items)
 if (Array.isArray(glossary)) {
-  if (glossary.length !== 30) {
-    fail(`glossary.json: expected 30 items, found ${glossary.length}`);
+  if (glossary.length !== 36) {
+    fail(`glossary.json: expected 36 items, found ${glossary.length}`);
   }
   for (const item of glossary) {
     if (!isNonEmptyString(item.plainMeaning)) {
@@ -59,10 +59,10 @@ if (Array.isArray(glossary)) {
   }
 }
 
-// 2. Verify timeline.json (47 items)
+// 2. Verify timeline.json (55 items)
 if (Array.isArray(timeline)) {
-  if (timeline.length !== 47) {
-    fail(`timeline.json: expected 47 items, found ${timeline.length}`);
+  if (timeline.length !== 55) {
+    fail(`timeline.json: expected 55 items, found ${timeline.length}`);
   }
   for (const item of timeline) {
     if (!isNonEmptyString(item.memoryCue)) {
@@ -75,10 +75,10 @@ if (Array.isArray(timeline)) {
   }
 }
 
-// 3. Verify comparisons.json (8 items)
+// 3. Verify comparisons.json (11 items)
 if (Array.isArray(comparisons)) {
-  if (comparisons.length !== 8) {
-    fail(`comparisons.json: expected 8 items, found ${comparisons.length}`);
+  if (comparisons.length !== 11) {
+    fail(`comparisons.json: expected 11 items, found ${comparisons.length}`);
   }
   const validGrades = new Set(['10', '11', '12', 'MIX']);
   for (const item of comparisons) {
@@ -91,18 +91,31 @@ if (Array.isArray(comparisons)) {
   }
 }
 
-// 4. Verify examBank.json (18 items)
+// 4. Verify examBank.json (20 items, exact 3.00 barem sum & valid lessonIds)
 if (Array.isArray(examBank)) {
-  if (examBank.length !== 18) {
-    fail(`examBank.json: expected 18 items, found ${examBank.length}`);
+  if (examBank.length !== 20) {
+    fail(`examBank.json: expected 20 items, found ${examBank.length}`);
   }
   for (const item of examBank) {
+    let baremSum = 0;
+    for (const sec of item.baremSections || []) {
+      for (const bi of sec.items || []) {
+        const val = Number.parseFloat(String(bi.points || '').replace(/đ/g, '').replace(',', '.'));
+        if (!Number.isNaN(val)) baremSum += val;
+      }
+    }
+    if (Math.abs(baremSum - 3.0) > 0.001) {
+      fail(`examBank.json [${item.id}]: barem total must equal 3.00đ (found ${baremSum.toFixed(3)})`);
+    }
     if (!Array.isArray(item.lessonIds) || item.lessonIds.length < 1) {
       fail(`examBank.json [${item.id}]: lessonIds must have >= 1 item`);
     } else {
       for (const lid of item.lessonIds) {
         if (!lessonIds.has(lid)) {
           fail(`examBank.json [${item.id}]: broken lessonId reference "${lid}"`);
+        }
+        if (lessonRelations?.[lid] && !(lessonRelations[lid].examIds || []).includes(item.id)) {
+          fail(`Symmetry error: examBank [${item.id}] references "${lid}" but lessonRelations.${lid}.examIds is missing "${item.id}"`);
         }
       }
     }
@@ -142,6 +155,12 @@ if (lessonRelations && typeof lessonRelations === 'object' && !Array.isArray(les
         if (!validSet.has(refId)) {
           fail(`lessonRelations.json [${lid}]: broken ${field} reference "${refId}"`);
         }
+      }
+    }
+    for (const eid of rel.examIds || []) {
+      const exObj = (examBank || []).find((e) => e.id === eid);
+      if (exObj && !(exObj.lessonIds || []).includes(lid)) {
+        fail(`Symmetry error: lessonRelations.${lid}.examIds includes "${eid}" but examBank [${eid}].lessonIds omits "${lid}"`);
       }
     }
   }

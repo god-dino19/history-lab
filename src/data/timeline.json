@@ -30,6 +30,21 @@
     "memoryCue": "938 Bạch Đằng: Mở kỷ nguyên độc lập tự chủ"
   },
   {
+    "id": "tl-48",
+    "year": "981",
+    "grade": "11",
+    "level": "CAP_CUM",
+    "scope": "VN",
+    "title": "Lê Hoàn lãnh đạo kháng chiến chống quân Tống lần thứ nhất",
+    "causalChain": {
+      "context": "Nhà Đinh gặp biến cố nội bộ, nhà Tống nhân cơ hội sang xâm lược Đại Cồ Việt.",
+      "action": "Lê Hoàn tổ chức chặn đánh quyết liệt quân Tống tại sông Bạch Đằng và Chi Lăng.",
+      "impact": "Đập tan mưu đồ xâm lược của nhà Tống, bảo vệ vững chắc nền độc lập non trẻ."
+    },
+    "summary": "Nhà Tống nhân lúc Đại Cồ Việt gặp biến cố để xâm lược → Lê Hoàn tổ chức phòng ngự và phản công thắng lợi tại Bạch Đằng, Chi Lăng (981) → Giữ vững nền độc lập và chủ quyền quốc gia.",
+    "memoryCue": "981 Lê Hoàn: Chặn Tống ở Bạch Đằng – Chi Lăng"
+  },
+  {
     "id": "tl-3",
     "year": "1010",
     "grade": "10",
@@ -120,6 +135,21 @@
     "memoryCue": "1397–1407 Hồ Quý Ly: Tiến bộ nhưng mất lòng dân"
   },
   {
+    "id": "tl-49",
+    "year": "1406–1407",
+    "grade": "11",
+    "level": "CAP_CUM",
+    "scope": "VN",
+    "title": "Kháng chiến chống quân Minh thất bại của nhà Hồ",
+    "causalChain": {
+      "context": "Nhà Minh lấy cớ \"phù Trần diệt Hồ\" đem hơn 20 vạn quân sang xâm lược nước Đại Ngu.",
+      "action": "Nhà Hồ nặng về phòng thủ thành lũy (thành Đa Bang) và không quy tụ được sức dân.",
+      "impact": "Thất bại năm 1407, nước ta rơi vào 20 năm đô hộ nhà Minh — bài học sâu sắc về \"lòng dân\"."
+    },
+    "summary": "Quân Minh xâm lược Đại Ngu (1406) → Nhà Hồ nặng phòng thủ thành lũy, thiếu đường lối chiến tranh nhân dân và mất lòng dân → Thất bại năm 1407, để lại bài học cốt lõi về khối đại đoàn kết.",
+    "memoryCue": "1406–1407 Nhà Hồ: Nặng phòng thủ, mất lòng dân → Thất bại"
+  },
+  {
     "id": "tl-9",
     "year": "1418–1427",
     "grade": "11",
@@ -143,7 +173,7 @@
     "title": "Cải cách toàn diện của vua Lê Thánh Tông",
     "causalChain": {
       "context": "Bộ máy hành chính đầu thời Lê sơ còn cồng kềnh.",
-      "action": "Bãi bỏ Tể tướng, chia 13 Đạo, ban hành Luật Hồng Đức (1483).",
+      "action": "Bỏ Tể tướng, lập 6 Bộ–6 Khoa, chia 12 đạo (1466) → 13 đạo (1471), Luật Hồng Đức (1483).",
       "impact": "Đưa quân chủ chuyên chế tập quyền đạt đỉnh cao thịnh trị."
     },
     "summary": "Bộ máy hành chính thời đầu Lê sơ còn cồng kềnh → Bãi bỏ Tể tướng, chia 13 Đạo thừa tuyên, ban hành Quốc triều hình luật (1483) → Đưa thể chế quân chủ chuyên chế tập quyền đạt đỉnh cao thịnh trị.",
@@ -165,21 +195,6 @@
     "memoryCue": "Thế kỷ XVII: Đội Hoàng Sa cắm mốc chủ quyền sớm nhất"
   },
   {
-    "id": "tl-12",
-    "year": "1640–1689",
-    "grade": "11",
-    "level": "CAP_TRUONG",
-    "scope": "TG",
-    "title": "Cách mạng tư sản Anh",
-    "causalChain": {
-      "context": "Chế độ chuyên chế Stuart cản trở kinh tế tư bản.",
-      "action": "Nội chiến nổ ra và Chính biến năm 1688 thắng lợi.",
-      "impact": "Thiết lập quân chủ lập hiến, mở đường kinh tế tư bản."
-    },
-    "summary": "Chế độ chuyên chế Stuart cản trở kinh tế tư bản → Nội chiến và Chính biến năm 1688 → Thiết lập thể chế quân chủ lập hiến, mở đường cho kinh tế tư bản phát triển.",
-    "memoryCue": "1640–1689 Anh: Tư sản + Quý tộc mới → Quân chủ lập hiến"
-  },
-  {
     "id": "tl-13",
     "year": "Nửa sau thế kỷ XVIII",
     "grade": "10",
@@ -195,19 +210,19 @@
     "memoryCue": "CMCN 1.0: Máy hơi nước → Cơ khí hóa"
   },
   {
-    "id": "tl-14",
-    "year": "1775–1783",
+    "id": "tl-12",
+    "year": "1642–1688",
     "grade": "11",
-    "level": "CAP_CUM",
+    "level": "CAP_TRUONG",
     "scope": "TG",
-    "title": "Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ",
+    "title": "Cách mạng tư sản Anh",
     "causalChain": {
-      "context": "Thực dân Anh kìm hãm kinh tế và áp thuế nặng 13 thuộc địa.",
-      "action": "Thông qua Tuyên ngôn Độc lập (1776) và đánh bại quân Anh.",
-      "impact": "Khai sinh Hợp chúng quốc Hoa Kỳ, mở đường CNTB ngoài châu Âu."
+      "context": "Chế độ chuyên chế Stuart cản trở kinh tế tư bản.",
+      "action": "Nội chiến cách mạng (từ 1642) và \"Cách mạng vinh quang\" (1688) lật đổ chuyên chế.",
+      "impact": "Thiết lập quân chủ lập hiến, mở đường kinh tế tư bản."
     },
-    "summary": "Thực dân Anh kìm hãm kinh tế và áp đặt thuế nặng → Thông qua Tuyên ngôn Độc lập (1776) và đánh bại quân Anh → Thành lập Hợp chúng quốc Hoa Kỳ, mở đường cho chủ nghĩa tư bản ngoài châu Âu.",
-    "memoryCue": "1775–1783 Bắc Mỹ: Giải phóng dân tộc lập nước Mỹ"
+    "summary": "Chế độ chuyên chế Stuart cản trở kinh tế tư bản (mâu thuẫn Nghị viện 1640) → Nội chiến 1642 và \"Cách mạng vinh quang\" 1688 → Thiết lập quân chủ lập hiến (Đạo luật Quyền lợi 1689), mở đường cho CNTB.",
+    "memoryCue": "1642–1688 Anh: Tư sản + Quý tộc mới → Quân chủ lập hiến"
   },
   {
     "id": "tl-15",
@@ -223,6 +238,21 @@
     },
     "summary": "Đất nước chia cắt Đàng Trong – Đàng Ngoài và nạn ngoại xâm Xiêm, Thanh → Quang Trung thực hiện lối đánh thần tốc, táo bạo, bất ngờ → Lật đổ các tập đoàn phong kiến, đại phá 5 vạn quân Xiêm và 29 vạn quân Thanh.",
     "memoryCue": "1771–1792 Tây Sơn: Thống nhất bước đầu, đại phá Xiêm – Thanh"
+  },
+  {
+    "id": "tl-14",
+    "year": "1775–1783",
+    "grade": "11",
+    "level": "CAP_CUM",
+    "scope": "TG",
+    "title": "Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ",
+    "causalChain": {
+      "context": "Thực dân Anh kìm hãm kinh tế và áp thuế nặng 13 thuộc địa.",
+      "action": "Thông qua Tuyên ngôn Độc lập (1776) và đánh bại quân Anh.",
+      "impact": "Khai sinh Hợp chúng quốc Hoa Kỳ, mở đường CNTB ngoài châu Âu."
+    },
+    "summary": "Thực dân Anh kìm hãm kinh tế và áp đặt thuế nặng → Thông qua Tuyên ngôn Độc lập (1776) và đánh bại quân Anh → Thành lập Hợp chúng quốc Hoa Kỳ, mở đường cho chủ nghĩa tư bản ngoài châu Âu.",
+    "memoryCue": "1775–1783 Bắc Mỹ: Giải phóng dân tộc lập nước Mỹ"
   },
   {
     "id": "tl-16",
@@ -248,11 +278,26 @@
     "title": "Cải cách hành chính của vua Minh Mạng",
     "causalChain": {
       "context": "Tình trạng phân quyền Bắc Thành, Gia Định Thành sau thống nhất.",
-      "action": "Chia cả nước thành 30 tỉnh, lập Nội các, Cơ mật viện, quy chế Hồi tỵ.",
+      "action": "Lập Nội các (1829), chia 30 tỉnh (1831–1832), lập Cơ mật viện (1834) và quy chế Hồi tỵ.",
       "impact": "Hoàn thiện thống nhất hành chính từ trung ương đến địa phương."
     },
     "summary": "Tình trạng phân quyền Bắc Thành, Gia Định Thành sau thống nhất → Xóa bỏ tổng trấn, chia cả nước thành 30 tỉnh và phủ Thừa Thiên, lập Nội các và Cơ mật viện → Hoàn thiện thống nhất hành chính từ trung ương đến địa phương.",
     "memoryCue": "1831–1832 Minh Mạng: 30 tỉnh + Quy chế Hồi tỵ"
+  },
+  {
+    "id": "tl-50",
+    "year": "01/09/1858",
+    "grade": "11",
+    "level": "CAP_TRUONG",
+    "scope": "VN",
+    "title": "Liên quân Pháp – Tây Ban Nha nổ súng xâm lược Đà Nẵng",
+    "causalChain": {
+      "context": "Chủ nghĩa tư bản phương Tây mở rộng thuộc địa; triều Nguyễn bảo thủ, bế quan tỏa cảng.",
+      "action": "Pháp nổ súng tại Đà Nẵng (1/9/1858); triều Nguyễn nặng phòng thủ, chủ hòa cắt đất qua các hiệp ước.",
+      "impact": "Mở đầu quá trình mất nước (hoàn tất năm 1884), đối lập hoàn toàn với cải cách ở Xiêm."
+    },
+    "summary": "Liên quân Pháp – Tây Ban Nha nổ súng tấn công Đà Nẵng (1/9/1858) → Triều Nguyễn tổ chức kháng chiến nhưng nặng phòng thủ, thiếu kiên quyết và ký hiệp ước đầu hàng → Việt Nam mất độc lập năm 1884.",
+    "memoryCue": "01/09/1858 Đà Nẵng: Pháp mở màn xâm lược Việt Nam"
   },
   {
     "id": "tl-18",
@@ -390,6 +435,21 @@
     "memoryCue": "08–09/1945: Chớp thời cơ giành độc lập, Tuyên ngôn 2/9"
   },
   {
+    "id": "tl-51",
+    "year": "17/08/1945 & 12/10/1945",
+    "grade": "11",
+    "level": "CAP_CUM",
+    "scope": "TG",
+    "title": "In-đô-nê-xi-a và Lào chớp thời cơ tuyên bố độc lập",
+    "causalChain": {
+      "context": "Phát xít Nhật đầu hàng Đồng minh (8/1945) tạo khoảng trống quyền lực khắp Đông Nam Á.",
+      "action": "In-đô-nê-xi-a (17/8/1945), Việt Nam (2/9/1945) và Lào (12/10/1945) lần lượt tuyên bố độc lập.",
+      "impact": "Khởi đầu làn sóng giành độc lập dân tộc sâu rộng trên toàn khu vực Đông Nam Á."
+    },
+    "summary": "Phát xít Nhật đầu hàng Đồng minh (8/1945) → Ba nước In-đô-nê-xi-a (17/8), Việt Nam (2/9) và Lào (12/10) tiên phong tuyên bố độc lập → Cổ vũ mạnh mẽ phong trào giải phóng dân tộc Đông Nam Á.",
+    "memoryCue": "1945 Đông Nam Á: In-đô (17/8) – VN (2/9) – Lào (12/10)"
+  },
+  {
     "id": "tl-27",
     "year": "06/03/1946 & 19/12/1946",
     "grade": "12",
@@ -433,6 +493,36 @@
     },
     "summary": "Thực dân Pháp thực hiện \"đánh nhanh thắng nhanh\" và bao vây căn cứ địa → Đánh bại tiến công tại Việt Bắc (1947) và khai thông biên giới Việt – Trung (1950) → Phá sản \"đánh nhanh thắng nhanh\" và giành thế chủ động trên chiến trường chính Bắc Bộ.",
     "memoryCue": "1947–1950: Việt Bắc phá thế vây, Biên giới giành chủ động"
+  },
+  {
+    "id": "tl-52",
+    "year": "1950–1970",
+    "grade": "11",
+    "level": "CAP_CUM",
+    "scope": "TG",
+    "title": "Nhóm ASEAN-5 chuyển kinh tế hướng nội sang hướng ngoại",
+    "causalChain": {
+      "context": "Các nước Đông Nam Á tái thiết từ xuất phát điểm thấp sau khi giành độc lập.",
+      "action": "Triển khai công nghiệp hóa thay thế nhập khẩu (50–60) rồi chuyển sang hướng về xuất khẩu (cuối 60–70).",
+      "impact": "Tạo tốc độ tăng trưởng cao, đưa Xin-ga-po trở thành một trong 4 \"con rồng châu Á\"."
+    },
+    "summary": "Nhu cầu tái thiết kinh tế sau độc lập → Nhóm 5 nước sáng lập ASEAN chuyển từ chiến lược hướng nội sang hướng ngoại (thu hút FDI, đẩy mạnh xuất khẩu) → Kinh tế bứt phá, Xin-ga-po thành con rồng châu Á.",
+    "memoryCue": "1950–1970 ASEAN-5: Hướng nội (50–60) → Hướng ngoại (cuối 60–70)"
+  },
+  {
+    "id": "tl-53",
+    "year": "1953–1954",
+    "grade": "12",
+    "level": "CAP_CUM",
+    "scope": "VN",
+    "title": "Cuộc tiến công chiến lược Đông – Xuân 1953–1954",
+    "causalChain": {
+      "context": "Pháp – Mỹ triển khai Kế hoạch Na-va tập trung 44 tiểu đoàn cơ động ở đồng bằng Bắc Bộ.",
+      "action": "Quân ta vận dụng nghệ thuật \"điều địch để đánh địch\", tiến công nhiều hướng làm địch phân tán thành 5 nơi.",
+      "impact": "Làm phá sản bước đầu Kế hoạch Na-va, tạo thế trực tiếp cho Chiến dịch Điện Biên Phủ."
+    },
+    "summary": "Pháp tập trung binh lực theo Kế hoạch Na-va → Quân ta mở 5 hướng tiến công buộc khối cơ động địch phải xé lẻ (\"điều địch để đánh địch\") → Phá sản bước đầu Kế hoạch Na-va, dồn địch vào Điện Biên Phủ.",
+    "memoryCue": "1953–1954 Đông–Xuân: \"Điều địch để đánh địch\", phá Kế hoạch Na-va"
   },
   {
     "id": "tl-30",
@@ -510,6 +600,21 @@
     "memoryCue": "1972–1973: Đánh bại B52 → Hiệp định Pa-ri, Mỹ rút quân"
   },
   {
+    "id": "tl-38",
+    "year": "1975–1989",
+    "grade": "12",
+    "level": "CAP_TRUONG",
+    "scope": "VN",
+    "title": "Đấu tranh bảo vệ biên giới Tây Nam, phía Bắc và Biển Đông",
+    "causalChain": {
+      "context": "Pôn Pốt xâm phạm Tây Nam; Trung Quốc đánh biên giới Bắc và Gạc Ma.",
+      "action": "Giải phóng Phnôm Pênh (1979), giữ vững biên giới phía Bắc và Trường Sa.",
+      "impact": "Bảo vệ toàn vẹn lãnh thổ Tổ quốc và làm tròn nghĩa vụ quốc tế."
+    },
+    "summary": "Tập đoàn Pôn Pốt xâm phạm Tây Nam; quân Trung Quốc tấn công biên giới phía Bắc (17/2/1979) và đánh chiếm Gạc Ma (14/3/1988) → Giải phóng Phnôm Pênh (7/1/1979), kiên cường giữ vững 6 tỉnh biên giới và đảo chìm Trường Sa → Bảo vệ toàn vẹn lãnh thổ và làm tròn nghĩa vụ quốc tế.",
+    "memoryCue": "1975–1989: Bảo vệ Tây Nam, phía Bắc và Gạc Ma (1988)"
+  },
+  {
     "id": "tl-35",
     "year": "30/04/1975",
     "grade": "12",
@@ -555,19 +660,19 @@
     "memoryCue": "1978 Trung Quốc: Cải cách mở cửa, kinh tế làm trọng tâm"
   },
   {
-    "id": "tl-38",
-    "year": "1975–1989",
+    "id": "tl-54",
+    "year": "07/01/1979 & 17/02/1979",
     "grade": "12",
     "level": "CAP_TRUONG",
     "scope": "VN",
-    "title": "Đấu tranh bảo vệ biên giới Tây Nam, phía Bắc và Biển Đông",
+    "title": "Giải phóng Phnôm Pênh và chiến đấu bảo vệ biên giới phía Bắc",
     "causalChain": {
-      "context": "Pôn Pốt xâm phạm Tây Nam; Trung Quốc đánh biên giới Bắc và Gạc Ma.",
-      "action": "Giải phóng Phnôm Pênh (1979), giữ vững biên giới phía Bắc và Trường Sa.",
-      "impact": "Bảo vệ toàn vẹn lãnh thổ Tổ quốc và làm tròn nghĩa vụ quốc tế."
+      "context": "Tập đoàn Pôn Pốt xâm phạm Tây Nam; ngày 17/2/1979 Trung Quốc đưa quân đánh 6 tỉnh biên giới phía Bắc.",
+      "action": "Quân tình nguyện Việt Nam giúp giải phóng Phnôm Pênh (7/1/1979); quân dân 6 tỉnh phía Bắc kiên cường chặn địch.",
+      "impact": "Cứu nhân dân Cam-pu-chia khỏi họa diệt chủng và giữ vững chủ quyền biên giới phía Bắc."
     },
-    "summary": "Tập đoàn Pôn Pốt xâm phạm Tây Nam; quân Trung Quốc tấn công biên giới phía Bắc (17/2/1979) và đánh chiếm Gạc Ma (14/3/1988) → Giải phóng Phnôm Pênh (7/1/1979), kiên cường giữ vững 6 tỉnh biên giới và đảo chìm Trường Sa → Bảo vệ toàn vẹn lãnh thổ và làm tròn nghĩa vụ quốc tế.",
-    "memoryCue": "1975–1989: Bảo vệ Tây Nam, phía Bắc và Gạc Ma (1988)"
+    "summary": "Xung đột biên giới Tây Nam và cuộc tiến công biên giới phía Bắc (17/2/1979) → Giải phóng Phnôm Pênh (7/1/1979) và bảo vệ kiên cường 6 tỉnh biên giới phía Bắc (đến 1989) → Giữ toàn vẹn lãnh thổ và làm tròn nghĩa vụ quốc tế.",
+    "memoryCue": "1979: Phnôm Pênh (7/1) & Bảo vệ biên giới phía Bắc (17/2)"
   },
   {
     "id": "tl-39",
@@ -585,6 +690,21 @@
     "memoryCue": "12/1986 Đại hội VI: Khởi xướng Đổi mới toàn diện"
   },
   {
+    "id": "tl-55",
+    "year": "14/03/1988",
+    "grade": "12",
+    "level": "CAP_TRUONG",
+    "scope": "VN",
+    "title": "Trận chiến bảo vệ Gạc Ma – Cô Lin – Len Đao (Trường Sa)",
+    "causalChain": {
+      "context": "Hải quân Trung Quốc đưa tàu chiến xâm phạm, đánh chiếm các bãi đá thuộc quần đảo Trường Sa.",
+      "action": "Cán bộ, chiến sĩ Hải quân Việt Nam anh dũng bảo vệ Gạc Ma, giữ vững đảo Cô Lin và Len Đao.",
+      "impact": "Khẳng định ý chí quyết tâm bảo vệ từng tấc đảo thiêng liêng trên Biển Đông."
+    },
+    "summary": "Quần đảo Trường Sa bị xâm phạm năm 1988 → Chiến sĩ Hải quân Việt Nam anh dũng chiến đấu tại Gạc Ma, bảo vệ thành công Cô Lin và Len Đao (14/3/1988) → Giữ vững thế đứng chiến lược chủ quyền trên Biển Đông.",
+    "memoryCue": "14/03/1988 Trường Sa: Gạc Ma – Cô Lin – Len Đao"
+  },
+  {
     "id": "tl-40",
     "year": "1989–1991",
     "grade": "12",
@@ -596,7 +716,7 @@
       "action": "Bức tường Béc-lin sụp đổ (1989) và Liên Xô tan rã (12/1991).",
       "impact": "Chấm dứt Trật tự hai cực I-an-ta, chuyển sang xu thế đa cực."
     },
-    "summary": "Chạy đua vũ trang kiệt quệ và sai lầm trong cải tổ → Bức tường Béc-lin sụp đổ (1989), cuộc gặp Manta (12/1989) và Liên Xô tan rã (12/1991) → Chấm dứt Trật tự hai cực I-an-ta, chuyển sang xu thế đa cực.",
+    "summary": "Chạy đua vũ trang kiệt quệ và sai lầm trong cải tổ → Bức tường Béc-lin sụp đổ (1989), cuộc gặp Man-ta (12/1989) và Liên Xô tan rã (12/1991) → Chấm dứt Trật tự hai cực I-an-ta, chuyển sang xu thế đa cực.",
     "memoryCue": "1989–1991: Liên Xô tan rã → Thế giới chuyển sang đa cực"
   },
   {

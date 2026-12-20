@@ -994,7 +994,7 @@ export default function MicroLessonsModule({
                   <div className="space-y-4">
                     {relatedComparisons.length === 0 ? (
                       <p className="text-xs text-[var(--text-muted)]">
-                        Bài học này không gắn trực tiếp với 8 cặp ma trận so sánh cố định.
+                        Bài học này không gắn trực tiếp với {comparisonsData.length} cặp ma trận so sánh cố định.
                       </p>
                     ) : (
                       relatedComparisons.map((comp) => (

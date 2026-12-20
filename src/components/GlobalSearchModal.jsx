@@ -180,7 +180,10 @@ function GlobalSearchDialog({ onClose, onSelect }) {
         {/* Footer Hints */}
         <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[var(--border)] bg-[var(--bg-subtle)]/70 px-4 py-2 text-[11px] text-[var(--text-muted)]">
           <span>↑↓ Di chuyển • Enter Mở ngay • Esc Đóng • Hỗ trợ gõ không dấu</span>
-          <span className="font-mono-archival">19 Bài • 30 Từ • 47 Mốc • 8 Cặp • 18 Đề</span>
+          <span className="font-mono-archival">
+            {microLessons.length} Bài • {glossaryData.length} Từ • {timelineData.length} Mốc •{' '}
+            {comparisonsData.length} Cặp • {examBank.length} Đề
+          </span>
         </div>
       </div>
     </div>

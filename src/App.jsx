@@ -529,7 +529,7 @@ export default function App() {
           </div>
           <div className="flex flex-wrap items-center gap-2.5">
             <span className="font-mono-archival hidden md:inline">
-              19 Bài học nhỏ • 47 Mốc niên biểu • 8 Ma trận • 30 Thuật ngữ • 18 Đề chuẩn Barem
+              19 Bài học nhỏ • 55 Mốc niên biểu • 11 Ma trận • 36 Thuật ngữ • 20 Đề chuẩn Barem
             </span>
             <button
               type="button"

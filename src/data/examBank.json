@@ -66,9 +66,9 @@
     "level": "CAP_CUM",
     "type": "Dạng Khai thác tư liệu",
     "maxScore": "3,0 điểm",
-    "fullPrompt": "Đọc đoạn tư liệu: \"Di sản văn hóa phi vật thể là sản phẩm tinh thần có giá trị lịch sử, văn hóa, khoa học, được lưu giữ bằng trí nhớ, chữ viết... Di sản văn hóa vật thể là sản phẩm vật chất có giá trị lịch sử, văn hóa, khoa học, bao gồm các di tích lịch sử - văn hóa, danh lam thắng cảnh, di vật, cổ vật, bảo vật quốc gia.\" (Luật Di sản văn hóa). Hãy phân tích mối quan hệ tương hỗ giữa Sử học và ngành Du lịch trong việc bảo tồn các di sản đó, đồng thời nêu ví dụ 2 di sản văn hóa Việt Nam được UNESCO ghi danh.",
+    "fullPrompt": "\"Di sản văn hóa phi vật thể là sản phẩm tinh thần có giá trị lịch sử, văn hóa, khoa học, được lưu giữ bằng trí nhớ, chữ viết... Di sản văn hóa vật thể là sản phẩm vật chất có giá trị lịch sử, văn hóa, khoa học, bao gồm các di tích lịch sử - văn hóa, danh lam thắng cảnh, di vật, cổ vật, bảo vật quốc gia.\" (Luật Di sản văn hóa). Hãy phân tích mối quan hệ tương hỗ giữa Sử học và ngành Du lịch trong việc bảo tồn các di sản đó, đồng thời nêu ví dụ 2 di sản vật thể và 2 di sản phi vật thể Việt Nam được UNESCO ghi danh.",
     "sourceExcerpt": "\"Di sản văn hóa phi vật thể là sản phẩm tinh thần có giá trị lịch sử, văn hóa, khoa học, được lưu giữ bằng trí nhớ, chữ viết... Di sản văn hóa vật thể là sản phẩm vật chất có giá trị lịch sử, văn hóa, khoa học, bao gồm các di tích lịch sử - văn hóa, danh lam thắng cảnh, di vật, cổ vật, bảo vật quốc gia.\" (Luật Di sản văn hóa).",
-    "questionTask": "Hãy phân tích mối quan hệ tương hỗ giữa Sử học và ngành Du lịch trong việc bảo tồn các di sản đó, đồng thời nêu ví dụ 2 di sản văn hóa Việt Nam được UNESCO ghi danh.",
+    "questionTask": "Hãy phân tích mối quan hệ tương hỗ giữa Sử học và ngành Du lịch trong việc bảo tồn các di sản đó, đồng thời nêu ví dụ 2 di sản vật thể và 2 di sản phi vật thể Việt Nam được UNESCO ghi danh.",
     "baremSections": [
       {
         "title": "Tác động của Sử học đối với Du lịch",
@@ -950,7 +950,7 @@
             "points": "0,75đ"
           },
           {
-            "text": "Miền Nam (Tiền tuyến lớn): Giữ vai trò quyết định trực tiếp, trực tiếp đánh bại bốn chiến lược chiến tranh của Mỹ và bảo vệ hậu phương miền Bắc.",
+            "text": "Miền Nam (Tiền tuyến lớn): Giữ vai trò quyết định trực tiếp, đánh bại ách thống trị Mỹ – Diệm và các chiến lược chiến tranh của Mỹ (Chiến tranh đặc biệt, Chiến tranh cục bộ, Việt Nam hóa chiến tranh), đồng thời bảo vệ hậu phương miền Bắc.",
             "points": "0,75đ"
           }
         ]
@@ -1176,6 +1176,144 @@
       "16 Đối tác Chiến lược Toàn diện",
       "FDI",
       "an ninh phi truyền thống"
+    ]
+  },
+  {
+    "id": "exam-19",
+    "number": 19,
+    "level": "CAP_CUM",
+    "type": "Dạng Phân tích & Liên hệ thực tiễn",
+    "maxScore": "3,0 điểm",
+    "fullPrompt": "Phân tích những đặc điểm cơ bản của cộng đồng 54 dân tộc Việt Nam và làm rõ vai trò của truyền thống đại đoàn kết dân tộc trong lịch sử dựng nước, giữ nước. Từ đó, nêu nguyên tắc chính sách dân tộc của Nhà nước Việt Nam hiện nay.",
+    "sourceExcerpt": "",
+    "questionTask": "Phân tích những đặc điểm cơ bản của cộng đồng 54 dân tộc Việt Nam và làm rõ vai trò của truyền thống đại đoàn kết dân tộc trong lịch sử dựng nước, giữ nước. Từ đó, nêu nguyên tắc chính sách dân tộc của Nhà nước Việt Nam hiện nay.",
+    "baremSections": [
+      {
+        "title": "Đặc điểm cơ bản của cộng đồng 54 dân tộc",
+        "score": "1,25 điểm",
+        "items": [
+          {
+            "text": "Cơ cấu & Ngôn ngữ: Gồm 54 dân tộc (Kinh chiếm đa số và 53 dân tộc thiểu số) thuộc 5 ngữ hệ chính (Nam Á, Nam Đảo, H'mông – Dao, Thái – Ka-đai, Hán – Tạng), lấy tiếng Việt làm ngôn ngữ chung.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Phân bố cư trú xen kẽ lâu đời từ miền núi đến hải đảo, không có lãnh thổ tộc người tách rời.",
+            "points": "0,25đ"
+          },
+          {
+            "text": "Đặc trưng văn hóa \"Thống nhất trong đa dạng\", giao thoa bền chặt qua không gian làng – bản – buôn – phum/sóc.",
+            "points": "0,5đ"
+          }
+        ]
+      },
+      {
+        "title": "Vai trò của truyền thống đại đoàn kết dân tộc",
+        "score": "1,0 điểm",
+        "items": [
+          {
+            "text": "Là sức mạnh nội sinh giúp nhân dân ta chế ngự thiên tai, trị thủy, phát triển kinh tế nông nghiệp và văn hóa chung.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Là nhân tố quyết định đập tan mọi âm mưu \"chia để trị\" và chiến thắng mọi đội quân xâm lược từ thời phong kiến đến kháng chiến hiện đại.",
+            "points": "0,5đ"
+          }
+        ]
+      },
+      {
+        "title": "Nguyên tắc chính sách dân tộc hiện nay",
+        "score": "0,75 điểm",
+        "items": [
+          {
+            "text": "Thực hiện nhất quán 4 nguyên tắc: Bình đẳng, đoàn kết, tôn trọng và giúp đỡ nhau cùng phát triển.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Ưu tiên đầu tư hạ tầng, giáo dục, chuyển đổi số vùng đồng bào dân tộc thiểu số gắn với bảo tồn bản sắc văn hóa và đấu tranh chống kích động chia rẽ trên mạng.",
+            "points": "0,25đ"
+          }
+        ]
+      }
+    ],
+    "lessonIds": [
+      "lesson-10-2"
+    ],
+    "requiredKeywords": [
+      "54 dân tộc",
+      "5 ngữ hệ",
+      "cư trú xen kẽ",
+      "Thống nhất trong đa dạng",
+      "sức mạnh nội sinh",
+      "chia để trị",
+      "Bình đẳng, đoàn kết, tôn trọng"
+    ]
+  },
+  {
+    "id": "exam-20",
+    "number": 20,
+    "level": "CAP_TINH",
+    "type": "Dạng So sánh đa chiều",
+    "maxScore": "3,0 điểm",
+    "fullPrompt": "So sánh Hiệp định Giơ-ne-vơ (21/7/1954) và Hiệp định Pa-ri (27/1/1973) về thành phần đàm phán, điều khoản rút quân và tác động đến cục diện chiến trường. Lý giải vì sao Hiệp định Pa-ri phản ánh bước trưởng thành vượt bậc của ngoại giao Việt Nam.",
+    "sourceExcerpt": "",
+    "questionTask": "So sánh Hiệp định Giơ-ne-vơ (21/7/1954) và Hiệp định Pa-ri (27/1/1973) về thành phần đàm phán, điều khoản rút quân và tác động đến cục diện chiến trường. Lý giải vì sao Hiệp định Pa-ri phản ánh bước trưởng thành vượt bậc của ngoại giao Việt Nam.",
+    "baremSections": [
+      {
+        "title": "Điểm giống nhau cốt lõi",
+        "score": "0,5 điểm",
+        "items": [
+          {
+            "text": "Đều là thắng lợi ngoại giao lớn ký kết sau trận quyết chiến chiến lược (Điện Biên Phủ 1954 và \"Điện Biên Phủ trên không\" 1972), buộc đối phương công nhận độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ Việt Nam.",
+            "points": "0,5đ"
+          }
+        ]
+      },
+      {
+        "title": "Bảng so sánh ngang điểm khác nhau",
+        "score": "1,5 điểm",
+        "items": [
+          {
+            "text": "Thành phần đàm phán: Giơ-ne-vơ là hội nghị đa phương 9 bên chịu chi phối thỏa hiệp nước lớn; Pa-ri là đàm phán trực tiếp 4 bên do Việt Nam hoàn toàn làm chủ.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Điều khoản tập kết & rút quân: Giơ-ne-vơ quân ta phải tập kết ra Bắc vĩ tuyến 17 (tạm chia cắt); Pa-ri buộc Mỹ rút hết quân trong 60 ngày còn lực lượng ta ở nguyên tại miền Nam.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Tác động cục diện: Giơ-ne-vơ mới giải phóng miền Bắc; Pa-ri hoàn thành mục tiêu \"đánh cho Mỹ cút\", đảo chiều so sánh lực lượng mở đường trực tiếp cho Đại thắng mùa Xuân 1975.",
+            "points": "0,5đ"
+          }
+        ]
+      },
+      {
+        "title": "Lý giải bước trưởng thành của ngoại giao Việt Nam năm 1973",
+        "score": "1,0 điểm",
+        "items": [
+          {
+            "text": "Giữ vững nguyên tắc độc lập, tự chủ trên bàn đàm phán gần 5 năm (\"vừa đánh vừa đàm\"), không để các nước lớn thỏa hiệp sau lưng.",
+            "points": "0,5đ"
+          },
+          {
+            "text": "Dựa trên thực lực vững mạnh từ hậu phương lớn miền Bắc và thế đứng chân trực tiếp của quân chủ lực ta ngay trên chiến trường miền Nam.",
+            "points": "0,5đ"
+          }
+        ]
+      }
+    ],
+    "lessonIds": [
+      "lesson-12-4",
+      "lesson-12-5"
+    ],
+    "requiredKeywords": [
+      "Điện Biên Phủ trên không",
+      "đa phương 9 bên",
+      "đàm phán trực tiếp 4 bên",
+      "vĩ tuyến 17",
+      "Mỹ rút hết quân",
+      "đánh cho Mỹ cút",
+      "vừa đánh vừa đàm",
+      "độc lập, tự chủ"
     ]
   }
 ]

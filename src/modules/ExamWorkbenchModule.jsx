@@ -371,7 +371,7 @@ export default function ExamWorkbenchModule({
               Essay Mastery Studio • Barem Scanner v2.0 &amp; Khung M–T–K
             </p>
             <h2 className="font-serif-editorial text-2xl font-bold tracking-tight text-[var(--text-primary)] sm:text-4xl">
-              Ngân hàng 18 đề tự luận chuẩn GDPT 2018
+              Ngân hàng {examBank.length} đề tự luận chuẩn GDPT 2018
             </h2>
           </div>
 
@@ -381,7 +381,7 @@ export default function ExamWorkbenchModule({
               onChange={(e) => setLevelFilter(e.target.value)}
               className="rounded-lg border border-[var(--border)] bg-[var(--bg-surface)] px-3 py-2 text-xs font-semibold text-[var(--text-primary)]"
             >
-              <option value="ALL">Tất cả 18 câu</option>
+              <option value="ALL">Tất cả {examBank.length} câu</option>
               <option value="GLOBAL">Phù hợp cấp độ Header ({LEVEL_LABELS[level]})</option>
               <option value="CAP_TRUONG">Chỉ Cấp Trường</option>
               <option value="CAP_CUM">Chỉ Cấp Cụm</option>

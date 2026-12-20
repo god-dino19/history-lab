@@ -15,7 +15,7 @@
         "stage": "Chặng 2: Ghép ý nâng cao",
         "duration": "Tuần 5–8 (28 ngày)",
         "coreGoal": "Chuyển từ nhớ sự kiện sang phân tích bản chất, so sánh đa chiều, đọc hiểu tư liệu và nạp Chuyên đề học tập.",
-        "focus": "Tuần 5: Dạng Phân tích & mở rộng Lớp 11 (CNTB, CNXH). Tuần 6: Dạng So sánh đa chiều (8 cặp kinh điển + 3 nguyên nhân khác biệt). Tuần 7: Dạng Khai thác tư liệu (văn kiện, số liệu, nhận định). Tuần 8: Dạng Liên hệ thực tiễn & Chuyên đề (Nhà nước – Pháp luật, Danh nhân, Hội nhập). Mỗi ngày 15 phút ôn truy xuất cũ, 30 phút lập dàn ý có gắn điểm, 15 phút viết 1 đoạn 3 tầng.",
+        "focus": "Tuần 5: Dạng Phân tích & mở rộng Lớp 11 (CNTB, CNXH). Tuần 6: Dạng So sánh đa chiều (11 cặp kinh điển + 3 nguyên nhân khác biệt). Tuần 7: Dạng Khai thác tư liệu (văn kiện, số liệu, nhận định). Tuần 8: Dạng Liên hệ thực tiễn & Chuyên đề (Nhà nước – Pháp luật, Danh nhân, Hội nhập). Mỗi ngày 15 phút ôn truy xuất cũ, 30 phút lập dàn ý có gắn điểm, 15 phút viết 1 đoạn 3 tầng.",
         "output": "Sổ tay 25–30 khung dàn ý xương sống phủ trọn 4 dạng câu hỏi."
       },
       {
@@ -146,13 +146,13 @@
         "name": "Liên hệ thực tiễn & Bài học kinh nghiệm",
         "trigger": "Đề hỏi: \"Rút ra bài học kinh nghiệm...\", \"Liên hệ với công cuộc xây dựng/bảo vệ Tổ quốc hiện nay...\", \"Trách nhiệm thế hệ trẻ...\"",
         "corePrinciple": "Triển khai đúng 3 vế nối tiếp: Bài học xưa -> Thực tiễn Việt Nam hiện nay -> Hành động thế hệ trẻ (không hô khẩu hiệu chung chung).",
-        "opening": "Mở bài (2–3 câu): Khẳng định sự kiện/giai đoạn lịch sử quá khứ để lại những bài học quý báu, còn nguyên giá trị soi đường cho hiện tại.",
+        "opening": "Mở bài (2–3 câu): Chốt thẳng sự kiện/giai đoạn lịch sử quá khứ và khẳng định giá trị thực tiễn trực tiếp đối với Việt Nam hiện nay.",
         "body": [
           "Vế 1 — Bài học từ quá khứ: Chốt 2–3 bài học cốt lõi rút ra trực tiếp từ sự kiện (Ví dụ: lấy dân làm gốc, chớp thời cơ, kết hợp nội lực với ngoại lực, dĩ bất biến ứng vạn biến).",
           "Vế 2 — Thực tiễn Việt Nam hiện nay (2024–2026): Chứng minh bài học đó đang được Đảng & Nhà nước vận dụng vào việc gì cụ thể (Ví dụ: chuyển đổi số theo NQ 57-NQ/TW, ngoại giao 16 Đối tác Chiến lược Toàn diện, giữ vững chủ quyền Biển Đông bằng UNCLOS 1982, tinh gọn bộ máy).",
           "Vế 3 — Hành động cụ thể của thế hệ trẻ: Nêu 2–3 việc làm thiết thực của học sinh/sinh viên (làm chủ công nghệ AI/kỹ năng số, giữ gìn bản sắc văn hóa, phản bác tin giả trên mạng bằng kiến thức chuẩn xác)."
         ],
-        "closing": "Kết bài (2 câu): Khẳng định sức sống bền bỉ của bài học lịch sử trong kỷ nguyên mới."
+        "closing": "Kết bài (2 câu): Khẳng định tính kế thừa và giá trị vận dụng lâu dài của bài học lịch sử vào thực tiễn xây dựng, bảo vệ Tổ quốc."
       }
     ]
   }

@@ -1337,7 +1337,7 @@ export default function ActiveRecallArena({
                     : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
                 }`}
               >
-                <Columns3 className="h-3.5 w-3.5" /> Ma trận So sánh (8 cặp)
+                <Columns3 className="h-3.5 w-3.5" /> Ma trận So sánh ({comparisonsData.length} cặp)
               </button>
               <button
                 type="button"
@@ -1348,7 +1348,7 @@ export default function ActiveRecallArena({
                     : 'text-[var(--text-secondary)] hover:text-[var(--text-primary)]'
                 }`}
               >
-                <Calendar className="h-3.5 w-3.5" /> Trục Niên biểu Tự che (47 mốc)
+                <Calendar className="h-3.5 w-3.5" /> Trục Niên biểu Tự che ({timelineData.length} mốc)
               </button>
             </div>
           </div>

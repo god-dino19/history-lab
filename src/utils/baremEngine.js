@@ -198,6 +198,17 @@ export const KEYWORD_ALIASES = {
   'đa phương hóa đa dạng hóa': ['đa phương hóa', 'đa dạng hóa'],
   'fdi': ['vốn đầu tư nước ngoài', 'đầu tư trực tiếp nước ngoài'],
   'an ninh phi truyền thống': ['an ninh mạng', 'biến đổi khí hậu'],
+  '54 dân tộc': ['cộng đồng 54 dân tộc', '54 dân tộc anh em'],
+  '5 ngữ hệ': ['năm ngữ hệ', '5 ngữ hệ chính'],
+  'cư trú xen kẽ': ['sinh sống xen kẽ', 'phân bố xen kẽ'],
+  'thống nhất trong đa dạng': ['thống nhất trong đa dạng'],
+  'bình đẳng đoàn kết tôn trọng': ['bình đẳng đoàn kết tôn trọng và giúp đỡ', 'bình đẳng đoàn kết'],
+  'điện biên phủ trên không': ['12 ngày đêm', 'đánh bại b52', 'tập kích b52'],
+  'đa phương 9 bên': ['hội nghị 9 bên', '9 bên'],
+  'đàm phán trực tiếp 4 bên': ['4 bên', 'hội nghị 4 bên', 'đàm phán 4 bên'],
+  'vĩ tuyến 17': ['tạm chia cắt ở vĩ tuyến 17', 'tập kết ra bắc vĩ tuyến 17'],
+  'mỹ rút hết quân': ['rút hết quân mỹ', 'mỹ rút quân trong 60 ngày', 'quân mỹ rút'],
+  'đánh cho mỹ cút': ['mỹ cút', 'đánh cho mỹ cút đánh cho ngụy nhào'],
 };
 
 function hasWordBoundaryMatch(haystack, needle) {

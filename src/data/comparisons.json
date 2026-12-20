@@ -2,8 +2,8 @@
   {
     "id": "comp-1",
     "number": 1,
-    "title": "Cặp 1: Cách mạng tư sản Anh (1640–1689) và Cách mạng tư sản Pháp (1789–1799)",
-    "headerA": "Cách mạng tư sản Anh (1640–1689)",
+    "title": "Cặp 1: Cách mạng tư sản Anh (1642–1688) và Cách mạng tư sản Pháp (1789–1799)",
+    "headerA": "Cách mạng tư sản Anh (1642–1688)",
     "headerB": "Cách mạng tư sản Pháp (1789–1799)",
     "similarities": "Đều có nguyên nhân sâu xa từ việc chế độ phong kiến chuyên chế kìm hãm kinh tế tư bản chủ nghĩa; đều nhằm mục tiêu lật đổ phong kiến, mở đường cho chủ nghĩa tư bản phát triển; quần chúng nhân dân là động lực thúc đẩy cách mạng.",
     "rows": [
@@ -89,12 +89,12 @@
       {
         "criterion": "Cơ quan trung ương",
         "sideA": "Bãi bỏ Tể tướng, vua trực tiếp nắm 6 Bộ, lập 6 Khoa giám sát và 6 Tự.",
-        "sideB": "Thành lập Nội các và Cơ mật viện giúp việc trực tiếp cho vua."
+        "sideB": "Thành lập Nội các (1829) và Cơ mật viện (1834) giúp việc trực tiếp cho vua."
       },
       {
         "criterion": "Đơn vị hành chính địa phương",
-        "sideA": "Chia cả nước thành 13 Đạo thừa tuyên (với 3 ty Đô – Thừa – Hiến).",
-        "sideB": "Xóa bỏ tổng trấn, chia cả nước thành 30 tỉnh và phủ Thừa Thiên."
+        "sideA": "Chia 12 đạo (1466) → 13 Đạo thừa tuyên (1471, với 3 ty Đô – Thừa – Hiến).",
+        "sideB": "Xóa bỏ tổng trấn, chia cả nước thành 30 tỉnh và phủ Thừa Thiên (1831–1832)."
       },
       {
         "criterion": "Pháp luật & Công vụ",
@@ -294,5 +294,116 @@
     ],
     "grade": "10",
     "quickTakeaway": "Văn Lang – Âu Lạc tự chủ châu thổ sông Hồng; Chăm-pa, Phù Nam hướng biển và tiếp biến văn hóa Ấn Độ."
+  },
+  {
+    "id": "comp-9",
+    "number": 9,
+    "title": "Cặp 9: Hiệp định Giơ-ne-vơ (21/7/1954) và Hiệp định Pa-ri (27/1/1973)",
+    "headerA": "Hiệp định Giơ-ne-vơ (21/7/1954)",
+    "headerB": "Hiệp định Pa-ri (27/1/1973)",
+    "similarities": "Đều là thắng lợi ngoại giao lớn được ký kết sau những trận quyết chiến chiến lược trên chiến trường (Điện Biên Phủ 1954 và \"Điện Biên Phủ trên không\" 1972); đều buộc đối phương công nhận độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của Việt Nam.",
+    "rows": [
+      {
+        "criterion": "Thành phần đàm phán",
+        "sideA": "Hội nghị đa phương 9 bên (gồm 5 nước lớn), chịu sự thỏa hiệp mạnh từ cục diện Chiến tranh lạnh.",
+        "sideB": "Đàm phán trực tiếp 4 bên (VNDCCH, CPCMLT miền Nam, Mỹ, Chính quyền Sài Gòn); Việt Nam hoàn toàn làm chủ bàn đàm phán."
+      },
+      {
+        "criterion": "Điều khoản tập kết & rút quân",
+        "sideA": "Quân Pháp rút nhưng quân ta cũng phải tập kết ra Bắc vĩ tuyến 17 (tạm chia cắt hai miền).",
+        "sideB": "Quân Mỹ và đồng minh rút hết trong 60 ngày, còn lực lượng vũ trang cách mạng ta vẫn ở nguyên tại miền Nam."
+      },
+      {
+        "criterion": "Thế chiến trường sau ký kết",
+        "sideA": "Giải phóng hoàn toàn miền Bắc; miền Nam rơi vào ách chia cắt mới của Mỹ – Diệm.",
+        "sideB": "Tạo bước ngoặt thay đổi so sánh lực lượng có lợi hẳn cho ta (\"đánh cho Mỹ cút\"), mở đường cho Xuân 1975."
+      },
+      {
+        "criterion": "Thời gian đàm phán",
+        "sideA": "Diễn ra nhanh (hơn 2 tháng, từ 8/5 đến 21/7/1954) ngay sau chiến thắng Điện Biên Phủ.",
+        "sideB": "Kéo dài gần 5 năm (1968–1973) theo nghệ thuật \"vừa đánh vừa đàm\" cực kỳ kiên trì."
+      }
+    ],
+    "threeCauses": [
+      "Bản lĩnh và kinh nghiệm đối ngoại: Năm 1973 Việt Nam đã làm chủ thế trận đàm phán song phương – tứ phương, tránh được sự chi phối thỏa hiệp của các nước lớn",
+      "Tương quan thực lực trên chiến trường: Năm 1972–1973 ta có hậu phương miền Bắc vững mạnh và quân chủ lực đứng chân ngay tại miền Nam",
+      "Mức độ cô lập của đối phương: Chiến thắng \"Điện Biên Phủ trên không\" (12/1972) cùng phong trào phản chiến toàn cầu buộc Mỹ phải xuống thang rút quân"
+    ],
+    "grade": "12",
+    "quickTakeaway": "Giơ-ne-vơ (1954) quân ta tập kết ra Bắc (tạm chia cắt); Pa-ri (1973) Mỹ rút hết nhưng quân ta ở lại miền Nam."
+  },
+  {
+    "id": "comp-10",
+    "number": 10,
+    "title": "Cặp 10: Chiến lược \"Chiến tranh cục bộ\" (1965–1968) và \"Việt Nam hóa chiến tranh\" (1969–1973)",
+    "headerA": "Chiến tranh cục bộ (1965–1968)",
+    "headerB": "Việt Nam hóa chiến tranh (1969–1973)",
+    "similarities": "Đều là loại hình chiến tranh xâm lược thực dân mới của đế quốc Mỹ nhằm biến miền Nam thành thuộc địa kiểu mới, căn cứ quân sự và chia cắt lâu dài Việt Nam; đều bị quân dân hai miền đánh bại hoàn toàn.",
+    "rows": [
+      {
+        "criterion": "Lực lượng nòng cốt",
+        "sideA": "Quân viễn chinh Mỹ, quân đồng minh Mỹ và quân đội Sài Gòn (quân Mỹ giữ vai trò nòng cốt trực tiếp).",
+        "sideB": "Quân đội Sài Gòn là chủ yếu, kết hợp hỏa lực – không quân – cố vấn Mỹ (rút dần quân Mỹ: \"dùng người Việt đánh người Việt\")."
+      },
+      {
+        "criterion": "Phạm vi & Quy mô",
+        "sideA": "Ác liệt ở miền Nam kết hợp chiến tranh phá hoại miền Bắc lần thứ nhất.",
+        "sideB": "Mở rộng ra toàn Đông Dương (\"Đông Dương hóa chiến tranh\") kết hợp phá hoại miền Bắc lần thứ hai (B-52 năm 1972)."
+      },
+      {
+        "criterion": "Thủ đoạn ngoại giao",
+        "sideA": "Chưa chấp nhận đàm phán cho tới khi bị giáng đòn Tết Mậu Thân (1968).",
+        "sideB": "Thỏa hiệp với Trung Quốc, hòa hoãn với Liên Xô (1972) nhằm cô lập cuộc kháng chiến của Việt Nam."
+      },
+      {
+        "criterion": "Thắng lợi đánh bại của ta",
+        "sideA": "Vạn Tường (1965), hai mùa khô (1965–1967) và đỉnh cao Tổng tiến công Tết Mậu Thân (1968).",
+        "sideB": "Tiến công chiến lược 1972, \"Điện Biên Phủ trên không\" (12/1972) và Hiệp định Pa-ri (27/1/1973)."
+      }
+    ],
+    "threeCauses": [
+      "Thất bại của chính Mỹ: Mậu Thân 1968 chứng minh nửa triệu quân Mỹ không thể thắng bằng quân sự, buộc Ních-xơn đổi chiến lược để giảm thương vong lính Mỹ",
+      "Sức ép trong nước Mỹ: Phong trào phản chiến và gánh nặng ngân sách chiến tranh khiến Mỹ phải tìm cách \"thay màu da trên xác chết\"",
+      "Cục diện Chiến tranh lạnh thập niên 1970: Mỹ lợi dụng bất đồng Xô – Trung để tìm giải pháp cô lập hậu phương quốc tế của Việt Nam"
+    ],
+    "grade": "12",
+    "quickTakeaway": "Cục bộ đưa quân Mỹ đánh trực tiếp (1965–1968); Việt Nam hóa rút quân Mỹ, dùng quân Sài Gòn và mở rộng ra toàn Đông Dương (1969–1973)."
+  },
+  {
+    "id": "comp-11",
+    "number": 11,
+    "title": "Cặp 11: Cải cách mở cửa ở Xiêm (Rama IV – Rama V) và Chính sách bảo thủ của triều Nguyễn thế kỷ XIX",
+    "headerA": "Vương quốc Xiêm (Rama IV – Rama V)",
+    "headerB": "Triều đình nhà Nguyễn (Việt Nam)",
+    "similarities": "Đều là các quốc gia phong kiến Đông Nam Á đứng trước làn sóng xâm lược trực tiếp của thực dân phương Tây vào giữa thế kỷ XIX; đều đối mặt nguy cơ khủng hoảng thể chế phong kiến cũ.",
+    "rows": [
+      {
+        "criterion": "Thái độ với phương Tây",
+        "sideA": "Chủ động mở cửa, thuê chuyên gia phương Tây, cải cách hành chính – kinh tế – giáo dục và xóa bỏ nô lệ.",
+        "sideB": "Khước từ các đề nghị canh tân (Nguyễn Trường Tộ...), bảo thủ \"bế quan tỏa cảng\", cấm đạo gay gắt."
+      },
+      {
+        "criterion": "Sách lược đối ngoại",
+        "sideA": "Lợi dụng mâu thuẫn Anh – Pháp, thi hành ngoại giao \"nước đệm\", chấp nhận cắt đất vùng ven giữ lõi quốc gia.",
+        "sideB": "Nặng phòng thủ bị động, cầu hòa từng bước từ Hiệp ước Nhâm Tuất (1862) đến Pa-tơ-nốt (1884)."
+      },
+      {
+        "criterion": "Mối quan hệ với nhân dân",
+        "sideA": "Giảm gánh nặng nông nô, mở rộng quyền tự do kinh doanh, tạo đồng thuận xã hội phục vụ canh tân.",
+        "sideB": "Đời sống nhân dân kiệt quệ, nhiều khởi nghĩa nông dân nổ ra, triều đình tách rời phong trào kháng Pháp của nhân dân."
+      },
+      {
+        "criterion": "Kết cục lịch sử",
+        "sideA": "Quốc gia Đông Nam Á duy nhất giữ được nền độc lập tương đối.",
+        "sideB": "Trở thành thuộc địa nửa phong kiến của thực dân Pháp (1884)."
+      }
+    ],
+    "threeCauses": [
+      "Tầm nhìn của tầng lớp cầm quyền: Vua Rama IV–V hiểu rõ sức mạnh công nghiệp phương Tây, trong khi triều Nguyễn bảo thủ bám chặt Nho giáo cũ",
+      "Vị trí địa – chính trị: Xiêm nằm đúng điểm cân bằng kẹp giữa Anh và Pháp nên khai thác được thế \"nước đệm\", còn Việt Nam là mục tiêu độc chiếm của Pháp",
+      "Bối cảnh nội bộ: Triều Nguyễn vừa thống nhất đất nước chưa lâu nhưng nội bộ mâu thuẫn xã hội gay gắt, không dám trao quyền canh tân"
+    ],
+    "grade": "11",
+    "quickTakeaway": "Xiêm chủ động cải cách + ngoại giao nước đệm giữ độc lập; triều Nguyễn bảo thủ bế quan tỏa cảng và chủ hòa nên mất nước."
   }
 ]
