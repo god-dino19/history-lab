@@ -85,8 +85,8 @@ export function normalizeForMatch(str = '', { expandAbbreviations = true } = {})
   let out = canonicalizeVietnameseTones(str);
   // Keep percentage glued to its number (e.g. "30 %", "30%" -> "30%")
   out = out.replace(/(\d)\s+%/g, '$1%');
-  // Replace punctuation, hyphens, slashes, quotes with single spaces
-  out = out.replace(/[–—\-_,.;:!?()[\]{}"'“”‘’/\\|•·…]/g, ' ');
+  // Replace punctuation, hyphens, slashes, quotes, markdown asterisks with single spaces
+  out = out.replace(/[–—\-_,.;:!?()[\]{}"'“”‘’/\\|•·…*]/g, ' ');
   out = out.replace(/\s+/g, ' ').trim();
   if (expandAbbreviations) {
     for (const [pattern, replacement] of SAFE_ABBREVIATIONS) {

@@ -45,13 +45,11 @@ import {
   generateClozeDrills,
   generateTimelineOrderingRound,
 } from '../utils/drillGenerator';
-
-const GRADE_FILTERS = [
-  { id: '11', label: 'Lớp 11' },
-  { id: '12', label: 'Lớp 12' },
-  { id: '10', label: 'Lớp 10' },
-  { id: 'ALL', label: 'Tất cả' },
-];
+import {
+  EXAM_SCOPE_TABS,
+  getScopeMeta,
+  matchesExamScope,
+} from '../utils/scopeFilter';
 
 const ARENA_TABS = [
   { id: 'glossary', label: 'Flashcards 3D (SRS)', short: 'Flashcard', icon: BookMarked },
@@ -98,7 +96,7 @@ function gradePillClass(grade) {
 }
 
 function gradeActiveChipClass(id) {
-  if (id === '11') return 'grade-11-active';
+  if (id === '11' || id === 'TRUONG_0601' || id === 'CUM_2702') return 'grade-11-active';
   if (id === '12') return 'grade-12-active';
   if (id === '10') return 'grade-10-active';
   return 'bg-[var(--accent)] font-bold text-[var(--accent-on)]';
@@ -117,6 +115,7 @@ function mapInitialTab(initialSubTab) {
 export default function ActiveRecallArena({
   level,
   examScope = '11',
+  setExamScope,
   initialSubTab = 'glossary',
   initialTargetId = null,
   glossaryStatus = {},
@@ -151,7 +150,7 @@ export default function ActiveRecallArena({
     return glossaryData
       .filter((item) => {
         if (retryWrongOnly && !sessionWrongIds.includes(item.id)) return false;
-        if (!retryWrongOnly && gradeFilter !== 'ALL' && item.grade !== gradeFilter) return false;
+        if (!retryWrongOnly && !matchesExamScope(item, gradeFilter)) return false;
         const st = glossaryStatus[item.id] || 'unseen';
         if (!retryWrongOnly && statusFilter !== 'ALL' && st !== statusFilter) return false;
         if (q) {
@@ -420,12 +419,7 @@ export default function ActiveRecallArena({
   const [quizRowIndex, setQuizRowIndex] = useState(null);
 
   const filteredComparisons = useMemo(() => {
-    return comparisonsData.filter((c) => {
-      if (gradeFilter === 'ALL') return true;
-      if (c.grade === gradeFilter) return true;
-      if (c.grade === 'MIX' && (gradeFilter === '11' || gradeFilter === '12')) return true;
-      return false;
-    });
+    return comparisonsData.filter((c) => matchesExamScope(c, gradeFilter));
   }, [gradeFilter]);
 
   const activeComp =
@@ -492,7 +486,7 @@ export default function ActiveRecallArena({
     const q = timelineQuery.trim().toLowerCase();
     const globalRank = levelRank(level);
     return timelineData.filter((item) => {
-      if (gradeFilter !== 'ALL' && item.grade !== gradeFilter) return false;
+      if (!matchesExamScope(item, gradeFilter)) return false;
       if (timelineScope !== 'ALL' && item.scope !== timelineScope) return false;
       if (timelineLevelMode === 'GLOBAL') {
         if (levelRank(item.level) > globalRank) return false;
@@ -547,23 +541,28 @@ export default function ActiveRecallArena({
             <h2 className="font-serif-editorial mt-1 text-2xl font-bold tracking-tight text-[var(--text-primary)] sm:text-3xl">
               Flashcard SRS, Cloze, Xếp Trục thời gian &amp; Ma trận Tự che
             </h2>
+            <p className="mt-1 text-xs font-semibold text-[var(--accent-text)]">
+              Phạm vi đang ôn: <strong>{getScopeMeta(gradeFilter).label}</strong> — {getScopeMeta(gradeFilter).subtitle}
+            </p>
           </div>
 
-          {/* Shared Grade Filter */}
+          {/* Shared Exam Scope & Grade Filter */}
           <div className="flex flex-wrap items-center gap-1 rounded-lg border border-[var(--border)] bg-[var(--bg-surface)]/85 p-1">
-            {GRADE_FILTERS.map((gf) => (
+            {EXAM_SCOPE_TABS.map((gf) => (
               <button
                 key={gf.id}
                 type="button"
+                title={gf.subtitle}
                 onClick={() => {
                   setGradeFilter(gf.id);
+                  setExamScope?.(gf.id);
                   setDeckIndex(0);
                   setClozeIdx(0);
                   setClozeResult(null);
                   setRevealedCompareCells({});
                   setRevealedTimelineItems({});
                 }}
-                className={`cursor-pointer rounded-md px-3 py-1.5 text-xs whitespace-nowrap transition ${
+                className={`cursor-pointer rounded-md px-2.5 py-1.5 text-xs whitespace-nowrap transition ${
                   gradeFilter === gf.id
                     ? gradeActiveChipClass(gf.id)
                     : 'font-semibold text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--text-primary)]'

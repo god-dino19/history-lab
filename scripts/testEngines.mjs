@@ -29,6 +29,7 @@ import {
   recordErrorEntry,
 } from '../src/utils/drillGenerator.js';
 import { buildSearchIndex, searchIndex } from '../src/utils/searchEngine.js';
+import { matchesExamScope } from '../src/utils/scopeFilter.js';
 
 const DATA_DIR = path.join(process.cwd(), 'src', 'data');
 const loadJson = (name) => JSON.parse(fs.readFileSync(path.join(DATA_DIR, name), 'utf8'));
@@ -244,7 +245,7 @@ test('getExamCountdown targets 2027-01-06 accurately and buildDailySprintQueue p
 console.log('\n=== 3. drillGenerator & Error Notebook Tests ===');
 
 test('generateClozeDrills produces valid, duplicate-free questions across all grades', () => {
-  for (const gradeFilter of ['ALL', '11', '12', '10']) {
+  for (const gradeFilter of ['ALL', 'TRUONG_0601', 'CUM_2702', '11', '12', '10']) {
     const drills = generateClozeDrills({
       timeline,
       glossary,
@@ -253,7 +254,7 @@ test('generateClozeDrills produces valid, duplicate-free questions across all gr
       limit: 15,
       seed: 42,
     });
-    assert.ok(drills.length >= 6, `Expected >= 6 cloze drills for grade ${gradeFilter}`);
+    assert.ok(drills.length >= 6, `Expected >= 6 cloze drills for scope ${gradeFilter}`);
     const ids = new Set();
     for (const d of drills) {
       assert.ok(!ids.has(d.id), `Duplicate cloze id ${d.id}`);
@@ -392,6 +393,26 @@ test('searchIndex handles Vietnamese diacritic-insensitive queries and ranks tit
 
   const printJump = searchIndex(index, 'in a4');
   assert.ok(printJump.some((r) => r.kind === 'print'));
+});
+
+test('examScope tags filter TRUONG_0601 (Bài 1,2,7,8), CUM_2702 (Bài 1..6) and Full 11 (Bài 1..13 + 40 exams) accurately', () => {
+  const truongLessons = microLessons.filter((l) => matchesExamScope(l, 'TRUONG_0601')).map((l) => l.code);
+  assert.deepEqual(truongLessons, ['11.1', '11.2', '11.7', '11.8']);
+
+  const cumLessons = microLessons.filter((l) => matchesExamScope(l, 'CUM_2702')).map((l) => l.code);
+  assert.deepEqual(cumLessons, ['11.1', '11.2', '11.3', '11.4', '11.5', '11.6']);
+
+  const full11Lessons = microLessons.filter((l) => matchesExamScope(l, '11'));
+  assert.equal(full11Lessons.length, 13);
+
+  const truongExams = examBank.filter((e) => matchesExamScope(e, 'TRUONG_0601'));
+  assert.equal(truongExams.length, 17); // 3 CĐ1 + 14 CĐ4
+
+  const cumExams = examBank.filter((e) => matchesExamScope(e, 'CUM_2702'));
+  assert.equal(cumExams.length, 14); // 3 CĐ1 + 4 CĐ2 + 7 CĐ3
+
+  const full11Exams = examBank.filter((e) => matchesExamScope(e, '11'));
+  assert.equal(full11Exams.length, 40); // 3 + 4 + 7 + 14 + 5 + 7
 });
 
 console.log(`\n[testEngines] Completed: ${passed} test groups passed.\n`);

@@ -17,6 +17,7 @@ import {
   markErrorResolved,
   recordErrorEntry,
 } from '../utils/drillGenerator';
+import { VALID_SCOPES } from '../utils/scopeFilter';
 
 const STORAGE_KEYS = {
   theme: 'history_lab_theme',
@@ -56,7 +57,7 @@ export const EXAM_LEVELS = [
   },
 ];
 
-export const VALID_SCOPES = ['11', '12', '10', 'ALL'];
+export { VALID_SCOPES };
 export const VALID_VIEW_MODES = ['study', 'cheatsheet', 'recall'];
 export const VALID_MASTERY = ['unseen', 'shaky', 'mastered'];
 

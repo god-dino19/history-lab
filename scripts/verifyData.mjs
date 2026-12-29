@@ -41,10 +41,10 @@ const comparisonIds = new Set((comparisons || []).map((x) => x.id));
 const examIds = new Set((examBank || []).map((x) => x.id));
 const lessonIds = new Set((microLessons || []).map((x) => x.id));
 
-// 1. Verify glossary.json (36 items)
+// 1. Verify glossary.json (47 items)
 if (Array.isArray(glossary)) {
-  if (glossary.length !== 36) {
-    fail(`glossary.json: expected 36 items, found ${glossary.length}`);
+  if (glossary.length !== 47) {
+    fail(`glossary.json: expected 47 items, found ${glossary.length}`);
   }
   for (const item of glossary) {
     if (!isNonEmptyString(item.plainMeaning)) {
@@ -59,10 +59,10 @@ if (Array.isArray(glossary)) {
   }
 }
 
-// 2. Verify timeline.json (55 items)
+// 2. Verify timeline.json (72 items)
 if (Array.isArray(timeline)) {
-  if (timeline.length !== 55) {
-    fail(`timeline.json: expected 55 items, found ${timeline.length}`);
+  if (timeline.length !== 72) {
+    fail(`timeline.json: expected 72 items, found ${timeline.length}`);
   }
   for (const item of timeline) {
     if (!isNonEmptyString(item.memoryCue)) {
@@ -75,10 +75,10 @@ if (Array.isArray(timeline)) {
   }
 }
 
-// 3. Verify comparisons.json (11 items)
+// 3. Verify comparisons.json (18 items)
 if (Array.isArray(comparisons)) {
-  if (comparisons.length !== 11) {
-    fail(`comparisons.json: expected 11 items, found ${comparisons.length}`);
+  if (comparisons.length !== 18) {
+    fail(`comparisons.json: expected 18 items, found ${comparisons.length}`);
   }
   const validGrades = new Set(['10', '11', '12', 'MIX']);
   for (const item of comparisons) {
@@ -91,10 +91,29 @@ if (Array.isArray(comparisons)) {
   }
 }
 
-// 4. Verify examBank.json (20 items, exact 3.00 barem sum & valid lessonIds)
+// 4. Verify examBank.json (52 items: 40 Grade 11 [3+4+7+14+5+7] + 12 Grade 10/12, exact 3.00 barem sum)
 if (Array.isArray(examBank)) {
-  if (examBank.length !== 20) {
-    fail(`examBank.json: expected 20 items, found ${examBank.length}`);
+  if (examBank.length !== 52) {
+    fail(`examBank.json: expected 52 items, found ${examBank.length}`);
+  }
+  const g11Exams = examBank.filter((e) => e.grade === '11');
+  if (g11Exams.length !== 40) {
+    fail(`examBank.json: expected 40 Grade 11 supplementary questions, found ${g11Exams.length}`);
+  }
+  const expectedTopicDist = { CĐ1: 3, CĐ2: 4, CĐ3: 7, CĐ4: 14, CĐ5: 5, CĐ6: 7 };
+  for (const [tc, count] of Object.entries(expectedTopicDist)) {
+    const actual = g11Exams.filter((e) => e.topicCode === tc).length;
+    if (actual !== count) {
+      fail(`examBank.json [${tc}]: expected ${count} questions, found ${actual}`);
+    }
+  }
+  for (const ex of g11Exams) {
+    if (!isNonEmptyString(ex.pillarTag)) {
+      fail(`examBank.json [${ex.id}]: missing pillarTag`);
+    }
+    if (!isNonEmptyString(ex.quickMemory) || !ex.quickMemory.startsWith('Nhớ nhanh:')) {
+      fail(`examBank.json [${ex.id}]: quickMemory must start with "Nhớ nhanh:"`);
+    }
   }
   for (const item of examBank) {
     let baremSum = 0;
@@ -125,11 +144,11 @@ if (Array.isArray(examBank)) {
   }
 }
 
-// 5. Verify lessonRelations.json (19 keys matching microLessons, 0 broken refs)
+// 5. Verify lessonRelations.json (26 keys matching microLessons, 0 broken refs)
 if (lessonRelations && typeof lessonRelations === 'object' && !Array.isArray(lessonRelations)) {
   const relKeys = Object.keys(lessonRelations);
-  if (relKeys.length !== 19) {
-    fail(`lessonRelations.json: expected 19 lesson keys, found ${relKeys.length}`);
+  if (relKeys.length !== 26) {
+    fail(`lessonRelations.json: expected 26 lesson keys, found ${relKeys.length}`);
   }
   for (const lid of lessonIds) {
     if (!(lid in lessonRelations)) {
@@ -168,15 +187,24 @@ if (lessonRelations && typeof lessonRelations === 'object' && !Array.isArray(les
   fail('lessonRelations.json: root must be an object');
 }
 
-// 6. Optional --strict-lessons check (v2.0 schema for all 19 microLessons)
+// 6. Optional --strict-lessons check (26 microLessons: 13 Grade 11 + 9 Grade 12 + 4 Grade 10/NC)
 if (STRICT_LESSONS && Array.isArray(microLessons)) {
-  if (microLessons.length !== 19) {
-    fail(`microLessons.json: expected 19 lessons, found ${microLessons.length}`);
+  if (microLessons.length !== 26) {
+    fail(`microLessons.json: expected 26 lessons, found ${microLessons.length}`);
+  }
+  const g11Lessons = microLessons.filter((l) => l.grade === '11');
+  if (g11Lessons.length !== 13) {
+    fail(`microLessons.json: expected 13 Grade 11 lessons, found ${g11Lessons.length}`);
   }
   for (const lesson of microLessons) {
     const id = lesson.id;
     if (!isNonEmptyString(lesson.oneLineHook)) {
       fail(`microLessons.json [${id}]: missing oneLineHook`);
+    } else if (lesson.grade === '11') {
+      const wc = lesson.oneLineHook.trim().split(/\s+/).length;
+      if (wc > 25) {
+        fail(`microLessons.json [${id}]: Grade 11 oneLineHook exceeds 25 words (${wc})`);
+      }
     }
     if (!isNonEmptyString(lesson.memoryFormula)) {
       fail(`microLessons.json [${id}]: missing memoryFormula`);
@@ -214,6 +242,63 @@ if (STRICT_LESSONS && Array.isArray(microLessons)) {
   }
 }
 
+// 7. Strict 6-Group Historical & Spelling Error Audit across positive content (excluding trap.mistake warnings)
+const FORBIDDEN_PATTERNS = [
+  'doanh nghiệp độc quyền duy nhất',
+  'thành Tổng Bình',
+  'tỉnh Tuy Phước',
+  'bị chúa Nguyễn lật đổ',
+  '15/1/1788',
+  'Tết Kỷ Dậu (1780)',
+  'Tết Kỉ Dậu (1780)',
+  '5 quân đoàn',
+  'trén rượu',
+  'Ai tư vấn',
+  'cách mạng sån',
+  'chỗ nghĩa tư bản',
+  'động quyền',
+  'tang cường',
+  'gia tang',
+  'bành chướng',
+  'xả sung',
+  'CHXN',
+  'xíu giục',
+  'giáng giềng',
+  'chóp thời cơ',
+  'đàn trong',
+  'đá u tranh',
+  'đáu tranh',
+  'xuát hiện',
+  'cơ sở cho sự ra đời ủa',
+];
+
+const strippedLessons = (microLessons || []).map((l) => ({
+  ...l,
+  step4BaremTraps: {
+    ...l.step4BaremTraps,
+    traps: (l.step4BaremTraps?.traps || []).map((t) => ({
+      correction: t.correction,
+      whyImportant: t.whyImportant,
+    })),
+  },
+}));
+
+const auditMap = {
+  'microLessons.json': JSON.stringify(strippedLessons),
+  'examBank.json': JSON.stringify(examBank),
+  'comparisons.json': JSON.stringify(comparisons),
+  'timeline.json': JSON.stringify(timeline),
+  'glossary.json': JSON.stringify(glossary),
+};
+
+for (const [fname, content] of Object.entries(auditMap)) {
+  for (const pat of FORBIDDEN_PATTERNS) {
+    if (content.includes(pat)) {
+      fail(`${fname}: contains forbidden unedited source error/typo "${pat}"`);
+    }
+  }
+}
+
 if (errors.length > 0) {
   console.error(`\n[verifyData] FAILED with ${errors.length} error(s):`);
   for (const e of errors) {
@@ -223,7 +308,7 @@ if (errors.length > 0) {
 }
 
 console.log(
-  `[verifyData] PASS 100%! Checked: glossary (${glossary.length}), timeline (${timeline.length}), comparisons (${comparisons.length}), examBank (${examBank.length}), lessonRelations (${Object.keys(lessonRelations).length})` +
-    (STRICT_LESSONS ? `, microLessons strict (${microLessons.length})` : '') +
-    '.',
+  `[verifyData] PASS 100%! Checked: glossary (${glossary.length}), timeline (${timeline.length}), comparisons (${comparisons.length}), examBank (${examBank.length} incl. 40 L11), lessonRelations (${Object.keys(lessonRelations).length})` +
+    (STRICT_LESSONS ? `, microLessons strict (${microLessons.length} incl. 13 L11)` : '') +
+    ', 6-group historical & spelling audit (0 errors).',
 );

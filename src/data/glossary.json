@@ -9,6 +9,9 @@
     "examUsage": "Chiến thắng Điện Biên Phủ (7/5/1954) là hiện thực lịch sử khách quan, bất biến.",
     "aliases": [
       "hiện thực lịch sử"
+    ],
+    "examScopes": [
+      "10"
     ]
   },
   {
@@ -21,6 +24,9 @@
     "examUsage": "Nhận thức lịch sử mang tính chủ quan nên cần đối chiếu nhiều nguồn tư liệu.",
     "aliases": [
       "nhận thức lịch sử"
+    ],
+    "examScopes": [
+      "10"
     ]
   },
   {
@@ -34,6 +40,9 @@
     "aliases": [
       "sử học",
       "ngành sử học"
+    ],
+    "examScopes": [
+      "10"
     ]
   },
   {
@@ -47,6 +56,9 @@
     "aliases": [
       "văn minh",
       "nền văn minh"
+    ],
+    "examScopes": [
+      "10"
     ]
   },
   {
@@ -60,6 +72,9 @@
     "aliases": [
       "tiếp biến văn hóa",
       "tiếp biến"
+    ],
+    "examScopes": [
+      "10"
     ]
   },
   {
@@ -75,6 +90,9 @@
       "di sản vật thể",
       "di sản phi vật thể",
       "di sản văn hóa vật thể và phi vật thể"
+    ],
+    "examScopes": [
+      "10"
     ]
   },
   {
@@ -87,6 +105,9 @@
     "examUsage": "Các dân tộc Việt Nam giao thoa văn hóa qua 5 ngữ hệ ngôn ngữ chính.",
     "aliases": [
       "ngữ hệ"
+    ],
+    "examScopes": [
+      "10"
     ]
   },
   {
@@ -100,6 +121,9 @@
     "aliases": [
       "đại đoàn kết dân tộc",
       "đại đoàn kết toàn dân"
+    ],
+    "examScopes": [
+      "10"
     ]
   },
   {
@@ -114,6 +138,9 @@
       "cách mạng công nghiệp",
       "cách mạng công nghiệp lần thứ tư",
       "cmcn"
+    ],
+    "examScopes": [
+      "10"
     ]
   },
   {
@@ -126,6 +153,11 @@
     "examUsage": "Cách mạng tư sản Pháp 1789 đã giải quyết triệt để nhiệm vụ dân tộc và dân chủ.",
     "aliases": [
       "cách mạng tư sản"
+    ],
+    "examScopes": [
+      "TRUONG_0601",
+      "CUM_2702",
+      "11"
     ]
   },
   {
@@ -138,6 +170,11 @@
     "examUsage": "Liên minh tư sản và quý tộc mới khiến Cách mạng tư sản Anh mang tính thỏa hiệp.",
     "aliases": [
       "quý tộc mới"
+    ],
+    "examScopes": [
+      "TRUONG_0601",
+      "CUM_2702",
+      "11"
     ]
   },
   {
@@ -150,19 +187,30 @@
     "examUsage": "Triết học Ánh sáng đã vũ trang tư tưởng trực tiếp cho Cách mạng tư sản Pháp 1789.",
     "aliases": [
       "triết học ánh sáng"
+    ],
+    "examScopes": [
+      "TRUONG_0601",
+      "CUM_2702",
+      "11"
     ]
   },
   {
     "id": "term-13",
-    "term": "Chủ nghĩa tư bản độc quyền nhà nước",
+    "term": "Chủ nghĩa tư bản hiện đại",
     "gradeLabel": "Lớp 11",
     "grade": "11",
-    "definition": "Là giai đoạn phát triển hiện đại của chủ nghĩa tư bản (từ sau năm 1945), khi các tập đoàn kinh tế khổng lồ bắt tay chặt chẽ với bộ máy nhà nước. Nhà nước dùng thuế, lãi suất và chính sách phúc lợi để điều tiết nền kinh tế, giúp hệ thống tư bản tự sửa lỗi và né khủng hoảng.",
-    "plainMeaning": "Nhà nước bắt tay với tập đoàn lớn để tự điều chỉnh, cứu nguy cho chủ nghĩa tư bản.",
-    "examUsage": "CNTB độc quyền nhà nước giúp phương Tây tự điều chỉnh để thích nghi nhưng không xóa được mâu thuẫn.",
+    "definition": "Là thuật ngữ chỉ chủ nghĩa tư bản từ sau Chiến tranh thế giới thứ hai (1945) đến nay. Đặc điểm tiêu biểu nhất là sự kết hợp giữa sức mạnh kinh tế của các tổ chức độc quyền với sức mạnh chính trị của nhà nước tư sản, đi đầu KHKT và biết tự điều chỉnh nhưng không giải quyết triệt để mâu thuẫn xã hội.",
+    "plainMeaning": "CNTB từ sau 1945: kết hợp kinh tế độc quyền với chính trị nhà nước tư sản, tự điều chỉnh nhờ KHKT nhưng vẫn còn mâu thuẫn.",
+    "examUsage": "Đặc trưng tiêu biểu nhất của chủ nghĩa tư bản hiện đại là kết hợp sức mạnh độc quyền với nhà nước tư sản.",
     "aliases": [
-      "chủ nghĩa tư bản độc quyền nhà nước",
+      "chủ nghĩa tư bản hiện đại",
+      "cntb hiện đại",
       "cntb độc quyền nhà nước"
+    ],
+    "examScopes": [
+      "TRUONG_0601",
+      "CUM_2702",
+      "11"
     ]
   },
   {
@@ -177,6 +225,10 @@
       "chủ nghĩa xã hội mang đặc sắc dân tộc",
       "đặc sắc trung quốc",
       "định hướng xã hội chủ nghĩa"
+    ],
+    "examScopes": [
+      "CUM_2702",
+      "11"
     ]
   },
   {
@@ -190,6 +242,10 @@
     "aliases": [
       "chia để trị",
       "chính sách chia để trị"
+    ],
+    "examScopes": [
+      "CUM_2702",
+      "11"
     ]
   },
   {
@@ -203,6 +259,10 @@
     "aliases": [
       "nước đệm",
       "ngoại giao nước đệm"
+    ],
+    "examScopes": [
+      "CUM_2702",
+      "11"
     ]
   },
   {
@@ -215,6 +275,10 @@
     "examUsage": "Cuộc kháng chiến chống Mông – Nguyên mang tính chất chiến tranh bảo vệ Tổ quốc.",
     "aliases": [
       "chiến tranh bảo vệ tổ quốc"
+    ],
+    "examScopes": [
+      "TRUONG_0601",
+      "11"
     ]
   },
   {
@@ -227,6 +291,10 @@
     "examUsage": "Khởi nghĩa Lam Sơn là cuộc chiến tranh giải phóng dân tộc điển hình đầu thế kỷ XV.",
     "aliases": [
       "chiến tranh giải phóng dân tộc"
+    ],
+    "examScopes": [
+      "TRUONG_0601",
+      "11"
     ]
   },
   {
@@ -234,11 +302,15 @@
     "term": "Tiên phát chế nhân",
     "gradeLabel": "Lớp 11",
     "grade": "11",
-    "definition": "Hiểu đơn giản là \"ra tay đánh phủ đầu trước khi giặc kịp đánh mình\". Năm 1075, biết nhà Tống đang gom quân và lương thảo sát biên giới chuẩn bị sang xâm lược, Lý Thường Kiệt chủ động đưa quân đánh thẳng vào Ung Châu, Khâm Châu, Liêm Châu để phá kho tàng của địch rồi rút về phòng thủ.",
-    "plainMeaning": "Chủ động ra tay đánh phủ đầu kho tàng địch trước khi chúng kịp kéo quân sang đánh mình.",
-    "examUsage": "Lý Thường Kiệt vận dụng nghệ thuật \"tiên phát chế nhân\" đánh sang Ung, Khâm, Liêm Châu.",
+    "definition": "Nghĩa là \"tấn công trước để chế ngự đối phương\". Sau khi yên mặt Chăm-pa (1069), tháng 10/1075 Lý Thường Kiệt chủ động đánh tan căn cứ tích lương của Tống ở Ung Châu, Khâm Châu, Liêm Châu rồi rút về đắp phòng tuyến bờ Nam sông Như Nguyệt chờ giặc.",
+    "plainMeaning": "Chủ động đánh phủ đầu căn cứ chuẩn bị xâm lược của giặc (Ung–Khâm–Liêm 10/1075) rồi rút về lập phòng tuyến tự vệ.",
+    "examUsage": "Kế sách \"Tiên phát chế nhân\" (10/1075) giúp nhà Lý phá tan thế chuẩn bị của quân Tống và giữ trọn quyền chủ động.",
     "aliases": [
       "tiên phát chế nhân"
+    ],
+    "examScopes": [
+      "TRUONG_0601",
+      "11"
     ]
   },
   {
@@ -251,6 +323,10 @@
     "examUsage": "Nghĩa quân Lam Sơn áp dụng chiến thuật \"vây thành diệt viện\" tại Chi Lăng – Xương Giang.",
     "aliases": [
       "vây thành diệt viện"
+    ],
+    "examScopes": [
+      "TRUONG_0601",
+      "11"
     ]
   },
   {
@@ -264,6 +340,9 @@
     "aliases": [
       "quân chủ chuyên chế tập quyền",
       "trung ương tập quyền"
+    ],
+    "examScopes": [
+      "11"
     ]
   },
   {
@@ -277,6 +356,9 @@
     "aliases": [
       "hồi tỵ",
       "quy chế hồi tỵ"
+    ],
+    "examScopes": [
+      "11"
     ]
   },
   {
@@ -291,6 +373,9 @@
       "chủ quyền",
       "quyền chủ quyền",
       "chủ quyền và quyền chủ quyền"
+    ],
+    "examScopes": [
+      "11"
     ]
   },
   {
@@ -305,6 +390,9 @@
       "trật tự hai cực i-an-ta",
       "trật tự i-an-ta",
       "hai cực i-an-ta"
+    ],
+    "examScopes": [
+      "12"
     ]
   },
   {
@@ -317,6 +405,9 @@
     "examUsage": "Chiến tranh lạnh đẩy thế giới vào chạy đua vũ trang và các cuộc chiến tranh ủy nhiệm.",
     "aliases": [
       "chiến tranh lạnh"
+    ],
+    "examScopes": [
+      "12"
     ]
   },
   {
@@ -331,6 +422,9 @@
       "xu thế đa cực",
       "trật tự thế giới đa cực",
       "đa cực"
+    ],
+    "examScopes": [
+      "12"
     ]
   },
   {
@@ -344,6 +438,9 @@
     "aliases": [
       "phương cách asean",
       "asean way"
+    ],
+    "examScopes": [
+      "12"
     ]
   },
   {
@@ -357,6 +454,9 @@
     "aliases": [
       "thời cơ cách mạng",
       "thời cơ"
+    ],
+    "examScopes": [
+      "12"
     ]
   },
   {
@@ -370,6 +470,9 @@
     "aliases": [
       "chủ nghĩa thực dân kiểu mới",
       "thực dân mới"
+    ],
+    "examScopes": [
+      "12"
     ]
   },
   {
@@ -384,6 +487,9 @@
       "đa phương hóa, đa dạng hóa",
       "đa phương hóa",
       "đa dạng hóa"
+    ],
+    "examScopes": [
+      "12"
     ]
   },
   {
@@ -399,6 +505,10 @@
       "gián trị",
       "trực trị và gián trị",
       "cai trị trực trị và gián trị"
+    ],
+    "examScopes": [
+      "CUM_2702",
+      "11"
     ]
   },
   {
@@ -414,6 +524,10 @@
       "kinh tế hướng ngoại",
       "hướng nội và hướng ngoại",
       "thay thế nhập khẩu"
+    ],
+    "examScopes": [
+      "CUM_2702",
+      "11"
     ]
   },
   {
@@ -429,6 +543,9 @@
       "quân điền",
       "lộc điền quân điền",
       "chế độ lộc điền quân điền"
+    ],
+    "examScopes": [
+      "11"
     ]
   },
   {
@@ -443,6 +560,9 @@
       "điều địch để đánh địch",
       "đông xuân 1953 1954",
       "kế hoạch na va"
+    ],
+    "examScopes": [
+      "12"
     ]
   },
   {
@@ -457,6 +577,9 @@
       "việt Nam hóa chiến tranh",
       "việt nam hóa",
       "đông dương hóa chiến tranh"
+    ],
+    "examScopes": [
+      "12"
     ]
   },
   {
@@ -471,6 +594,206 @@
       "4 không",
       "quốc phòng 4 không",
       "chính sách quốc phòng 4 không"
+    ],
+    "examScopes": [
+      "12"
+    ]
+  },
+  {
+    "id": "term-37",
+    "term": "Nhiệm vụ dân tộc và Nhiệm vụ dân chủ",
+    "gradeLabel": "Lớp 11",
+    "grade": "11",
+    "examScopes": [
+      "TRUONG_0601",
+      "CUM_2702",
+      "11"
+    ],
+    "definition": "Hai nhiệm vụ cơ bản của cách mạng tư sản rất dễ nhầm: Nhiệm vụ dân tộc là xóa phong kiến cát cứ, đuổi thực dân, thống nhất thị trường lập quốc gia dân tộc (4 yếu tố: lãnh thổ, ngôn ngữ, văn hóa, kinh tế chung). Nhiệm vụ dân chủ là xóa phong kiến chuyên chế, xác lập quyền tự do chính trị, tự do kinh doanh và quyền tư hữu.",
+    "plainMeaning": "Dân tộc = giành độc lập, thống nhất thị trường; Dân chủ = xóa chuyên chế, lập quyền tự do chính trị – kinh doanh – tư hữu.",
+    "examUsage": "Các cuộc cách mạng tư sản đều thực hiện hai nhiệm vụ cơ bản là nhiệm vụ dân tộc và nhiệm vụ dân chủ.",
+    "aliases": [
+      "nhiệm vụ dân tộc",
+      "nhiệm vụ dân chủ",
+      "nhiệm vụ dân tộc và dân chủ"
+    ]
+  },
+  {
+    "id": "term-38",
+    "term": "Tổ chức độc quyền (Các-ten, Xanh-đi-ca, Tờ-rớt)",
+    "gradeLabel": "Lớp 11",
+    "grade": "11",
+    "examScopes": [
+      "TRUONG_0601",
+      "CUM_2702",
+      "11"
+    ],
+    "definition": "Là sự liên minh giữa các nhà tư bản lớn (cuối thế kỷ XIX – đầu XX) để tập trung phần lớn việc sản xuất hoặc tiêu thụ hàng hóa nhằm thu lợi nhuận cao (Các-ten, Xanh-đi-ca ở Đức – Pháp; Tờ-rớt ở Mỹ). Lưu ý né bẫy: Đây là liên minh tư nhân lớn, KHÔNG phải doanh nghiệp nhà nước duy nhất.",
+    "plainMeaning": "Liên minh các nhà tư bản lớn thâu tóm sản xuất/thị trường thu siêu lợi nhuận (Các-ten, Xanh-đi-ca ở Đức–Pháp; Tờ-rớt ở Mỹ).",
+    "examUsage": "Cuối thế kỷ XIX – đầu XX, sự ra đời của các tổ chức độc quyền đánh dấu CNTB chuyển từ tự do cạnh tranh sang độc quyền.",
+    "aliases": [
+      "tổ chức độc quyền",
+      "các-ten",
+      "xanh-đi-ca",
+      "tờ-rớt"
+    ]
+  },
+  {
+    "id": "term-39",
+    "term": "Tư bản tài chính và Xuất khẩu tư bản",
+    "gradeLabel": "Lớp 11",
+    "grade": "11",
+    "examScopes": [
+      "TRUONG_0601",
+      "CUM_2702",
+      "11"
+    ],
+    "definition": "Hai trong năm đặc điểm lớn của CNTB độc quyền do Lênin nêu: Tư bản tài chính là sự hợp nhất giữa tư bản ngân hàng với tư bản công nghiệp (sinh ra bọn đầu sỏ tài chính). Xuất khẩu tư bản là đem vốn đầu tư ra nước ngoài/thuộc địa để bóc lột trực tiếp (khác với xuất khẩu hàng hóa thời tự do cạnh tranh).",
+    "plainMeaning": "Tư bản tài chính = ngân hàng dung hợp công nghiệp; Xuất khẩu tư bản = xuất khẩu vốn đầu tư sang nước khác thay vì chỉ bán hàng.",
+    "examUsage": "Sự hình thành tư bản tài chính và đẩy mạnh xuất khẩu tư bản là đặc trưng kinh tế cốt lõi của chủ nghĩa đế quốc.",
+    "aliases": [
+      "tư bản tài chính",
+      "xuất khẩu tư bản",
+      "đầu sỏ tài chính"
+    ]
+  },
+  {
+    "id": "term-40",
+    "term": "Cục diện hai chính quyền song song (Nga 1917)",
+    "gradeLabel": "Lớp 11",
+    "grade": "11",
+    "examScopes": [
+      "CUM_2702",
+      "11"
+    ],
+    "definition": "Tình thế đặc biệt ở Nga sau Cách mạng tháng Hai (2/1917 lịch Nga): cùng tồn tại các Xô viết đại biểu công nhân, nông dân, binh lính bên cạnh Chính phủ tư sản lâm thời. Vì đại diện lợi ích giai cấp đối lập và chưa giải quyết hòa bình, ruộng đất nên dẫn tới Cách mạng tháng Mười (10/1917).",
+    "plainMeaning": "Sau tháng 2/1917 ở Nga cùng tồn tại Xô viết (công – nông – binh) và Chính phủ lâm thời (tư sản) đối lập nhau.",
+    "examUsage": "Thắng lợi của Cách mạng tháng Mười Nga (10/1917) đã chấm dứt cục diện hai chính quyền song song, lập Chính quyền Xô viết.",
+    "aliases": [
+      "hai chính quyền song song",
+      "cục diện hai chính quyền"
+    ]
+  },
+  {
+    "id": "term-41",
+    "term": "Mô hình kế hoạch hóa tập trung, quan liêu, bao cấp",
+    "gradeLabel": "Lớp 11",
+    "grade": "11",
+    "examScopes": [
+      "CUM_2702",
+      "11"
+    ],
+    "definition": "Cơ chế quản lý kinh tế mà nhà nước chỉ huy toàn bộ sản xuất – phân phối bằng mệnh lệnh hành chính, phủ nhận kinh tế hàng hóa thị trường. Việc duy trì máy móc mô hình này lâu dài làm Liên Xô – Đông Âu trì trệ và sụp đổ (1989–1991) — đó là sự sụp đổ của một mô hình cứng nhắc chứ không phải lý tưởng CNXH.",
+    "plainMeaning": "Nhà nước bao trọn và ra chỉ tiêu hành chính cho mọi khâu kinh tế, triệt tiêu động lực cạnh tranh thị trường.",
+    "examUsage": "Trung Quốc (1978) và Việt Nam (1986) đều xóa bỏ cơ chế tập trung, quan liêu, bao cấp để chuyển sang kinh tế thị trường.",
+    "aliases": [
+      "tập trung quan liêu bao cấp",
+      "cơ chế bao cấp",
+      "kế hoạch hóa tập trung"
+    ]
+  },
+  {
+    "id": "term-42",
+    "term": "Kế sách \"Thanh dã\" (Vườn không nhà trống)",
+    "gradeLabel": "Lớp 11",
+    "grade": "11",
+    "examScopes": [
+      "TRUONG_0601",
+      "11"
+    ],
+    "definition": "Nghệ thuật chiến tranh nhân dân độc đáo trong cả ba lần kháng chiến chống Mông – Nguyên thời Trần (1258, 1285, 1287–1288): quân triều đình chủ động rút khỏi Thăng Long bảo toàn lực lượng, nhân dân cất giấu sạch lương thực khiến đại quân kỵ binh giặc lâm vào đói khát, suy kiệt trước khi ta tổng phản công.",
+    "plainMeaning": "Chủ động rút quân và giấu sạch lương thảo ở kinh thành để kỵ binh giặc không cướp được lương, tự suy yếu rồi ta phản công.",
+    "examUsage": "Kế sách \"thanh dã\" kết hợp trận Vân Đồn (1288) đã triệt tiêu hoàn toàn nguồn lương thảo của quân Nguyên.",
+    "aliases": [
+      "thanh dã",
+      "vườn không nhà trống",
+      "kế sách thanh dã"
+    ]
+  },
+  {
+    "id": "term-43",
+    "term": "Đặt cơ sở thống nhất (Tây Sơn) vs Hoàn thành thống nhất (1802 / 1831–1832)",
+    "gradeLabel": "Lớp 11",
+    "grade": "11",
+    "examScopes": [
+      "TRUONG_0601",
+      "11"
+    ],
+    "definition": "Cặp nhận định cực dễ mất điểm: Phong trào Tây Sơn lật đổ Nguyễn – Trịnh – Lê, xóa ranh giới sông Gianh nên mới \"đặt cơ sở/nền móng thống nhất\" (vì nội bộ còn chia 3 vùng: Nhạc Nam Trung Bộ, Lữ Gia Định/Nam Bộ, Huệ Phú Xuân ra Bắc). Thống nhất cả lãnh thổ và nhà nước hoàn thành năm 1802 (Nguyễn Ánh) và hoàn chỉnh hành chính 30 tỉnh thời Minh Mạng (1831–1832).",
+    "plainMeaning": "Tây Sơn xóa sông Gianh đặt nền móng thống nhất (còn chia 3 vùng); năm 1802 và Minh Mạng (1831–1832) mới hoàn thành thống nhất nhà nước.",
+    "examUsage": "Phong trào Tây Sơn đã xóa bỏ ranh giới chia cắt Đàng Trong – Đàng Ngoài, đặt cơ sở cho sự nghiệp thống nhất quốc gia.",
+    "aliases": [
+      "đặt cơ sở thống nhất",
+      "thống nhất đất nước",
+      "đặt nền móng thống nhất"
+    ]
+  },
+  {
+    "id": "term-44",
+    "term": "Hạn điền, Hạn nô và Tiền giấy \"Thông bảo hội sao\"",
+    "gradeLabel": "Lớp 11",
+    "grade": "11",
+    "examScopes": [
+      "11"
+    ],
+    "definition": "Ba cải cách kinh tế – xã hội nổi bật của Hồ Quý Ly: Tiền giấy \"Thông bảo hội sao\" (1396, thu tiền đồng nhưng dễ làm giả); Hạn điền (1397, giới hạn ruộng tư của quý tộc); Hạn nô (1401, giới hạn số gia nô được nuôi nhưng chỉ chuyển nô tì dôi dư thành quan nô của nhà nước chứ chưa giải phóng triệt để).",
+    "plainMeaning": "Ba cải cách kinh tế táo bạo của Hồ Quý Ly (tiền giấy 1396, giới hạn ruộng tư 1397, chuyển gia nô dư thành quan nô 1401).",
+    "examUsage": "Chính sách hạn nô (1401) chỉ chuyển gia nô thành quan nô nên cải cách của Hồ Quý Ly chưa thu phục trọn vẹn lòng dân.",
+    "aliases": [
+      "thông bảo hội sao",
+      "hạn điền",
+      "hạn nô"
+    ]
+  },
+  {
+    "id": "term-45",
+    "term": "Nội các, Đô sát viện và Cơ mật viện (Thời Minh Mạng)",
+    "gradeLabel": "Lớp 11",
+    "grade": "11",
+    "examScopes": [
+      "11"
+    ],
+    "definition": "Ba cơ quan trung ương trọng yếu giúp vua Minh Mạng tập trung quyền lực tuyệt đối: Nội các (1829) phụ trách khởi thảo văn bản, xử lý công văn, giữ ấn tín – châu bản; Đô sát viện (1832) can gián vua và giám sát, vạch lỗi trăm quan; Cơ mật viện (1834) tham mưu các vấn đề chiến lược quân sự, quốc phòng, an ninh, bang giao.",
+    "plainMeaning": "Nội các (1829) = văn phòng giấy tờ, ấn tín; Đô sát viện (1832) = thanh tra trăm quan; Cơ mật viện (1834) = tham mưu quân sự – an ninh tối mật.",
+    "examUsage": "Việc lập Nội các, Đô sát viện và Cơ mật viện thời Minh Mạng giúp hoàng đế nắm trọn quyền điều hành và giám sát quốc gia.",
+    "aliases": [
+      "nội các",
+      "đô sát viện",
+      "cơ mật viện"
+    ]
+  },
+  {
+    "id": "term-46",
+    "term": "Đội Hoàng Sa và Đội Bắc Hải",
+    "gradeLabel": "Lớp 11",
+    "grade": "11",
+    "examScopes": [
+      "11"
+    ],
+    "definition": "Các hải đội do nhà nước phong kiến Việt Nam lập ra để khai thác sản vật, kiểm soát và thực thi chủ quyền biển đảo: Chúa Nguyễn lập Đội Hoàng Sa từ thế kỷ XVII và Đội Bắc Hải đầu thế kỷ XVIII (do Đội Hoàng Sa kiêm quản); được Tây Sơn tiếp tục duy trì (1786 cử Hội Đức hầu) và triều Nguyễn tái lập (1803), đo vẽ bản đồ, dựng bia thời Minh Mạng.",
+    "plainMeaning": "Lực lượng nhà nước từ thời chúa Nguyễn – Tây Sơn – nhà Nguyễn ra khai thác, đo đạc, dựng bia chủ quyền liên tục ở Hoàng Sa và Trường Sa.",
+    "examUsage": "Hoạt động liên tục của Đội Hoàng Sa và Đội Bắc Hải là bằng chứng lịch sử đanh thép về chủ quyền sớm nhất của Việt Nam.",
+    "aliases": [
+      "đội hoàng sa",
+      "đội bắc hải",
+      "đội hoàng sa và đội bắc hải"
+    ]
+  },
+  {
+    "id": "term-47",
+    "term": "Công ước UNCLOS 1982, Tuyên bố DOC và Luật Biển Việt Nam 2012",
+    "gradeLabel": "Lớp 11",
+    "grade": "11",
+    "examScopes": [
+      "11"
+    ],
+    "definition": "Ba công cụ pháp lý – ngoại giao trọng tâm bảo vệ chủ quyền Biển Đông bằng biện pháp hòa bình: UNCLOS 1982 là Công ước Liên hợp quốc về Luật Biển (320 Điều, hiệu lực 1994); DOC là Tuyên bố về ứng xử của các bên ở Biển Đông (hướng tới Bộ Quy tắc COC); Luật Biển Việt Nam 2012 (hiệu lực 1/1/2013) nội địa hóa UNCLOS và luật hóa chủ quyền Hoàng Sa, Trường Sa.",
+    "plainMeaning": "UNCLOS 1982 = luật biển quốc tế LHQ; DOC/COC = quy tắc ứng xử khu vực Biển Đông; Luật Biển 2012 = luật quốc gia Việt Nam khẳng định Hoàng Sa – Trường Sa.",
+    "examUsage": "Việt Nam kiên trì giải quyết tranh chấp trên Biển Đông bằng biện pháp hòa bình dựa trên UNCLOS 1982, Luật Biển 2012 và Tuyên bố DOC.",
+    "aliases": [
+      "unclos 1982",
+      "luật biển việt nam 2012",
+      "tuyên bố doc"
     ]
   }
 ]

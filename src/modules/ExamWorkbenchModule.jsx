@@ -31,6 +31,12 @@ import {
   classifyExamType,
   scanExamDraft,
 } from '../utils/baremEngine';
+import {
+  EXAM_SCOPE_TABS,
+  getItemScopeBadges,
+  getScopeMeta,
+  matchesExamScope,
+} from '../utils/scopeFilter';
 
 const LEVEL_LABELS = {
   CAP_TRUONG: 'Cấp Trường',
@@ -52,19 +58,43 @@ function parseVietnameseScore(ptStr) {
   return Number.isNaN(num) ? 0 : num;
 }
 
+function gradeActiveChipClass(id) {
+  if (id === '11' || id === 'TRUONG_0601' || id === 'CUM_2702') return 'grade-11-active';
+  if (id === '12') return 'grade-12-active';
+  if (id === '10') return 'grade-10-active';
+  return 'bg-[var(--accent)] font-bold text-[var(--accent-on)]';
+}
+
+function renderBoldTokens(str = '') {
+  const parts = String(str).split(/(\*\*[^*]+\*\*)/g);
+  return parts.map((part, idx) => {
+    if (part.startsWith('**') && part.endsWith('**') && part.length > 4) {
+      return (
+        <strong
+          key={idx}
+          className="rounded bg-[var(--brass-soft)]/80 px-1 py-0.5 font-bold text-[var(--brass-text)]"
+        >
+          {part.slice(2, -2)}
+        </strong>
+      );
+    }
+    return <span key={idx}>{part}</span>;
+  });
+}
+
 function renderHighlightedBaremText(text) {
   const colonIdx = text.indexOf(':');
-  if (colonIdx > 0 && colonIdx < 48) {
-    const head = text.slice(0, colonIdx + 1);
+  if (colonIdx > 0 && colonIdx < 56) {
+    const head = text.slice(0, colonIdx + 1).replace(/\*\*/g, '');
     const tail = text.slice(colonIdx + 1);
     return (
       <>
         <strong className="brass-pill mr-1 rounded px-1.5 py-0.5 font-semibold">{head}</strong>
-        {tail}
+        {renderBoldTokens(tail)}
       </>
     );
   }
-  return text;
+  return renderBoldTokens(text);
 }
 
 function getPacingPhase(elapsedPct) {
@@ -212,6 +242,8 @@ function getOutlineTemplateByType(questionType = '') {
 
 export default function ExamWorkbenchModule({
   level,
+  examScope = '11',
+  setExamScope,
   examDrafts,
   updateExamDraft,
   initialExamId = null,
@@ -219,13 +251,22 @@ export default function ExamWorkbenchModule({
   onOpenStrategyDrawer,
   logError,
 }) {
+  const [scopeFilter, setScopeFilter] = useState(() => {
+    if (initialExamId) {
+      const target = examBank.find((e) => e.id === initialExamId);
+      if (target && !matchesExamScope(target, examScope)) return 'ALL';
+    }
+    return examScope || '11';
+  });
+  const [topicFilter, setTopicFilter] = useState('ALL');
   const [levelFilter, setLevelFilter] = useState('ALL');
   const [typeFilter, setTypeFilter] = useState('ALL');
   const [selectedExamId, setSelectedExamId] = useState(
     initialExamId && examBank.some((e) => e.id === initialExamId)
       ? initialExamId
-      : examBank[0]?.id || 'exam-1',
+      : examBank[0]?.id || 'exam-11-1',
   );
+  const [quickStudyOpen, setQuickStudyOpen] = useState(true);
   const [showBarem, setShowBarem] = useState(false);
   const [showScanner, setShowScanner] = useState(true);
   const [outlinerOpen, setOutlinerOpen] = useState(false);
@@ -282,9 +323,20 @@ export default function ExamWorkbenchModule({
 
   const examTypes = useMemo(() => [...new Set(examBank.map((q) => q.type))], []);
 
+  const scopedQuestions = useMemo(
+    () => examBank.filter((q) => matchesExamScope(q, scopeFilter)),
+    [scopeFilter],
+  );
+
+  const availableTopics = useMemo(() => {
+    const codes = [...new Set(scopedQuestions.map((q) => q.topicCode).filter(Boolean))];
+    return codes;
+  }, [scopedQuestions]);
+
   const filteredQuestions = useMemo(() => {
     const globalRank = levelRank(level);
-    return examBank.filter((q) => {
+    return scopedQuestions.filter((q) => {
+      if (topicFilter !== 'ALL' && q.topicCode !== topicFilter) return false;
       if (levelFilter === 'GLOBAL' && levelRank(q.level) > globalRank) return false;
       if (levelFilter !== 'ALL' && levelFilter !== 'GLOBAL' && q.level !== levelFilter) {
         return false;
@@ -292,7 +344,7 @@ export default function ExamWorkbenchModule({
       if (typeFilter !== 'ALL' && q.type !== typeFilter) return false;
       return true;
     });
-  }, [levelFilter, typeFilter, level]);
+  }, [scopedQuestions, topicFilter, levelFilter, typeFilter, level]);
 
   const activeExam =
     filteredQuestions.find((q) => q.id === selectedExamId) ||
@@ -371,17 +423,35 @@ export default function ExamWorkbenchModule({
               Essay Mastery Studio • Barem Scanner v2.0 &amp; Khung M–T–K
             </p>
             <h2 className="font-serif-editorial text-2xl font-bold tracking-tight text-[var(--text-primary)] sm:text-4xl">
-              Ngân hàng {examBank.length} đề tự luận chuẩn GDPT 2018
+              Ngân hàng {scopedQuestions.length} câu tự luận ({getScopeMeta(scopeFilter).label})
             </h2>
+            <p className="text-xs font-semibold text-[var(--accent-text)]">
+              {getScopeMeta(scopeFilter).subtitle} • Hiển thị {filteredQuestions.length} câu
+            </p>
           </div>
 
           <div className="flex flex-wrap gap-2">
+            {availableTopics.length > 1 && (
+              <select
+                value={topicFilter}
+                onChange={(e) => setTopicFilter(e.target.value)}
+                className="rounded-lg border border-[var(--border)] bg-[var(--bg-surface)] px-3 py-2 text-xs font-semibold text-[var(--text-primary)]"
+              >
+                <option value="ALL">Mọi chủ đề ({availableTopics.join(' · ')})</option>
+                {availableTopics.map((tc) => (
+                  <option key={tc} value={tc}>
+                    Chủ đề {tc}
+                  </option>
+                ))}
+              </select>
+            )}
+
             <select
               value={levelFilter}
               onChange={(e) => setLevelFilter(e.target.value)}
               className="rounded-lg border border-[var(--border)] bg-[var(--bg-surface)] px-3 py-2 text-xs font-semibold text-[var(--text-primary)]"
             >
-              <option value="ALL">Tất cả {examBank.length} câu</option>
+              <option value="ALL">Mọi cấp độ ({scopedQuestions.length} câu)</option>
               <option value="GLOBAL">Phù hợp cấp độ Header ({LEVEL_LABELS[level]})</option>
               <option value="CAP_TRUONG">Chỉ Cấp Trường</option>
               <option value="CAP_CUM">Chỉ Cấp Cụm</option>
@@ -403,6 +473,36 @@ export default function ExamWorkbenchModule({
           </div>
         </div>
 
+        {/* Scope Filter Tag Pills */}
+        <div
+          className="flex flex-wrap items-center gap-1.5 rounded-lg border border-[var(--border)] bg-[var(--bg-surface)]/85 p-1"
+          role="group"
+          aria-label="Lọc câu hỏi theo phạm vi thi"
+        >
+          {EXAM_SCOPE_TABS.map((tab) => {
+            const active = scopeFilter === tab.id;
+            return (
+              <button
+                key={tab.id}
+                type="button"
+                onClick={() => {
+                  setScopeFilter(tab.id);
+                  setTopicFilter('ALL');
+                  setExamScope?.(tab.id);
+                }}
+                title={tab.subtitle}
+                className={`cursor-pointer rounded-md px-2.5 py-1.5 text-xs font-semibold whitespace-nowrap transition ${
+                  active
+                    ? gradeActiveChipClass(tab.id)
+                    : 'text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--text-primary)]'
+                }`}
+              >
+                {tab.label}
+              </button>
+            );
+          })}
+        </div>
+
         {/* Question Chips */}
         <div className="flex flex-wrap gap-1.5">
           {filteredQuestions.map((q) => {
@@ -417,13 +517,13 @@ export default function ExamWorkbenchModule({
                   setShowSkeletonCompare(false);
                   setSavedMissingNotice(false);
                 }}
-                className={`font-mono-archival cursor-pointer rounded-lg border px-3 py-1.5 text-xs font-bold transition ${
+                className={`font-mono-archival cursor-pointer rounded-lg border px-2.5 py-1.5 text-xs font-bold transition ${
                   isSelected
                     ? 'border-[var(--accent)] bg-[var(--accent)] text-[var(--accent-on)]'
                     : 'border-[var(--border)] bg-[var(--bg-subtle)] text-[var(--text-primary)] hover:bg-[var(--bg-hover)]'
                 }`}
               >
-                Câu {q.number}
+                {q.code || `Câu ${q.number}`}
               </button>
             );
           })}
@@ -438,14 +538,27 @@ export default function ExamWorkbenchModule({
             <div>
               <div className="flex flex-wrap items-center gap-2">
                 <span className="font-mono-archival rounded bg-[var(--accent)] px-2.5 py-0.5 text-xs font-bold text-[var(--accent-on)]">
-                  Câu {activeExam.number}
+                  {activeExam.code || `Câu ${activeExam.number}`}
                 </span>
+                {activeExam.pillarTag && (
+                  <span className="brass-pill font-mono-archival rounded px-2.5 py-0.5 text-xs font-bold">
+                    ⚡ {activeExam.pillarTag}
+                  </span>
+                )}
                 <span className={`${levelPillClass(activeExam.level)} rounded px-2.5 py-0.5 text-xs font-bold`}>
                   {LEVEL_LABELS[activeExam.level]}
                 </span>
                 <span className={`${examCategory.badgeClass} rounded px-2.5 py-0.5 text-xs font-bold`}>
                   {examCategory.label}
                 </span>
+                {getItemScopeBadges(activeExam).map((b) => (
+                  <span
+                    key={b.id}
+                    className="accent-pill font-mono-archival rounded px-2 py-0.5 text-[10px] font-bold"
+                  >
+                    {b.id === 'TRUONG_0601' ? 'Trường 06/01' : 'Cụm 27/02'}
+                  </span>
+                ))}
                 <span className="font-mono-archival rounded border border-[var(--border)] bg-[var(--bg-subtle)] px-2 py-0.5 text-xs font-semibold">
                   {activeExam.maxScore}
                 </span>
@@ -501,6 +614,71 @@ export default function ExamWorkbenchModule({
               )}
             </div>
           </div>
+
+          {/* Quick-Memorize Card: Số đếm trụ ý + Trụ ý từ khóa in đậm + 1 dòng Nhớ nhanh */}
+          {(activeExam.pillarTag || activeExam.quickMemory) && (
+            <div className="archival-card archival-brass-top overflow-hidden">
+              <button
+                type="button"
+                onClick={() => setQuickStudyOpen((v) => !v)}
+                className="flex w-full cursor-pointer items-center justify-between gap-2 bg-[var(--brass-soft)]/55 px-4 py-3 text-left transition hover:bg-[var(--brass-soft)]"
+              >
+                <div className="flex flex-wrap items-center gap-2">
+                  <Sparkles className="h-4 w-4 shrink-0 text-[var(--brass-text)]" />
+                  <span className="font-serif-editorial text-sm font-bold text-[var(--text-primary)]">
+                    Tờ phao Trụ ý &amp; Nhớ nhanh
+                  </span>
+                  {activeExam.pillarTag && (
+                    <span className="brass-pill font-mono-archival rounded px-2 py-0.5 text-[10px] font-bold">
+                      {activeExam.pillarTag}
+                    </span>
+                  )}
+                </div>
+                <span className="inline-flex shrink-0 items-center gap-1 text-xs font-semibold text-[var(--brass-text)]">
+                  {quickStudyOpen ? (
+                    <>
+                      Che khi viết <ChevronUp className="h-4 w-4" />
+                    </>
+                  ) : (
+                    <>
+                      Mở học nhanh <ChevronDown className="h-4 w-4" />
+                    </>
+                  )}
+                </span>
+              </button>
+
+              {quickStudyOpen && (
+                <div className="space-y-3 p-4 text-xs leading-relaxed">
+                  {activeExam.baremSections.map((sec, sIdx) => (
+                    <div key={sIdx} className="space-y-1.5">
+                      <div className="flex items-center justify-between gap-2 font-bold text-[var(--accent-text)]">
+                        <span>{sec.title}</span>
+                        <span className="font-mono-archival text-[10px] text-[var(--text-muted)]">
+                          {sec.score}
+                        </span>
+                      </div>
+                      <ul className="space-y-1.5 pl-1">
+                        {sec.items.map((it, iIdx) => (
+                          <li
+                            key={iIdx}
+                            className="rounded-md border border-[var(--border)] bg-[var(--bg-subtle)]/45 p-2.5 text-[var(--text-primary)]"
+                          >
+                            {renderHighlightedBaremText(it.text)}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+
+                  {activeExam.quickMemory && (
+                    <div className="rounded-lg border border-[var(--match-border)] bg-[var(--match-bg)]/55 p-3 font-mono-archival text-[11px] font-bold leading-relaxed text-[var(--text-primary)]">
+                      {activeExam.quickMemory}
+                    </div>
+                  )}
+                </div>
+              )}
+            </div>
+          )}
 
           {/* Collapsible Interactive M–T–K Outliner + Toggleable Skeleton Compare */}
           <div className="archival-card overflow-hidden">
@@ -626,12 +804,17 @@ export default function ExamWorkbenchModule({
                             {sec.bulletPreviews.map((bp, i) => (
                               <li key={i}>
                                 • <span className="font-mono-archival font-semibold text-[var(--brass-text)]">[{bp.points}]</span>{' '}
-                                {bp.text}
+                                {renderHighlightedBaremText(bp.text)}
                               </li>
                             ))}
                           </ul>
                         </div>
                       ))}
+                      {activeExam.quickMemory && (
+                        <div className="mt-2 rounded border border-[var(--match-border)] bg-[var(--match-bg)]/55 p-2.5 font-mono-archival text-[11px] font-bold text-[var(--text-primary)]">
+                          {activeExam.quickMemory}
+                        </div>
+                      )}
                     </div>
                   )}
                 </div>
@@ -939,9 +1122,16 @@ export default function ExamWorkbenchModule({
           {showBarem && (
             <div className="archival-card archival-brass-top p-5 sm:p-6">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border)] pb-3">
-                <h4 className="font-serif-editorial text-lg font-bold text-[var(--accent-text)]">
-                  Đáp án chuẩn Barem — Câu {activeExam.number}
-                </h4>
+                <div className="flex flex-wrap items-center gap-2">
+                  <h4 className="font-serif-editorial text-lg font-bold text-[var(--accent-text)]">
+                    Đáp án chuẩn Barem — {activeExam.code || `Câu ${activeExam.number}`}
+                  </h4>
+                  {activeExam.pillarTag && (
+                    <span className="brass-pill font-mono-archival rounded px-2 py-0.5 text-xs font-bold">
+                      {activeExam.pillarTag}
+                    </span>
+                  )}
+                </div>
                 <span className="text-xs text-[var(--text-muted)]">
                   Tích từng ý đạt được để tính điểm
                 </span>
@@ -994,6 +1184,12 @@ export default function ExamWorkbenchModule({
                     </div>
                   </div>
                 ))}
+
+                {activeExam.quickMemory && (
+                  <div className="rounded-lg border border-[var(--match-border)] bg-[var(--match-bg)]/55 p-3.5 font-mono-archival text-xs font-bold leading-relaxed text-[var(--text-primary)]">
+                    {activeExam.quickMemory}
+                  </div>
+                )}
               </div>
             </div>
           )}
