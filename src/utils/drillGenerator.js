@@ -2,6 +2,7 @@
 // Generates Cloze Date/Entity drills and Timeline Ordering rounds purely from verified src/data/*
 
 import { matchKeywordInText, normalizeForMatch, stripVietnameseDiacritics } from './baremEngine.js';
+import { matchesExamScope } from './scopeFilter.js';
 
 export const ERROR_NOTEBOOK_KEY = 'history_lab_error_notebook_v1';
 
@@ -119,10 +120,10 @@ export function generateClozeDrills({
   const rng = createSeededRng(seed);
 
   const scopedTimeline = timeline.filter(
-    (t) => (gradeFilter === 'ALL' || t.grade === gradeFilter) && t.year && t.title,
+    (t) => matchesExamScope(t, gradeFilter) && t.year && t.title,
   );
   const scopedGlossary = glossary.filter(
-    (g) => (gradeFilter === 'ALL' || g.grade === gradeFilter) && g.term && (g.plainMeaning || g.definition),
+    (g) => matchesExamScope(g, gradeFilter) && g.term && (g.plainMeaning || g.definition),
   );
 
   // Pre-compute numeric anchor for smart same-era distractor picking
@@ -312,7 +313,7 @@ export function generateTimelineOrderingRound({
 
   // Filter to events with unambiguous numeric start/end years
   const validPool = timeline
-    .filter((t) => gradeFilter === 'ALL' || t.grade === gradeFilter)
+    .filter((t) => matchesExamScope(t, gradeFilter))
     .map((t) => ({
       item: t,
       span: parseTimelineYearSpan(t.year),

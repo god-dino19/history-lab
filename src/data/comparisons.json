@@ -2,118 +2,501 @@
   {
     "id": "comp-1",
     "number": 1,
+    "grade": "11",
+    "examScopes": [
+      "TRUONG_0601",
+      "CUM_2702",
+      "11"
+    ],
     "title": "Cặp 1: Cách mạng tư sản Anh (1642–1688) và Cách mạng tư sản Pháp (1789–1799)",
-    "headerA": "Cách mạng tư sản Anh (1642–1688)",
-    "headerB": "Cách mạng tư sản Pháp (1789–1799)",
-    "similarities": "Đều có nguyên nhân sâu xa từ việc chế độ phong kiến chuyên chế kìm hãm kinh tế tư bản chủ nghĩa; đều nhằm mục tiêu lật đổ phong kiến, mở đường cho chủ nghĩa tư bản phát triển; quần chúng nhân dân là động lực thúc đẩy cách mạng.",
+    "headerA": "CMTS Anh (1642–1688)",
+    "headerB": "CMTS Pháp (1789–1799)",
+    "similarities": "Đều do kinh tế TBCN bị quân chủ chuyên chế kìm hãm; cùng thực hiện nhiệm vụ dân tộc – dân chủ lật đổ chế độ cũ mở đường cho CNTB; quần chúng nhân dân là động lực trọng yếu.",
     "rows": [
       {
-        "criterion": "Lực lượng lãnh đạo",
-        "sideA": "Liên minh giai cấp tư sản và quý tộc mới.",
-        "sideB": "Giai cấp tư sản (qua các phái lập hiến, Gi-rông-đanh, Gia-cô-banh)."
+        "criterion": "Giai cấp lãnh đạo",
+        "sideA": "Liên minh giai cấp tư sản và tầng lớp quý tộc mới.",
+        "sideB": "Độc lập giai cấp tư sản lãnh đạo."
       },
       {
         "criterion": "Ngọn cờ tư tưởng",
-        "sideA": "Mượn ngọn cờ tôn giáo cải cách (Thanh giáo).",
-        "sideB": "Trào lưu Triết học Ánh sáng tấn công trực diện phong kiến và Giáo hội."
+        "sideA": "Tôn giáo cải cách (Thanh giáo) chống Anh giáo.",
+        "sideB": "Trào lưu Triết học Ánh sáng (Mông-te-xki-ơ, Vôn-te, Rút-xô)."
       },
       {
         "criterion": "Vấn đề ruộng đất",
-        "sideA": "Chưa giải quyết triệt để ruộng đất cho nông dân.",
-        "sideB": "Giải quyết triệt để vấn đề ruộng đất cho nông dân (phái Gia-cô-banh)."
+        "sideA": "Chưa giải quyết quyền lợi ruộng đất cho nông dân.",
+        "sideB": "Giải phóng nông dân, giải quyết triệt để vấn đề ruộng đất."
       },
       {
-        "criterion": "Kết quả & Thể chế",
-        "sideA": "Thiết lập chế độ quân chủ lập hiến, thỏa hiệp với quý tộc cũ.",
-        "sideB": "Đập tan tận gốc phong kiến, xác lập nền cộng hòa dân chủ tư sản."
+        "criterion": "Thể chế & Mức độ",
+        "sideA": "Quân chủ lập hiến (thỏa hiệp, không triệt để).",
+        "sideB": "Chế độ Cộng hòa, xóa sạch tàn dư phong kiến (triệt để nhất)."
       }
     ],
     "threeCauses": [
-      "Điều kiện kinh tế – xã hội: Anh có tầng lớp quý tộc mới tư sản hóa nên dễ thỏa hiệp",
-      "Hệ tư tưởng: Pháp sở hữu Triết học Ánh sáng triệt để hơn Thanh giáo thế kỷ XVII",
-      "Mức độ tham gia của quần chúng: Nhân dân Pháp đấu tranh liên tục và quyết liệt đến cùng"
+      "Tính chất lãnh đạo: Anh có quý tộc mới dễ thỏa hiệp; Pháp do tư sản độc lập cầm cờ",
+      "Hệ tư tưởng: Triết học Ánh sáng TK XVIII trực diện, cách mạng hơn Thanh giáo TK XVII",
+      "Vai trò quần chúng: Quần chúng Pháp (Đẳng cấp thứ ba) đẩy cách mạng đi tới đỉnh cao triệt để"
     ],
+    "quickTakeaway": "Khác biệt do Anh có liên minh tư sản – quý tộc mới dùng cờ tôn giáo nên thỏa hiệp giữ ngôi vua; còn Pháp có tư sản độc lập, Triết học Ánh sáng và sức ép quần chúng mạnh mẽ nên xóa tận gốc phong kiến."
+  },
+  {
+    "id": "comp-12",
+    "number": 2,
     "grade": "11",
-    "quickTakeaway": "Anh thỏa hiệp lập quân chủ lập hiến; Pháp nhờ quần chúng xóa sạch phong kiến và chia ruộng đất."
+    "examScopes": [
+      "TRUONG_0601",
+      "CUM_2702",
+      "11"
+    ],
+    "title": "Cặp 2: Chiến tranh giành độc lập Bắc Mỹ (1775–1783) và Cách mạng tư sản Pháp (1789–1799)",
+    "headerA": "13 thuộc địa Bắc Mỹ (1775–1783)",
+    "headerB": "CMTS Pháp (1789–1799)",
+    "similarities": "Đều bùng nổ cuối thế kỷ XVIII nhằm xóa bỏ rào cản kìm hãm kinh tế TBCN; đều ban hành các bản Tuyên ngôn dân chủ tiến bộ và xác lập thể chế cộng hòa Tam quyền phân lập.",
+    "rows": [
+      {
+        "criterion": "Kẻ thù trực tiếp",
+        "sideA": "Ách thống trị ngoại bang của thực dân Anh.",
+        "sideB": "Chế độ quân chủ chuyên chế Lu-i XVI và ba đẳng cấp trong nước."
+      },
+      {
+        "criterion": "Giai cấp lãnh đạo",
+        "sideA": "Liên minh giai cấp tư sản và tầng lớp chủ nô.",
+        "sideB": "Giai cấp tư sản Pháp độc lập lãnh đạo."
+      },
+      {
+        "criterion": "Hình thức & Nhiệm vụ trội",
+        "sideA": "Chiến tranh giải phóng dân tộc giành độc lập.",
+        "sideB": "Nội chiến cách mạng xóa phong kiến kết hợp chống ngoại xâm."
+      },
+      {
+        "criterion": "Kết quả & Hạn chế",
+        "sideA": "Lập Hợp chúng quốc Hoa Kỳ nhưng còn duy trì chế độ nô lệ.",
+        "sideB": "Lập nền Cộng hòa, chia ruộng đất cho nông dân (triệt để nhất)."
+      }
+    ],
+    "threeCauses": [
+      "Xuất phát điểm: Bắc Mỹ là 13 thuộc địa chống chính quốc Anh; Pháp là quốc gia phong kiến lâu đời",
+      "Lực lượng lãnh đạo: Bắc Mỹ gắn với chủ nô đồn điền miền Nam nên giữ nô lệ",
+      "Áp lực xã hội: Nông dân Pháp chiếm đa số Đẳng cấp thứ ba buộc cách mạng giải quyết ruộng đất"
+    ],
+    "quickTakeaway": "Khác biệt vì Bắc Mỹ xuất phát từ thuộc địa chống thực dân Anh dưới sự liên minh tư sản – chủ nô; còn Pháp nổ ra ngay trong lòng chế độ quân chủ chuyên chế lâu đời với sức ép ruộng đất quyết liệt của nông dân."
+  },
+  {
+    "id": "comp-13",
+    "number": 3,
+    "grade": "11",
+    "examScopes": [
+      "TRUONG_0601",
+      "CUM_2702",
+      "11"
+    ],
+    "title": "Cặp 3: Tuyên ngôn Độc lập Mỹ (1776) và Tuyên ngôn Nhân quyền & Dân quyền Pháp (1789)",
+    "headerA": "Tuyên ngôn Độc lập Mỹ (1776)",
+    "headerB": "Tuyên ngôn Pháp (1789)",
+    "similarities": "Đều là văn kiện dân chủ tư sản tiến bộ đề cao quyền tự do, bình đẳng của con người; cổ vũ đấu tranh chống áp bức toàn cầu và đều được Chủ tịch Hồ Chí Minh trích dẫn ngày 2/9/1945.",
+    "rows": [
+      {
+        "criterion": "Hoàn cảnh ra đời",
+        "sideA": "Chiến tranh giải phóng 13 thuộc địa Bắc Mỹ khỏi thực dân Anh.",
+        "sideB": "Cách mạng tư sản Pháp lật đổ quân chủ chuyên chế và đẳng cấp."
+      },
+      {
+        "criterion": "Trọng tâm nội dung",
+        "sideA": "Quyền tự do dân chủ, tố cáo vua Anh, tuyên bố ly khai độc lập.",
+        "sideB": "Quyền tự do bình đẳng, chủ quyền nhân dân và quyền tư hữu tài sản."
+      },
+      {
+        "criterion": "Giá trị lịch sử riêng",
+        "sideA": "Khai sinh Hợp chúng quốc Hoa Kỳ, nêu yêu cầu giải phóng dân tộc.",
+        "sideB": "Xóa quyền lực vua và chế độ đẳng cấp lần đầu tiên ở Pháp – châu Âu."
+      },
+      {
+        "criterion": "Hồ Chí Minh kế thừa (1945)",
+        "sideA": "Suy rộng quyền bình đẳng cá nhân thành quyền độc lập của mọi dân tộc.",
+        "sideB": "Dùng chuẩn mực nhân quyền của Pháp để vạch trần tội ác thực dân Pháp."
+      }
+    ],
+    "threeCauses": [
+      "Nhiệm vụ trực tiếp: Mỹ cần cơ sở pháp lý tách khỏi chính quốc Anh; Pháp cần xóa đặc quyền vua – tăng lữ – quý tộc",
+      "Nền tảng tư tưởng: Pháp kết tinh trực tiếp lý luận chủ quyền nhân dân của Triết học Ánh sáng",
+      "Tầm vóc 1945: Hồ Chí Minh vượt qua giới hạn tư sản để gắn quyền con người với quyền tự quyết dân tộc"
+    ],
+    "quickTakeaway": "Khác biệt do Tuyên ngôn Mỹ (1776) phục vụ mục tiêu ly khai chống thực dân lập quốc gia mới, còn Tuyên ngôn Pháp (1789) nhằm xóa bỏ chế độ quân chủ và đẳng cấp phong kiến ngay trong nước."
+  },
+  {
+    "id": "comp-7",
+    "number": 4,
+    "grade": "MIX",
+    "examScopes": [
+      "CUM_2702",
+      "11",
+      "12"
+    ],
+    "title": "Cặp 4: Cải cách mở cửa ở Trung Quốc (từ 12/1978) và Đổi mới ở Việt Nam (từ 12/1986)",
+    "headerA": "Cải cách mở cửa Trung Quốc (từ 1978)",
+    "headerB": "Công cuộc Đổi mới Việt Nam (từ 1986)",
+    "similarities": "Đều lấy phát triển kinh tế làm trung tâm, xóa cơ chế bao cấp sang kinh tế thị trường và mở cửa thu hút đầu tư; đều kiên định con đường XHCN, sự lãnh đạo của Đảng Cộng sản, đa phương hóa đối ngoại và đầu tư giáo dục – KHCN.",
+    "rows": [
+      {
+        "criterion": "Mốc mở đầu",
+        "sideA": "Tháng 12/1978 tại Hội nghị Trung ương 3 khóa XI.",
+        "sideB": "Tháng 12/1986 tại Đại hội đại biểu toàn quốc lần thứ VI."
+      },
+      {
+        "criterion": "Định danh mô hình",
+        "sideA": "Kinh tế thị trường XHCN, xây dựng CNXH đặc sắc Trung Quốc.",
+        "sideB": "Kinh tế thị trường định hướng xã hội chủ nghĩa."
+      },
+      {
+        "criterion": "Bước đi triển khai",
+        "sideA": "Thử nghiệm các đặc khu kinh tế ven biển rồi mở rộng sâu.",
+        "sideB": "Đổi mới toàn diện, đồng bộ giữa bối cảnh bị bao vây cấm vận."
+      },
+      {
+        "criterion": "Thành tựu nổi bật",
+        "sideA": "Nền kinh tế lớn thứ 2 thế giới (từ 2010), phóng tàu Thần Châu 5.",
+        "sideB": "Thoát khủng hoảng thành nước đang phát triển thu nhập trung bình."
+      }
+    ],
+    "threeCauses": [
+      "Hoàn cảnh lịch sử: Việt Nam phải khắc phục hậu quả chiến tranh kéo dài và cấm vận đến giữa thập niên 1990",
+      "Quy mô quốc gia: Trung Quốc có thị trường nội địa tỷ dân và vốn Hoa kiều dồi dào từ cuối thập niên 1970",
+      "Đặc thù dân tộc: Mỗi Đảng vận dụng sáng tạo chủ nghĩa Mác – Lê-nin vào điều kiện riêng của nước mình"
+    ],
+    "quickTakeaway": "Cùng chung bản chất giữ Đảng lãnh đạo kết hợp kinh tế thị trường, nhưng khác nhau về thời điểm và quy mô do Việt Nam vừa bước ra khỏi chiến tranh bảo vệ biên giới và chịu bao vây cấm vận lâu hơn."
+  },
+  {
+    "id": "comp-11",
+    "number": 5,
+    "grade": "11",
+    "examScopes": [
+      "TRUONG_0601",
+      "CUM_2702",
+      "11"
+    ],
+    "title": "Cặp 5: Cải cách giữ nước ở Vương quốc Xiêm (Rama IV – V) và Triều Nguyễn (Việt Nam) thế kỷ XIX",
+    "headerA": "Vương quốc Xiêm (Rama IV – Rama V)",
+    "headerB": "Triều đình nhà Nguyễn (Việt Nam)",
+    "similarities": "Đều là các vương triều phong kiến quân chủ tập quyền ở Đông Nam Á lục địa đứng trước nguy cơ xâm lược trực tiếp của thực dân phương Tây vào giữa thế kỷ XIX.",
+    "rows": [
+      {
+        "criterion": "Vị thế nội bộ & Tiền đề",
+        "sideA": "Vương triều Chakri ổn định, xã hội cởi mở, kinh tế hàng hóa khá mạnh.",
+        "sideB": "Triều Nguyễn bất ổn (~405 cuộc nổi dậy 1802–1862), kinh tế khép kín."
+      },
+      {
+        "criterion": "Chủ thể cải cách",
+        "sideA": "Chính nhà vua (Rama IV, Rama V) nắm quyền tối cao trực tiếp thực thi.",
+        "sideB": "Một số ít quan lại, nho sĩ không nắm quyền đề xuất và bị vua Tự Đức bác."
+      },
+      {
+        "criterion": "Thái độ & Đối ngoại",
+        "sideA": "Mở cửa hiện đại hóa, tận dụng \"vùng đệm\" Anh – Pháp, cắt đất phụ thuộc.",
+        "sideB": "\"Đóng cửa\" bảo thủ, thiếu quyết tâm kháng chiến, phái chủ hòa thắng thế."
+      },
+      {
+        "criterion": "Kết cục lịch sử",
+        "sideA": "Nước duy nhất ở Đông Nam Á giữ được độc lập, phát triển hướng TBCN.",
+        "sideB": "Thất bại (Hiệp ước Pa-tơ-nốt 1884), trở thành thuộc địa của Pháp."
+      }
+    ],
+    "threeCauses": [
+      "Chủ thể quyền lực: Ở Xiêm cải cách đi từ nhà vua tối cao; ở Việt Nam triều đình khước từ canh tân",
+      "Nền tảng nội lực: Xiêm ổn định và có thị trường hàng hóa mở hơn xã hội Việt Nam đầu Nguyễn",
+      "Địa chính trị: Xiêm nằm kẹp giữa Anh – Pháp tạo thế \"nước đệm\", còn Việt Nam bị Pháp quyết độc chiếm"
+    ],
+    "quickTakeaway": "Xiêm thành công vì chính nhà vua nắm quyền chủ động mở cửa cải cách đồng bộ và tận dụng khôn khéo vị trí \"vùng đệm\" Anh – Pháp; còn triều Nguyễn khủng hoảng nội bộ, bảo thủ đóng cửa và nặng tư tưởng chủ hòa."
+  },
+  {
+    "id": "comp-14",
+    "number": 6,
+    "grade": "11",
+    "examScopes": [
+      "CUM_2702",
+      "11"
+    ],
+    "title": "Cặp 6: Quá trình thực dân phương Tây xâm lược Đông Nam Á hải đảo và Đông Nam Á lục địa",
+    "headerA": "Đông Nam Á hải đảo",
+    "headerB": "Đông Nam Á lục địa",
+    "similarities": "Đều diễn ra khi chế độ phong kiến bản địa suy thoái; thực dân đều dùng buôn bán – truyền giáo mở đường rồi áp đặt chính sách \"chia để trị\", vơ vét tài nguyên và ngu dân.",
+    "rows": [
+      {
+        "criterion": "Thời điểm mở đầu",
+        "sideA": "Rất sớm từ đầu thế kỷ XVI (1511 Bồ Đào Nha chiếm Ma-lắc-ca).",
+        "sideB": "Muộn hơn, bắt đầu đẩy mạnh từ thế kỷ XIX."
+      },
+      {
+        "criterion": "Thực dân thôn tính",
+        "sideA": "Bồ Đào Nha, Tây Ban Nha, Hà Lan, Anh và Mỹ (chiếm Phi-líp-pin 1898).",
+        "sideB": "Chủ yếu là Anh (chiếm Mi-an-ma) và Pháp (chiếm 3 nước Đông Dương)."
+      },
+      {
+        "criterion": "Sức hút mục tiêu",
+        "sideA": "Nguồn hương liệu quý, thương cảng sầm uất trên tuyến biển Đông – Tây.",
+        "sideB": "Vùng nguyên liệu rộng (lúa gạo, gỗ tếch, đá quý), thị trường và bàn đạp Á Đông."
+      },
+      {
+        "criterion": "Kết cục đầu TK XX",
+        "sideA": "Toàn bộ các quần đảo đều rơi vào ách thống trị thực dân.",
+        "sideB": "Hầu hết mất độc lập, ngoại trừ Vương quốc Xiêm giữ được chủ quyền."
+      }
+    ],
+    "threeCauses": [
+      "Vị trí địa lý: Hải đảo nằm ngay mặt tiền tuyến hàng hải quốc tế nối Ấn Độ Dương – Thái Bình Dương",
+      "Nhu cầu từng giai đoạn TBCN: TK XVI cần hương liệu thương mại biển; TK XIX công nghiệp cần nguyên liệu và thị trường lục địa",
+      "Thiết chế quốc gia: Các quốc gia phong kiến tập quyền lục địa có lãnh thổ liền khối kháng cự dai dẳng hơn"
+    ],
+    "quickTakeaway": "Hải đảo bị xâm lược sớm hơn gần ba thế kỷ vì giàu hương liệu và nằm ngay trên tuyến đường biển huyết mạch Đông – Tây; còn lục địa bị thôn tính vào thế kỷ XIX khi chủ nghĩa đế quốc khát nguyên liệu, thị trường rộng lớn."
   },
   {
     "id": "comp-2",
-    "number": 2,
-    "title": "Cặp 2: Kháng chiến chống Mông – Nguyên (1258–1288) và Khởi nghĩa Lam Sơn (1418–1427)",
-    "headerA": "Kháng chiến chống Mông – Nguyên (1258–1288)",
+    "number": 7,
+    "grade": "11",
+    "examScopes": [
+      "TRUONG_0601",
+      "11"
+    ],
+    "title": "Cặp 7: Kháng chiến chống Mông – Nguyên (1258–1288) và Khởi nghĩa Lam Sơn (1418–1427)",
+    "headerA": "Chống Mông – Nguyên (1258–1288)",
     "headerB": "Khởi nghĩa Lam Sơn (1418–1427)",
-    "similarities": "Đều là những cuộc đấu tranh chính nghĩa vì nền độc lập dân tộc trước kẻ thù phương Bắc hùng mạnh hơn gấp nhiều lần; đều huy động sức mạnh đại đoàn kết toàn dân và sử dụng nghệ thuật quân sự độc đáo để giành thắng lợi.",
+    "similarities": "Đều là cuộc đấu tranh chính nghĩa chống đế chế phương Bắc hùng mạnh gấp bội; đều phát huy sức mạnh đại đoàn kết toàn dân và nghệ thuật chiến tranh nhân dân lấy ít địch nhiều.",
     "rows": [
       {
-        "criterion": "Hoàn cảnh lịch sử",
-        "sideA": "Nước ta đang có chính quyền độc lập tự chủ, triều đình vững mạnh.",
-        "sideB": "Nước ta đã mất độc lập, chịu 20 năm đô hộ tàn bạo của nhà Minh."
+        "criterion": "Hoàn cảnh & Tính chất",
+        "sideA": "Đất nước đang độc lập tự chủ → Chiến tranh bảo vệ Tổ quốc.",
+        "sideB": "Đất nước chịu 20 năm Minh thuộc → Khởi nghĩa & Chiến tranh giải phóng."
       },
       {
         "criterion": "Lực lượng lãnh đạo",
-        "sideA": "Triều đình nhà Trần (các vua Trần, Trần Thủ Độ, Trần Hưng Đạo).",
-        "sideB": "Các hào kiệt địa phương (Lê Lợi, Nguyễn Trãi) phát triển thành toàn quốc."
+        "sideA": "Vương triều Trần nắm sẵn bộ máy nhà nước và quân đội chính quy.",
+        "sideB": "Hào trưởng Lê Lợi – Nguyễn Trãi tụ nghĩa từ địa phương phát triển ra cả nước."
       },
       {
-        "criterion": "Nghệ thuật & Trận đánh",
-        "sideA": "\"Vườn không nhà trống\", tránh thế mạnh đánh thế yếu; Bạch Đằng (1288).",
-        "sideB": "\"Vây thành diệt viện\", \"tâm công\"; Tốt Động – Chúc Động, Chi Lăng – Xương Giang."
+        "criterion": "Nghệ thuật đặc trưng",
+        "sideA": "Rút khỏi Thăng Long, kế \"thanh dã\", cắt lương Vân Đồn, thắng Bạch Đằng.",
+        "sideB": "Du kích tiêu hao, chuyển vào Nghệ An, \"vây thành diệt viện\" và \"tâm công\"."
       },
       {
         "criterion": "Cách kết thúc chiến tranh",
-        "sideA": "Dùng sức mạnh quân sự quyết định đập tan hoàn toàn mưu đồ xâm lược.",
-        "sideB": "Chủ động giảng hòa (Hội thề Đông Quan), cấp lương cho địch rút để giữ hòa hiếu."
+        "sideA": "Đòn quyết chiến quân sự đập tan hoàn toàn quân xâm lược trên chiến trường.",
+        "sideB": "Hội thề Đông Quan chủ động nghị hòa, mở đường cho Vương Thông rút quân."
       }
     ],
     "threeCauses": [
-      "Vị thế chính quyền: Nhà Trần có sẵn quân đội chính quy và hậu phương quốc gia, còn Lam Sơn khởi đầu từ hai bàn tay trắng",
-      "Đặc điểm kẻ thù: Quân Mông – Nguyên cơ động kỵ binh mạnh, còn quân Minh cố thủ trong thành trì",
-      "Tư tưởng nhân đạo chiến lược: Thời Lê Lợi – Nguyễn Trãi đặt nặng giải pháp hòa bình lâu dài sau chiến tranh"
+      "Xuất phát điểm: Nhà Trần có chính quyền quốc gia thống nhất, còn Lam Sơn khởi đầu từ căn cứ miền núi nhỏ hẹp",
+      "Sở trường đối phương: Quân Mông – Nguyên mạnh kỵ binh cơ động cần lương gấp; quân Minh chiếm đóng cố thủ thành lũy",
+      "Sách lược ngoại giao: Lê Lợi – Nguyễn Trãi dùng \"mưu phạt tâm công\" để dập tắt họa báo thù của nhà Minh"
     ],
+    "quickTakeaway": "Khác biệt xuất phát từ vị thế có sẵn nhà nước độc lập (thời Trần đánh kỵ binh viễn chinh bằng \"thanh dã\") so với thế mất nước tay trắng (Lam Sơn phải đánh lâu dài 10 năm bằng \"vây thành diệt viện\" và nghị hòa)."
+  },
+  {
+    "id": "comp-15",
+    "number": 8,
     "grade": "11",
-    "quickTakeaway": "Trần sẵn chính quyền tự chủ đánh kỵ binh; Lam Sơn khởi từ tay trắng vây thành diệt viện."
+    "examScopes": [
+      "TRUONG_0601",
+      "11"
+    ],
+    "title": "Cặp 8: Kháng chiến chống Pháp thời nhà Nguyễn (1858–1884) và Kháng chiến thời Lý – Trần (TK XI–XIII)",
+    "headerA": "Triều Nguyễn chống Pháp (1858–1884)",
+    "headerB": "Thời Lý – Trần chống Tống, Nguyên (TK XI–XIII)",
+    "similarities": "Đều là các cuộc chiến tranh bảo vệ Tổ quốc diễn ra khi Việt Nam có nhà nước độc lập tự chủ, phải đối đầu với kẻ thù ngoại xâm có tiềm lực quân sự vượt trội.",
+    "rows": [
+      {
+        "criterion": "Về kẻ thù xâm lược",
+        "sideA": "Thực dân Pháp phương Tây hơn hẳn một phương thức sản xuất (TBCN > PK).",
+        "sideB": "Quân Tống, Mông – Nguyên mạnh nhưng cùng phương thức sản xuất phong kiến."
+      },
+      {
+        "criterion": "Về tiềm lực đất nước",
+        "sideA": "Khủng hoảng, không canh tân củng cố sức dân, không cố kết được nhân tâm.",
+        "sideB": "Triều đại cường thịnh, khoan thư sức dân, đoàn kết triều đình – nhân dân."
+      },
+      {
+        "criterion": "Về đường lối kháng chiến",
+        "sideA": "Thiếu quyết tâm, cầu hòa cắt đất (1862–1884), xa rời và ngăn cản nhân dân.",
+        "sideB": "Chủ động sáng tạo (Tiên phát chế nhân, Thanh dã), dựa hẳn vào sức dân."
+      },
+      {
+        "criterion": "Kết quả lịch sử",
+        "sideA": "Thất bại hoàn toàn (Hiệp ước Pa-tơ-nốt 1884), Việt Nam mất độc lập.",
+        "sideB": "Thắng lợi vẻ vang, giữ vững độc lập và chủ quyền Đại Việt."
+      }
+    ],
+    "threeCauses": [
+      "Khoảng cách thời đại: Pháp sở hữu nền đại công nghiệp và vũ khí tư bản hiện đại vượt xa phong kiến nông nghiệp",
+      "Nội lực chế độ: Lý – Trần đang buổi thịnh trị hợp lòng dân, còn nhà Nguyễn suy thoái cuối mùa phong kiến",
+      "Bản lĩnh lãnh đạo: Triều Nguyễn bỏ rơi vũ khí mạnh nhất của dân tộc là khối đại đoàn kết chiến tranh nhân dân"
+    ],
+    "quickTakeaway": "Sự chênh lệch phương thức sản xuất (TBCN >< phong kiến) là bất lợi khách quan lớn, nhưng nguyên nhân quyết định khiến nhà Nguyễn thất bại trái ngược Lý – Trần là không cố kết lòng dân và trượt dài theo đường lối cầu hòa."
+  },
+  {
+    "id": "comp-16",
+    "number": 9,
+    "grade": "11",
+    "examScopes": [
+      "TRUONG_0601",
+      "11"
+    ],
+    "title": "Cặp 9: Khởi nghĩa Lam Sơn (1418–1427) và Phong trào nông dân Tây Sơn (cuối thế kỷ XVIII)",
+    "headerA": "Khởi nghĩa Lam Sơn (1418–1427)",
+    "headerB": "Phong trào Tây Sơn (cuối TK XVIII)",
+    "similarities": "Đều đi từ khởi nghĩa địa phương phát triển thành phong trào dân tộc rộng lớn giải quyết yêu cầu sống còn của Đại Việt; đều quy tụ bộ chỉ huy kiệt xuất, giành thắng lợi lập triều đại mới và để lại bài học đại đoàn kết.",
+    "rows": [
+      {
+        "criterion": "Bối cảnh & Nhiệm vụ",
+        "sideA": "Nước mất dưới 20 năm đô hộ Minh → giải phóng dân tộc giành độc lập.",
+        "sideB": "Đất nước chia cắt, PK khủng hoảng → lật Nguyễn–Trịnh–Lê và chống Xiêm, Thanh."
+      },
+      {
+        "criterion": "Thành phần lãnh đạo",
+        "sideA": "Hào trưởng địa chủ (Lê Lợi), quý tộc – trí thức (Nguyễn Trãi, Trần Nguyên Hãn).",
+        "sideB": "Ba anh em xuất thân nông dân (\"áo vải\"): Nguyễn Nhạc, Nguyễn Huệ, Nguyễn Lữ."
+      },
+      {
+        "criterion": "Nghệ thuật tác chiến",
+        "sideA": "Đánh lâu dài 10 năm; du kích → vây thành diệt viện → mưu phạt tâm công.",
+        "sideB": "Tiến công chủ động, cơ động, hành quân thần tốc – táo bạo – bất ngờ."
+      },
+      {
+        "criterion": "Kết quả thể chế",
+        "sideA": "Lập nhà Lê sơ thống nhất mở thời kỳ phát triển độc lập lâu dài.",
+        "sideB": "Lập vương triều Tây Sơn tiến bộ, đặt cơ sở cho thống nhất quốc gia."
+      }
+    ],
+    "threeCauses": [
+      "Mâu thuẫn thời đại: TK XV mâu thuẫn dân tộc với nhà Minh là duy nhất; TK XVIII đan xen cả mâu thuẫn giai cấp hai Đàng và ngoại xâm",
+      "Xuất thân thủ lĩnh: Tây Sơn bùng phát trực tiếp từ phong trào nông dân chống áp bức phong kiến nội địa",
+      "Tương quan chiến trường: Quân Minh đã chiếm đóng dày đặc thành trì nên phải vây thành lâu dài; quân Xiêm, Thanh mới kéo vào nên đánh thần tốc phủ đầu"
+    ],
+    "quickTakeaway": "Lam Sơn nổ ra khi đất nước đã bị nhà Minh đô hộ nên chuyên tâm đánh giải phóng lâu dài bằng \"vây thành diệt viện – tâm công\"; còn Tây Sơn khởi nguồn từ nông dân chống cát cứ rồi vươn lên đánh tan Xiêm, Thanh bằng lối đánh thần tốc."
   },
   {
     "id": "comp-3",
-    "number": 3,
-    "title": "Cặp 3: Cải cách của Lê Thánh Tông (Thế kỷ XV) và Cải cách của Minh Mạng (Nửa đầu Thế kỷ XIX)",
-    "headerA": "Cải cách Lê Thánh Tông (Thế kỷ XV)",
-    "headerB": "Cải cách Minh Mạng (Nửa đầu Thế kỷ XIX)",
-    "similarities": "Đều là các cuộc cải cách hành chính quy mô lớn do hai vị vua anh minh trực tiếp lãnh đạo nhằm tăng cường quyền lực trung ương tập quyền, hạn chế sự cát cứ và nâng cao hiệu lực quản lý nhà nước phong kiến.",
+    "number": 10,
+    "grade": "11",
+    "examScopes": [
+      "11"
+    ],
+    "title": "Cặp 10: Cải cách hành chính của vua Lê Thánh Tông (TK XV) và vua Minh Mạng (nửa đầu TK XIX)",
+    "headerA": "Vua Lê Thánh Tông (Thế kỷ XV)",
+    "headerB": "Vua Minh Mạng (Nửa đầu TK XIX)",
+    "similarities": "Đều diễn ra sau biến động khi bộ máy chưa thống nhất; đều nhằm nâng cao hiệu lực hành chính, tập trung quyền lực tối cao về Vua, tổ chức gọn nhẹ rõ chức trách, tăng cơ quan giám sát và trọng dụng quan lại khoa cử.",
     "rows": [
       {
-        "criterion": "Bối cảnh xuất phát",
-        "sideA": "Đất nước thái bình thịnh trị nhưng bộ máy đầu thời Lê sơ còn cồng kềnh.",
-        "sideB": "Lãnh thổ vừa thống nhất nhưng hành chính bị phân quyền (Bắc Thành, Gia Định Thành)."
+        "criterion": "Chính quyền trung ương",
+        "sideA": "Bỏ Tể tướng/Đại hành khiển, vua trực tiếp nắm Lục bộ (Lục khoa, Ngự sử đài).",
+        "sideB": "Ngoài Lục bộ lập thêm Nội các (1829), Đô sát viện (1832), Cơ mật viện (1834)."
       },
       {
-        "criterion": "Cơ quan trung ương",
-        "sideA": "Bãi bỏ Tể tướng, vua trực tiếp nắm 6 Bộ, lập 6 Khoa giám sát và 6 Tự.",
-        "sideB": "Thành lập Nội các (1829) và Cơ mật viện (1834) giúp việc trực tiếp cho vua."
+        "criterion": "Hành chính địa phương",
+        "sideA": "Chia 13 đạo thừa tuyên, mỗi đạo do Tam ty (Đô – Thừa – Hiến) phụ trách.",
+        "sideB": "Xóa Bắc Thành/Gia Định Thành, chia 30 tỉnh + phủ Thừa Thiên (Tổng đốc, Tuần phủ, 2 ty)."
       },
       {
-        "criterion": "Đơn vị hành chính địa phương",
-        "sideA": "Chia 12 đạo (1466) → 13 Đạo thừa tuyên (1471, với 3 ty Đô – Thừa – Hiến).",
-        "sideB": "Xóa bỏ tổng trấn, chia cả nước thành 30 tỉnh và phủ Thừa Thiên (1831–1832)."
+        "criterion": "Luật pháp & Quân đội",
+        "sideA": "Luật Hồng Đức (722 điều) tính dân tộc cao; quân đội \"ngụ binh ư nông\", Ngũ phủ quân.",
+        "sideB": "Hoàng Việt luật lệ bảo vệ tôn ti phong kiến; quân thường trực chính quy 4 binh chủng."
       },
       {
-        "criterion": "Pháp luật & Công vụ",
-        "sideA": "Ban hành Quốc triều hình luật (Luật Hồng Đức) và dựng bia Tiến sĩ.",
-        "sideB": "Áp dụng quy chế Hồi tỵ nghiêm ngặt chống bè phái, tham nhũng."
+        "criterion": "Chính sách đối ngoại",
+        "sideA": "Duy trì bang giao hòa hiếu, tự chủ với nhà Minh và các nước láng giềng.",
+        "sideB": "Thần phục nhà Thanh, ép Cao Miên – Lào thần phục và khước từ phương Tây."
       }
     ],
     "threeCauses": [
-      "Bối cảnh lịch sử: Thế kỷ XV là đỉnh cao phát triển chế độ phong kiến, còn thế kỷ XIX chế độ phong kiến đã bước vào giai đoạn suy yếu trước áp lực phương Tây",
-      "Quy mô lãnh thổ: Thời Minh Mạng lãnh thổ đã mở rộng thống nhất từ Bắc vào Nam",
-      "Mục tiêu trực tiếp: Lê Thánh Tông hoàn thiện cơ chế giám sát Nho giáo, Minh Mạng giải quyết triệt để bài toán phân quyền địa phương"
+      "Quy mô lãnh thổ: Thời Minh Mạng lãnh thổ đã kéo dài thống nhất từ Nam Quan đến Cà Mau đòi hỏi cấp Tỉnh trực thuộc",
+      "Giai đoạn chế độ: Thế kỷ XV phong kiến Đại Việt đang cực thịnh; nửa đầu TK XIX phong kiến đã suy yếu bảo thủ",
+      "Bối cảnh quốc tế: Thời Minh Mạng chủ nghĩa tư bản phương Tây đã áp sát Đông Nam Á khiến triều đình co cụm phòng vệ"
     ],
+    "quickTakeaway": "Minh Mạng kế thừa mô hình tập quyền của Lê Thánh Tông nhưng chuyên môn hóa cao hơn (30 tỉnh, Nội các – Cơ mật viện) để quản lý lãnh thổ rộng từ Bắc vào Nam, song lại bảo thủ khước từ phương Tây do hạn chế cuối thời phong kiến."
+  },
+  {
+    "id": "comp-17",
+    "number": 11,
     "grade": "11",
-    "quickTakeaway": "Lê Thánh Tông lập 13 Đạo – 6 Bộ hoàn thiện giám sát; Minh Mạng chia 30 tỉnh – Hồi tỵ chống phân quyền."
+    "examScopes": [
+      "11"
+    ],
+    "title": "Cặp 11: Cải cách của Hồ Quý Ly (cuối TK XIV – đầu XV) và Cải cách của Lê Thánh Tông (TK XV)",
+    "headerA": "Cải cách Hồ Quý Ly (1396–1406)",
+    "headerB": "Cải cách Lê Thánh Tông (từ 1466)",
+    "similarities": "Đều là các cuộc cải cách toàn diện từ chính trị, quân sự, kinh tế đến văn hóa – giáo dục nhằm xây dựng nhà nước quân chủ tập quyền theo đường lối pháp trị và thể hiện tinh thần tự cường dân tộc.",
+    "rows": [
+      {
+        "criterion": "Hoàn cảnh tiến hành",
+        "sideA": "Khủng hoảng cuối Trần gay gắt cộng thêm nguy cơ nhà Minh xâm lược cận kề.",
+        "sideB": "Đất nước độc lập, hòa bình ổn định sau thắng lợi của Khởi nghĩa Lam Sơn."
+      },
+      {
+        "criterion": "Chính sách kinh tế",
+        "sideA": "Tiền giấy Thông bảo hội sao, hạn điền, hạn nô (gia nô chuyển thành quan nô).",
+        "sideB": "Lộc điền và Quân điền (1477) chia ruộng đất công làng xã đến cả dân nghèo."
+      },
+      {
+        "criterion": "Tư tưởng & Văn hóa",
+        "sideA": "Đề cao Nho giáo có chọn lọc, hạn chế Phật – Đạo, khuyến khích chữ Nôm.",
+        "sideB": "Đưa Nho giáo lên độc tôn chính thống, mở rộng khoa cử và khắc bia Tiến sĩ."
+      },
+      {
+        "criterion": "Kết quả lịch sử",
+        "sideA": "Chưa triệt để, mất đoàn kết nhân dân nên thất bại khi quân Minh xâm lược (1407).",
+        "sideB": "Thành công rực rỡ, đưa Đại Việt đạt đỉnh cao thịnh trị thời phong kiến."
+      }
+    ],
+    "threeCauses": [
+      "Môi trường lịch sử: Hồ Quý Ly cải cách giữa thế \"thù trong giặc ngoài\", còn Lê Thánh Tông có thời bình ổn định",
+      "Tính chính danh & Lòng dân: Hồ Quý Ly phế vua Trần và chính sách hạn nô/tiền giấy chưa đem lợi thiết thực cho dân nghèo",
+      "Độ chín muồi thể chế: Lê Thánh Tông kế thừa được bài học thử nghiệm thể chế và khoa cử từ chính thời Hồ"
+    ],
+    "quickTakeaway": "Hồ Quý Ly thất bại vì tiến hành gấp gáp giữa họa ngoại xâm với các chính sách chưa hợp lòng dân (tiền giấy, gia nô → quan nô); còn Lê Thánh Tông thành công nhờ nền độc lập thời bình và chính sách Quân điền ổn định đời sống nông dân."
+  },
+  {
+    "id": "comp-18",
+    "number": 12,
+    "grade": "11",
+    "examScopes": [
+      "11"
+    ],
+    "title": "Cặp 12: Công ước Luật Biển LHQ (UNCLOS 1982) và Luật Biển Việt Nam (2012)",
+    "headerA": "Công ước UNCLOS 1982",
+    "headerB": "Luật Biển Việt Nam 2012",
+    "similarities": "Đều là cơ sở pháp lý chuẩn mực phân định rõ chủ quyền, quyền chủ quyền, quyền tài phán trên biển và đề cao nguyên tắc giải quyết tranh chấp biển đảo bằng biện pháp hòa bình.",
+    "rows": [
+      {
+        "criterion": "Cấp độ văn kiện",
+        "sideA": "Điều ước pháp lý quốc tế đa phương của Liên hợp quốc (320 Điều, 9 Phụ lục).",
+        "sideB": "Văn bản pháp lý quốc gia tối cao về biển do Quốc hội Việt Nam ban hành."
+      },
+      {
+        "criterion": "Thời điểm & Hiệu lực",
+        "sideA": "Ký ngày 10/12/1982, có hiệu lực quốc tế từ ngày 16/11/1994.",
+        "sideB": "Thông qua năm 2012, có hiệu lực thi hành từ ngày 01/01/2013."
+      },
+      {
+        "criterion": "Phạm vi điều chỉnh",
+        "sideA": "Chế độ pháp lý chung cho toàn bộ các vùng biển và đại dương thế giới.",
+        "sideB": "Các vùng biển, đảo Việt Nam, khẳng định rõ chủ quyền Hoàng Sa và Trường Sa."
+      },
+      {
+        "criterion": "Vai trò thực tiễn",
+        "sideA": "Dung hòa lợi ích các nhóm nước, tạo thước đo chung giải quyết bất đồng.",
+        "sideB": "Nội địa hóa UNCLOS 1982, trao cơ sở pháp lý cho Hải quân, Cảnh sát biển, Kiểm ngư."
+      }
+    ],
+    "threeCauses": [
+      "Chủ thể ban hành: Một bên là cộng đồng quốc tế LHQ, một bên là cơ quan lập pháp tối cao của Nhà nước Việt Nam",
+      "Quan hệ kế thừa: Luật Biển Việt Nam 2012 được xây dựng nhằm nội địa hóa tương thích các chuẩn mực UNCLOS 1982",
+      "Yêu cầu thực thi chủ quyền: Việt Nam cần luật quốc gia cụ thể để quản lý hành chính, kinh tế biển và lực lượng chấp pháp"
+    ],
+    "quickTakeaway": "UNCLOS 1982 là \"Hiến pháp quốc tế về đại dương\" thiết lập khung pháp lý toàn cầu, còn Luật Biển Việt Nam 2012 là bước nội địa hóa thống nhất để luật hóa chủ quyền Hoàng Sa – Trường Sa và điều hành lực lượng bảo vệ biển Việt Nam."
   },
   {
     "id": "comp-4",
-    "number": 4,
-    "title": "Cặp 4: Trật tự hai cực I-an-ta (1945–1991) và Trật tự thế giới đa cực (Từ 1991 đến nay)",
+    "number": 13,
+    "title": "Cặp 13: Trật tự hai cực I-an-ta (1945–1991) và Trật tự thế giới đa cực (Từ 1991 đến nay)",
     "headerA": "Trật tự hai cực I-an-ta (1945–1991)",
     "headerB": "Trật tự thế giới đa cực (Từ 1991 đến nay)",
     "similarities": "Đều hình thành sau những biến động địa – chính trị mang tính bước ngoặt toàn cầu (kết thúc Thế chiến II và kết thúc Chiến tranh lạnh); đều chịu sự chi phối lớn từ tương quan sức mạnh giữa các cường quốc hàng đầu.",
@@ -145,12 +528,15 @@
       "Tác động của CMCN 3.0–4.0 và toàn cầu hóa: Buộc các quốc gia chuyển từ đối đầu quân sự sang liên kết kinh tế"
     ],
     "grade": "12",
-    "quickTakeaway": "I-an-ta hai siêu cường đối đầu quân sự; Đa cực nhiều trung tâm vừa hợp tác vừa cạnh tranh."
+    "quickTakeaway": "I-an-ta hai siêu cường đối đầu quân sự; Đa cực nhiều trung tâm vừa hợp tác vừa cạnh tranh.",
+    "examScopes": [
+      "12"
+    ]
   },
   {
     "id": "comp-5",
-    "number": 5,
-    "title": "Cặp 5: Cách mạng tháng Tám (1945) và Kháng chiến chống thực dân Pháp (1945–1954)",
+    "number": 14,
+    "title": "Cặp 14: Cách mạng tháng Tám (1945) và Kháng chiến chống thực dân Pháp (1945–1954)",
     "headerA": "Cách mạng tháng Tám (1945)",
     "headerB": "Kháng chiến chống thực dân Pháp (1945–1954)",
     "similarities": "Đều do Đảng Cộng sản lãnh đạo nhằm giải phóng dân tộc và bảo vệ nền độc lập; đều phát huy sức mạnh khối đại đoàn kết toàn dân và nhận được sự ủng hộ từ tiến trình cách mạng thế giới.",
@@ -182,12 +568,15 @@
       "Tác động của Chiến tranh lạnh: Từ 1950 cuộc kháng chiến chống Pháp chịu sự đan xen trực tiếp của cục diện hai cực"
     ],
     "grade": "12",
-    "quickTakeaway": "CMT8 chớp thời cơ tổng khởi nghĩa 15 ngày; Chống Pháp 9 năm chiến tranh nhân dân bảo vệ chính quyền."
+    "quickTakeaway": "CMT8 chớp thời cơ tổng khởi nghĩa 15 ngày; Chống Pháp 9 năm chiến tranh nhân dân bảo vệ chính quyền.",
+    "examScopes": [
+      "12"
+    ]
   },
   {
     "id": "comp-6",
-    "number": 6,
-    "title": "Cặp 6: Chiến dịch Điện Biên Phủ (1954) và Chiến dịch Hồ Chí Minh (1975)",
+    "number": 15,
+    "title": "Cặp 15: Chiến dịch Điện Biên Phủ (1954) và Chiến dịch Hồ Chí Minh (1975)",
     "headerA": "Chiến dịch Điện Biên Phủ (1954)",
     "headerB": "Chiến dịch Hồ Chí Minh (1975)",
     "similarities": "Đều là những trận quyết chiến chiến lược đỉnh cao của nghệ thuật quân sự Việt Nam nhằm đập tan cơ quan đầu não quân sự của đối phương, tạo điều kiện kết thúc thắng lợi hoàn toàn cuộc chiến tranh giải phóng dân tộc.",
@@ -219,49 +608,15 @@
       "Địa bàn tác chiến: Điện Biên Phủ là rừng núi Tây Bắc, còn Chiến dịch Hồ Chí Minh đánh thẳng vào đô thị đầu não Sài Gòn"
     ],
     "grade": "12",
-    "quickTakeaway": "Điện Biên Phủ \"đánh chắc, tiến chắc\" diệt thực dân cũ; Hồ Chí Minh \"thần tốc\" diệt thực dân mới."
-  },
-  {
-    "id": "comp-7",
-    "number": 7,
-    "title": "Cặp 7: Công cuộc Đổi mới ở Việt Nam (Từ 1986) và Cải cách Mở cửa ở Trung Quốc (Từ 1978)",
-    "headerA": "Công cuộc Đổi mới ở Việt Nam (Từ 1986)",
-    "headerB": "Cải cách Mở cửa ở Trung Quốc (Từ 1978)",
-    "similarities": "Đều khởi xướng khi đất nước lâm vào khủng hoảng do mô hình tập trung bao cấp; đều kiên định con đường xã hội chủ nghĩa và sự lãnh đạo của Đảng Cộng sản; đều lấy phát triển kinh tế làm trọng tâm, chuyển sang kinh tế thị trường và mở cửa hội nhập quốc tế.",
-    "rows": [
-      {
-        "criterion": "Thời điểm & Hội nghị mở đầu",
-        "sideA": "Tháng 12/1986 tại Đại hội đại biểu toàn quốc lần thứ VI.",
-        "sideB": "Tháng 12/1978 tại Hội nghị Trung ương 3 khóa XI."
-      },
-      {
-        "criterion": "Mô hình kinh tế",
-        "sideA": "Nền kinh tế thị trường định hướng xã hội chủ nghĩa.",
-        "sideB": "Kinh tế thị trường xã hội chủ nghĩa mang đặc sắc Trung Quốc."
-      },
-      {
-        "criterion": "Trình tự đổi mới",
-        "sideA": "Đổi mới toàn diện đồng bộ, lấy kinh tế làm trọng tâm, từng bước đổi mới chính trị.",
-        "sideB": "Tập trung tối đa vào \"Bốn hiện đại hóa\" kinh tế – kỹ thuật, lập đặc khu kinh tế."
-      },
-      {
-        "criterion": "Quy mô & Thành tựu",
-        "sideA": "Thoát khủng hoảng, trở thành nước thu nhập trung bình năng động, 16 Đối tác CLTD.",
-        "sideB": "Trở thành nền kinh tế lớn thứ hai thế giới, dẫn đầu nhiều hạ tầng công nghệ cao."
-      }
-    ],
-    "threeCauses": [
-      "Bối cảnh trong nước: Việt Nam vừa trải qua 30 năm chiến tranh và bị bao vây cấm vận nặng nề hơn",
-      "Quy mô nguồn lực: Trung Quốc có thị trường nội địa khổng lồ và nguồn lực Hoa kiều đầu tư sớm",
-      "Lộ trình hội nhập: Trung Quốc đi trước 8 năm trong việc bình thường hóa quan hệ với Mỹ và phương Tây"
-    ],
-    "grade": "MIX",
-    "quickTakeaway": "Trung Quốc đi trước từ 1978 lập đặc khu; Việt Nam Đổi mới đồng bộ từ 1986 giữa cấm vận."
+    "quickTakeaway": "Điện Biên Phủ \"đánh chắc, tiến chắc\" diệt thực dân cũ; Hồ Chí Minh \"thần tốc\" diệt thực dân mới.",
+    "examScopes": [
+      "12"
+    ]
   },
   {
     "id": "comp-8",
-    "number": 8,
-    "title": "Cặp 8: Văn minh Văn Lang – Âu Lạc và Văn minh Chăm-pa, Phù Nam",
+    "number": 16,
+    "title": "Cặp 16: Văn minh Văn Lang – Âu Lạc và Văn minh Chăm-pa, Phù Nam",
     "headerA": "Văn minh Văn Lang – Âu Lạc",
     "headerB": "Văn minh Chăm-pa & Phù Nam",
     "similarities": "Đều là các nền văn minh cổ hình thành trên lãnh thổ Việt Nam ngày nay; đều lấy nông nghiệp trồng lúa nước làm nền tảng ban đầu và thích ứng sâu sắc với điều kiện tự nhiên sông nước.",
@@ -293,12 +648,15 @@
       "Cơ cấu tộc người: Sự khác biệt trong truyền thống sinh hoạt của cư dân Việt cổ so với cư dân ngữ hệ Nam Đảo và Nam Á phía Nam"
     ],
     "grade": "10",
-    "quickTakeaway": "Văn Lang – Âu Lạc tự chủ châu thổ sông Hồng; Chăm-pa, Phù Nam hướng biển và tiếp biến văn hóa Ấn Độ."
+    "quickTakeaway": "Văn Lang – Âu Lạc tự chủ châu thổ sông Hồng; Chăm-pa, Phù Nam hướng biển và tiếp biến văn hóa Ấn Độ.",
+    "examScopes": [
+      "10"
+    ]
   },
   {
     "id": "comp-9",
-    "number": 9,
-    "title": "Cặp 9: Hiệp định Giơ-ne-vơ (21/7/1954) và Hiệp định Pa-ri (27/1/1973)",
+    "number": 17,
+    "title": "Cặp 17: Hiệp định Giơ-ne-vơ (21/7/1954) và Hiệp định Pa-ri (27/1/1973)",
     "headerA": "Hiệp định Giơ-ne-vơ (21/7/1954)",
     "headerB": "Hiệp định Pa-ri (27/1/1973)",
     "similarities": "Đều là thắng lợi ngoại giao lớn được ký kết sau những trận quyết chiến chiến lược trên chiến trường (Điện Biên Phủ 1954 và \"Điện Biên Phủ trên không\" 1972); đều buộc đối phương công nhận độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của Việt Nam.",
@@ -330,12 +688,15 @@
       "Mức độ cô lập của đối phương: Chiến thắng \"Điện Biên Phủ trên không\" (12/1972) cùng phong trào phản chiến toàn cầu buộc Mỹ phải xuống thang rút quân"
     ],
     "grade": "12",
-    "quickTakeaway": "Giơ-ne-vơ (1954) quân ta tập kết ra Bắc (tạm chia cắt); Pa-ri (1973) Mỹ rút hết nhưng quân ta ở lại miền Nam."
+    "quickTakeaway": "Giơ-ne-vơ (1954) quân ta tập kết ra Bắc (tạm chia cắt); Pa-ri (1973) Mỹ rút hết nhưng quân ta ở lại miền Nam.",
+    "examScopes": [
+      "12"
+    ]
   },
   {
     "id": "comp-10",
-    "number": 10,
-    "title": "Cặp 10: Chiến lược \"Chiến tranh cục bộ\" (1965–1968) và \"Việt Nam hóa chiến tranh\" (1969–1973)",
+    "number": 18,
+    "title": "Cặp 18: Chiến lược \"Chiến tranh cục bộ\" (1965–1968) và \"Việt Nam hóa chiến tranh\" (1969–1973)",
     "headerA": "Chiến tranh cục bộ (1965–1968)",
     "headerB": "Việt Nam hóa chiến tranh (1969–1973)",
     "similarities": "Đều là loại hình chiến tranh xâm lược thực dân mới của đế quốc Mỹ nhằm biến miền Nam thành thuộc địa kiểu mới, căn cứ quân sự và chia cắt lâu dài Việt Nam; đều bị quân dân hai miền đánh bại hoàn toàn.",
@@ -367,43 +728,9 @@
       "Cục diện Chiến tranh lạnh thập niên 1970: Mỹ lợi dụng bất đồng Xô – Trung để tìm giải pháp cô lập hậu phương quốc tế của Việt Nam"
     ],
     "grade": "12",
-    "quickTakeaway": "Cục bộ đưa quân Mỹ đánh trực tiếp (1965–1968); Việt Nam hóa rút quân Mỹ, dùng quân Sài Gòn và mở rộng ra toàn Đông Dương (1969–1973)."
-  },
-  {
-    "id": "comp-11",
-    "number": 11,
-    "title": "Cặp 11: Cải cách mở cửa ở Xiêm (Rama IV – Rama V) và Chính sách bảo thủ của triều Nguyễn thế kỷ XIX",
-    "headerA": "Vương quốc Xiêm (Rama IV – Rama V)",
-    "headerB": "Triều đình nhà Nguyễn (Việt Nam)",
-    "similarities": "Đều là các quốc gia phong kiến Đông Nam Á đứng trước làn sóng xâm lược trực tiếp của thực dân phương Tây vào giữa thế kỷ XIX; đều đối mặt nguy cơ khủng hoảng thể chế phong kiến cũ.",
-    "rows": [
-      {
-        "criterion": "Thái độ với phương Tây",
-        "sideA": "Chủ động mở cửa, thuê chuyên gia phương Tây, cải cách hành chính – kinh tế – giáo dục và xóa bỏ nô lệ.",
-        "sideB": "Khước từ các đề nghị canh tân (Nguyễn Trường Tộ...), bảo thủ \"bế quan tỏa cảng\", cấm đạo gay gắt."
-      },
-      {
-        "criterion": "Sách lược đối ngoại",
-        "sideA": "Lợi dụng mâu thuẫn Anh – Pháp, thi hành ngoại giao \"nước đệm\", chấp nhận cắt đất vùng ven giữ lõi quốc gia.",
-        "sideB": "Nặng phòng thủ bị động, cầu hòa từng bước từ Hiệp ước Nhâm Tuất (1862) đến Pa-tơ-nốt (1884)."
-      },
-      {
-        "criterion": "Mối quan hệ với nhân dân",
-        "sideA": "Giảm gánh nặng nông nô, mở rộng quyền tự do kinh doanh, tạo đồng thuận xã hội phục vụ canh tân.",
-        "sideB": "Đời sống nhân dân kiệt quệ, nhiều khởi nghĩa nông dân nổ ra, triều đình tách rời phong trào kháng Pháp của nhân dân."
-      },
-      {
-        "criterion": "Kết cục lịch sử",
-        "sideA": "Quốc gia Đông Nam Á duy nhất giữ được nền độc lập tương đối.",
-        "sideB": "Trở thành thuộc địa nửa phong kiến của thực dân Pháp (1884)."
-      }
-    ],
-    "threeCauses": [
-      "Tầm nhìn của tầng lớp cầm quyền: Vua Rama IV–V hiểu rõ sức mạnh công nghiệp phương Tây, trong khi triều Nguyễn bảo thủ bám chặt Nho giáo cũ",
-      "Vị trí địa – chính trị: Xiêm nằm đúng điểm cân bằng kẹp giữa Anh và Pháp nên khai thác được thế \"nước đệm\", còn Việt Nam là mục tiêu độc chiếm của Pháp",
-      "Bối cảnh nội bộ: Triều Nguyễn vừa thống nhất đất nước chưa lâu nhưng nội bộ mâu thuẫn xã hội gay gắt, không dám trao quyền canh tân"
-    ],
-    "grade": "11",
-    "quickTakeaway": "Xiêm chủ động cải cách + ngoại giao nước đệm giữ độc lập; triều Nguyễn bảo thủ bế quan tỏa cảng và chủ hòa nên mất nước."
+    "quickTakeaway": "Cục bộ đưa quân Mỹ đánh trực tiếp (1965–1968); Việt Nam hóa rút quân Mỹ, dùng quân Sài Gòn và mở rộng ra toàn Đông Dương (1969–1973).",
+    "examScopes": [
+      "12"
+    ]
   }
 ]

@@ -1,6 +1,8 @@
 // Pure SM-2 Lite / Leitner Decay SRS Engine + 17-Day Sprint Priority Calculator
 // 100% backward-compatible with legacy history_lab_lesson_mastery & history_lab_glossary_status keys.
 
+import { matchesExamScope } from './scopeFilter.js';
+
 export const EXAM_DATE_ISO = '2027-01-06';
 export const SRS_STORAGE_KEY = 'history_lab_srs_v1';
 
@@ -224,8 +226,8 @@ export function computeItemPriority(
   }
 
   // 5. Active scope alignment bonus
-  if (examScope && examScope !== 'ALL' && item.grade === examScope) {
-    contextBonus += 8;
+  if (examScope && examScope !== 'ALL' && matchesExamScope(item, examScope)) {
+    contextBonus += examScope === 'TRUONG_0601' || examScope === 'CUM_2702' ? 14 : 8;
   }
 
   score += isFreshSolid ? Math.round(contextBonus * 0.25) : contextBonus;
@@ -325,8 +327,12 @@ export function buildDailySprintQueue({
   nowMs = Date.now(),
 }) {
   const examById = new Map(exams.map((e) => [e.id, e]));
+  const isStrictExamScope = examScope === 'TRUONG_0601' || examScope === 'CUM_2702';
+  const lessonPool = isStrictExamScope ? lessons.filter((l) => matchesExamScope(l, examScope)) : lessons;
+  const glossaryPool = isStrictExamScope ? glossary.filter((g) => matchesExamScope(g, examScope)) : glossary;
+  const examPool = isStrictExamScope ? exams.filter((e) => matchesExamScope(e, examScope)) : exams;
 
-  const scoredLessons = lessons
+  const scoredLessons = (lessonPool.length > 0 ? lessonPool : lessons)
     .map((l) => {
       const entry = srsStore[`lesson:${l.id}`] || createDefaultSrsEntry('unseen', nowMs);
       const rel = lessonRelations[l.id] || {};
@@ -366,7 +372,7 @@ export function buildDailySprintQueue({
     })
     .sort((a, b) => b.priority - a.priority || a.order - b.order);
 
-  const scoredGlossary = glossary
+  const scoredGlossary = (glossaryPool.length > 0 ? glossaryPool : glossary)
     .map((g, idx) => {
       const entry = srsStore[`glossary:${g.id}`] || createDefaultSrsEntry('unseen', nowMs);
       const priority = computeItemPriority(g, entry, {
@@ -415,12 +421,14 @@ export function buildDailySprintQueue({
   const primaryLessonRel = topLessons[0] ? lessonRelations[topLessons[0].id] : null;
   let pickedExam = null;
   if (primaryLessonRel?.examIds?.length) {
-    pickedExam =
-      primaryLessonRel.examIds.map((eid) => examById.get(eid)).find((e) => e && e.level === level) ||
-      examById.get(primaryLessonRel.examIds[0]);
+    const candidateExams = primaryLessonRel.examIds
+      .map((eid) => examById.get(eid))
+      .filter((e) => e && (!isStrictExamScope || matchesExamScope(e, examScope)));
+    pickedExam = candidateExams.find((e) => e.level === level) || candidateExams[0] || null;
   }
+  const activeExams = examPool.length > 0 ? examPool : exams;
   if (!pickedExam) {
-    pickedExam = exams.find((e) => e.level === level) || exams[0] || null;
+    pickedExam = activeExams.find((e) => e.level === level) || activeExams[0] || null;
   }
 
   const queue = [...topLessons, ...topCards];

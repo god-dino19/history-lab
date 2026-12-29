@@ -15,6 +15,11 @@ import {
   Zap,
 } from 'lucide-react';
 import { EXAM_LEVELS, useHistoryLab } from './hooks/useHistoryLab';
+import microLessons from './data/microLessons.json';
+import timelineData from './data/timeline.json';
+import comparisonsData from './data/comparisons.json';
+import glossaryData from './data/glossary.json';
+import examBank from './data/examBank.json';
 import MicroLessonsModule from './modules/MicroLessonsModule';
 
 // Lazy-load heavy sub-modules to keep initial bundle lean
@@ -459,6 +464,8 @@ export default function App() {
                 <ExamWorkbenchModule
                   key={`exam-${examNav.nonce}`}
                   level={lab.level}
+                  examScope={lab.examScope}
+                  setExamScope={lab.setExamScope}
                   examDrafts={lab.examDrafts}
                   updateExamDraft={lab.updateExamDraft}
                   initialExamId={examNav.id}
@@ -473,6 +480,7 @@ export default function App() {
                   key={`arena-${arenaNav.nonce}`}
                   level={lab.level}
                   examScope={lab.examScope}
+                  setExamScope={lab.setExamScope}
                   initialSubTab={arenaNav.tab}
                   initialTargetId={arenaNav.targetId}
                   glossaryStatus={lab.glossaryStatus}
@@ -529,7 +537,7 @@ export default function App() {
           </div>
           <div className="flex flex-wrap items-center gap-2.5">
             <span className="font-mono-archival hidden md:inline">
-              19 Bài học nhỏ • 55 Mốc niên biểu • 11 Ma trận • 36 Thuật ngữ • 20 Đề chuẩn Barem
+              {microLessons.length} Bài học • {timelineData.length} Mốc niên biểu • {comparisonsData.length} Ma trận • {glossaryData.length} Thuật ngữ • {examBank.length} Câu tự luận
             </span>
             <button
               type="button"

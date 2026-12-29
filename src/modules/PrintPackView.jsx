@@ -4,13 +4,7 @@ import microLessons from '../data/microLessons.json';
 import comparisonsData from '../data/comparisons.json';
 import timelineData from '../data/timeline.json';
 import ClozeText from '../components/ClozeText';
-
-const SCOPE_LABELS = {
-  '11': 'Lớp 11 (Trọng tâm HSG)',
-  '12': 'Lớp 12',
-  '10': 'Lớp 10 & Nâng cao',
-  ALL: 'Toàn bộ 19 bài (Lớp 10–11–12)',
-};
+import { EXAM_SCOPE_TABS, getScopeMeta, matchesExamScope } from '../utils/scopeFilter';
 
 export default function PrintPackView({
   examScope = '11',
@@ -31,28 +25,24 @@ export default function PrintPackView({
 
   const scopedLessons = useMemo(() => {
     return [...microLessons]
-      .filter((l) => (examScope === 'ALL' ? true : l.grade === examScope))
+      .filter((l) => matchesExamScope(l, examScope))
       .sort((a, b) => a.order - b.order);
   }, [examScope]);
 
   const scopedComparisons = useMemo(() => {
-    return comparisonsData.filter((c) => {
-      if (examScope === 'ALL') return true;
-      if (c.grade === examScope) return true;
-      if (c.grade === 'MIX' && (examScope === '11' || examScope === '12')) return true;
-      return false;
-    });
+    return comparisonsData.filter((c) => matchesExamScope(c, examScope));
   }, [examScope]);
 
   const coreMilestones = useMemo(() => {
     return timelineData.filter(
       (t) =>
-        (examScope === 'ALL' || t.grade === examScope) &&
+        matchesExamScope(t, examScope) &&
         (t.level === 'CAP_TRUONG' || t.level === 'CAP_CUM'),
     );
   }, [examScope]);
 
-  const scopeLabel = SCOPE_LABELS[examScope] || SCOPE_LABELS.ALL;
+  const scopeMeta = getScopeMeta(examScope);
+  const scopeLabel = `${scopeMeta.label} — ${scopeMeta.subtitle}`;
 
   return (
     <div className="space-y-6">
@@ -129,10 +119,11 @@ export default function PrintPackView({
               onChange={(e) => setExamScope(e.target.value)}
               className="rounded-lg border border-[var(--border)] bg-[var(--bg-surface)] px-3 py-1.5 text-xs font-semibold text-[var(--text-primary)]"
             >
-              <option value="11">Phạm vi: Lớp 11 (Trọng tâm)</option>
-              <option value="12">Phạm vi: Lớp 12</option>
-              <option value="10">Phạm vi: Lớp 10 &amp; Nâng cao</option>
-              <option value="ALL">Phạm vi: Tất cả 19 bài</option>
+              {EXAM_SCOPE_TABS.map((tab) => (
+                <option key={tab.id} value={tab.id}>
+                  Phạm vi: {tab.label}
+                </option>
+              ))}
             </select>
           )}
         </div>

@@ -2,611 +2,1434 @@
   {
     "id": "lesson-11-1",
     "code": "11.1",
+    "lessonNumber": 1,
+    "chapterNumber": 1,
     "grade": "11",
-    "topicId": "topic-11-world",
-    "topicTitle": "Thế giới Cận – Hiện đại & Khu vực Đông Nam Á",
+    "examScopes": [
+      "TRUONG_0601",
+      "CUM_2702",
+      "11"
+    ],
+    "topicId": "topic-11-cd1",
+    "topicTitle": "Chủ đề 1: Cách mạng tư sản và sự phát triển của chủ nghĩa tư bản",
     "order": 1,
-    "title": "Cách mạng tư sản và sự phát triển của Chủ nghĩa tư bản (Từ cận đại đến hiện đại)",
-    "wordCount": 632,
-    "estimatedMinutes": 10,
-    "step1Overview": "Từ thế kỷ XVI–XVIII, giới chủ xưởng và thương nhân (tư sản) làm ăn phát đạt nhưng bị vua chúa phong kiến trói tay bằng thuế nặng.\nHọ kéo người dân đứng lên lật đổ chế độ cũ để lập nhà nước bảo vệ quyền tự do kinh doanh.\nTừ sau 1945, chủ nghĩa tư bản bước vào giai đoạn hiện đại: nhà nước bắt tay tập đoàn lớn để tự điều chỉnh và dẫn đầu công nghệ cao.",
+    "title": "Bài 1: Một số vấn đề chung về cách mạng tư sản",
+    "wordCount": 480,
+    "estimatedMinutes": 7,
+    "oneLineHook": "Giai cấp tư sản lãnh đạo nhân dân lật đổ phong kiến hoặc thực dân kìm hãm để mở đường cho chủ nghĩa tư bản.",
+    "memoryFormula": "4 Tiền đề (Kinh–Chính–Xã–Tư) → 2 Nhiệm vụ (Dân tộc + Dân chủ) → Lãnh đạo & Động lực → Anh (1642–1688) · Bắc Mỹ (1775–1783) · Pháp (1789–1799).",
+    "step1Overview": "Từ giữa thế kỷ XVI đến đầu thế kỷ XX, kinh tế tư bản phát triển mạnh trong lòng chế độ phong kiến hoặc thuộc địa nhưng bị kìm hãm nặng nề.\nGiai cấp tư sản (hoặc liên minh với quý tộc mới, chủ nô) tập hợp quần chúng nhân dân đứng lên làm cách mạng thực hiện nhiệm vụ dân tộc và dân chủ.\nThắng lợi tiêu biểu ở Anh (1642–1688), Bắc Mỹ (1775–1783) và Pháp (1789–1799) đã xác lập quan hệ sản xuất tư bản và thể chế Tam quyền phân lập.",
     "step2CoreAxis": {
-      "context": "- Kinh tế: Công thương nghiệp tư bản phát triển nhưng bị phong kiến (Anh, Pháp) hoặc thực dân (Bắc Mỹ) kìm hãm.\n- Xã hội & Tư tưởng: Bất công đẳng cấp sâu sắc; Triết học Ánh sáng (Vôn-te, Rút-xô, Mông-tes-ki-ơ) dọn đường dư luận.",
-      "policy": "- Hai nhiệm vụ cốt lõi: Dân tộc (giành độc lập/thống nhất) và Dân chủ (xóa chuyên chế, lập Hiến pháp).\n- Lực lượng lãnh đạo: Tư sản liên minh quý tộc mới (Anh), chủ nô (Bắc Mỹ) hoặc tự cầm cờ (Pháp).",
-      "turningPoint": "- Anh (1642–1688, khởi nguồn Nghị viện 1640): Nội chiến cách mạng và \"Cách mạng vinh quang\" (1688) lập chế độ quân chủ lập hiến (Đạo luật Quyền lợi 1689).\n- Bắc Mỹ (1775–1783): Ra Tuyên ngôn Độc lập (4/7/1776), khai sinh Hợp chúng quốc Hoa Kỳ.\n- Pháp (1789–1799): Chiếm ngục Ba-xti (14/7/1789), phái Gia-cô-banh chia ruộng đất, ra Tuyên ngôn Nhân quyền và Dân quyền.",
-      "outcome": "- Chủ nghĩa tư bản thắng thế ở châu Âu – Bắc Mỹ, lan rộng qua thống nhất Đức, I-ta-li-a và Duy tân Minh Trị (1868).\n- Cuối thế kỷ XIX chuyển sang đế quốc chủ nghĩa đi xâm lược thuộc địa."
+      "context": "- Kinh tế & Chính trị: Công trường thủ công (Anh, Bắc Mỹ), máy móc và ngoại thương (Pháp) phát triển nhưng bị quân chủ chuyên chế (Sác-lơ I, Lu-i XVI) hoặc thực dân Anh kìm hãm.\n- Xã hội: Mâu thuẫn gay gắt giữa lực lượng mới (tư sản, quý tộc mới) và nhân dân với phong kiến/thực dân; tiêu biểu Pháp chia 3 đẳng cấp (Tăng lữ, Quý tộc <2% đặc quyền >< Đẳng cấp thứ ba).\n- Tư tưởng: Thanh giáo (Anh), \"Hội những người con tự do\" của Giép-phéc-xơn (Bắc Mỹ) và Triết học Ánh sáng của Mông-te-xki-ơ, Vôn-te, Rút-xô (Pháp) dọn đường cách mạng.",
+      "policy": "- Mục tiêu: Lật đổ chế độ phong kiến, thực dân cùng tàn tích; thiết lập nền thống trị của giai cấp tư sản, mở đường cho CNTB phát triển.\n- Hai nhiệm vụ: Dân tộc (xóa cát cứ, đuổi thực dân, thống nhất thị trường, lập quốc gia 4 yếu tố) và Dân chủ (xóa chuyên chế, xác lập tự do chính trị – kinh doanh – tư hữu).\n- Lực lượng: Lãnh đạo là tư sản + quý tộc mới (Anh), tư sản + chủ nô (Bắc Mỹ), tư sản (Pháp); Động lực gồm cả lực lượng lãnh đạo và quần chúng nhân dân.",
+      "turningPoint": "- Cách mạng tư sản Anh (1642–1688, khởi nguồn Nghị viện 1640, Đạo luật Quyền lợi 1689): Lật đổ quân chủ chuyên chế, thiết lập chế độ quân chủ lập hiến.\n- Chiến tranh giành độc lập 13 thuộc địa Anh ở Bắc Mỹ (1775–1783): Lật ách thực dân Anh, ra Tuyên ngôn Độc lập (1776), lập Hợp chúng quốc Hoa Kỳ.\n- Cách mạng tư sản Pháp (1789–1799): Lật đổ chế độ phong kiến, giải phóng nông dân và giải quyết vấn đề ruộng đất, thiết lập chế độ Cộng hòa.",
+      "outcome": "- Xác lập quan hệ sản xuất TBCN, thúc đẩy lực lượng sản xuất và tạo lập nhà nước dân chủ theo nguyên tắc Tam quyền phân lập — bước tiến lớn của nhân loại.\n- Bắc Mỹ nêu yêu cầu giải phóng dân tộc, cổ vũ châu Âu và Mỹ Latinh; Pháp (1789) triệt để nhất, làm lung lay phong kiến khắp châu Âu, mở thời đại thắng lợi của CNTB."
     },
     "step3DeepAnalysis": {
       "capCum": {
-        "nature": "- Mức độ triệt để phụ thuộc trực tiếp vào sự tham gia của quần chúng nhân dân.\n- Anh (1642–1688) không triệt để vì tư sản liên minh quý tộc mới thỏa hiệp giữ ngôi vua (\"trị vì nhưng không cai trị\"); Pháp (1789) triệt để nhất vì quần chúng ép xóa sạch phong kiến và chia ruộng đất cho nông dân.",
-        "leadershipArt": "- Tư sản chọn \"ngọn cờ\" hợp thời để gom dân: Thanh giáo ở Anh, Triết học Ánh sáng ở Pháp.\n- Linh hoạt hình thức đấu tranh: nội chiến (Anh, Pháp) hoặc chiến tranh giải phóng (Bắc Mỹ).",
-        "significance": "- Xóa bỏ đêm trường phong kiến, xác lập nhà nước pháp quyền và quyền công dân.\n- Tạo bệ phóng cho cách mạng công nghiệp nhưng kéo theo nạn xâm lược thuộc địa."
+        "nature": "- Mức độ thắng lợi khác nhau do điều kiện lịch sử và tương quan giai cấp ở mỗi nước.\n- Anh thỏa hiệp lập quân chủ lập hiến vì có quý tộc mới; Bắc Mỹ giữ chế độ nô lệ vì vướng chủ nô; Pháp triệt để nhất nhờ quần chúng đẩy cách mạng đi tới cùng.",
+        "leadershipArt": "- Lựa chọn ngọn cờ tư tưởng phù hợp hoàn cảnh: tôn giáo cải cách (Thanh giáo ở Anh), khẩu hiệu \"Tự do và tư hữu\" (Bắc Mỹ), Triết học Ánh sáng thế tục (Pháp).\n- Kết hợp linh hoạt hình thức nội chiến cách mạng (Anh, Pháp) và chiến tranh giải phóng dân tộc (Bắc Mỹ).",
+        "significance": "- Tuyên ngôn Độc lập Mỹ (1776) và Tuyên ngôn Nhân quyền và Dân quyền Pháp (1789) trở thành ngọn cờ tự do, cổ vũ đấu tranh chống phong kiến và thực dân toàn cầu."
       },
       "capTinh": {
-        "deepAnalysis": "- Sau 1945, CNTB chuyển thành CNTB độc quyền nhà nước: tập đoàn đa quốc gia liên kết chặt với bộ máy công quyền.\n- Nhà nước dùng thuế, lãi suất và phúc lợi xã hội để kích cầu, né khủng hoảng chu kỳ.",
-        "contemporaryLink": "- Giai đoạn 2024–2026, các nước tư bản dẫn đầu CMCN 4.0 (AI, chip bán dẫn) nhưng vẫn vướng mâu thuẫn gốc: sản xuất xã hội hóa cao độ >< chiếm hữu tư nhân, làm phân hóa giàu nghèo ngày càng sâu."
+        "deepAnalysis": "- Dù mở ra nền dân chủ tư sản, cách mạng tư sản vẫn mang hạn chế giai cấp: thực chất thay thế chế độ bóc lột phong kiến bằng chế độ bóc lột tư bản chủ nghĩa.",
+        "contemporaryLink": "- Năm 1945, Chủ tịch Hồ Chí Minh đã kế thừa hạt nhân nhân văn của Tuyên ngôn Mỹ (1776) và Pháp (1789), nâng tầm từ quyền cá nhân con người lên quyền độc lập, bình đẳng của mọi dân tộc."
       }
     },
     "step4BaremTraps": {
       "keywords": [
-        "Tiền đề kinh tế – chính trị – xã hội – tư tưởng",
-        "Quý tộc mới & Quân chủ lập hiến (Anh 1642–1688)",
-        "Cách mạng vinh quang (1688)",
-        "Triết học Ánh sáng & Đẳng cấp thứ ba",
+        "Công trường thủ công",
+        "Quân chủ chuyên chế",
+        "Quý tộc mới",
+        "Ba đẳng cấp & Đẳng cấp thứ ba",
+        "Thanh giáo",
+        "Hội những người con tự do (Giép-phéc-xơn)",
+        "Triết học Ánh sáng (Mông-te-xki-ơ, Vôn-te, Rút-xô)",
         "Nhiệm vụ dân tộc và dân chủ",
-        "Cách mạng tư sản triệt để nhất (Pháp 1789)",
-        "CNTB độc quyền nhà nước (tự điều chỉnh)",
-        "Mâu thuẫn xã hội hóa sản xuất >< sở hữu tư nhân"
+        "Động lực cách mạng (Lãnh đạo + Quần chúng)",
+        "Quân chủ lập hiến (Anh 1642–1688)",
+        "Tam quyền phân lập",
+        "Chế độ Cộng hòa (Pháp 1789)"
       ],
       "traps": [
         {
-          "mistake": "Thấy CNTB hiện đại có phúc lợi tốt nên kết luận đã hết bóc lột và hết khủng hoảng.",
-          "correction": "Phúc lợi chỉ là công cụ tự điều chỉnh kỹ thuật để giữ ổn định xã hội và bảo vệ lợi nhuận tối đa.",
-          "whyImportant": "Barem Cấp Tỉnh luôn yêu cầu chỉ rõ mâu thuẫn nội tại bất khả khắc phục của CNTB."
+          "mistake": "Sai: Viết động lực cách mạng tư sản chỉ gồm quần chúng nhân dân (hoặc chỉ có giai cấp tư sản).",
+          "correction": "Đúng: Động lực cách mạng bao gồm cả lực lượng lãnh đạo VÀ quần chúng nhân dân (nông dân, công nhân, thị dân, nô lệ...).",
+          "whyImportant": "Định nghĩa chuẩn SGK Kết nối tri thức chấm đủ hai bộ phận hợp thành động lực cách mạng."
         },
         {
-          "mistake": "Chỉ ca ngợi giai cấp tư sản mà bỏ quên vai trò của quần chúng nhân dân.",
-          "correction": "Tư sản giữ vai trò lãnh đạo, nhưng quần chúng mới là động lực trực tiếp đẩy cách mạng đi tới cùng.",
-          "whyImportant": "Thiếu ý quần chúng sẽ mất trọn vẹn 0,25đ–0,5đ khi chứng minh tính triệt để của Pháp 1789."
+          "mistake": "Sai: Ghi khung thời gian CMTS Anh là 1640–1649 hoặc 1640–1689 không thống nhất.",
+          "correction": "Đúng: Dùng mốc chuẩn CMTS Anh 1642–1688 (khởi nguồn triệu tập Nghị viện 1640, chốt bằng Đạo luật Quyền lợi 1689).",
+          "whyImportant": "Thống nhất mốc niên biểu chuẩn GDPT 2018 để không mất điểm chính xác sự kiện."
+        },
+        {
+          "mistake": "Sai: Trộn lẫn nội dung nhiệm vụ dân tộc với nhiệm vụ dân chủ.",
+          "correction": "Đúng: Dân tộc là xóa cát cứ, đuổi thực dân, thống nhất thị trường (4 yếu tố quốc gia); Dân chủ là xóa chuyên chế, lập quyền tự do chính trị – kinh doanh – tư hữu.",
+          "whyImportant": "Câu hỏi phân tích mục tiêu – nhiệm vụ tách riêng 0,25đ–0,5đ cho từng nhiệm vụ."
         }
       ]
     },
     "examApplication": {
       "question": "Vì sao nói Cách mạng tư sản Pháp cuối thế kỷ XVIII là cuộc cách mạng tư sản triệt để nhất?",
       "sampleParagraph": {
-        "layer1Keyword": "Cách mạng tư sản Pháp (1789–1799) là cuộc cách mạng tư sản triệt để nhất vì đã giải quyết tận gốc nhiệm vụ dân tộc và dân chủ dưới áp lực của quần chúng.",
-        "layer2Evidence": "Cách mạng đã lật đổ hoàn toàn quân chủ chuyên chế, xử tử vua Lu-i XVI và đánh bại liên quân phong kiến ngoại xâm. Đỉnh cao là phái Gia-cô-banh đã xóa sạch nghĩa vụ phong kiến và chia ruộng đất cho nông dân, đồng thời ban hành Tuyên ngôn Nhân quyền và Dân quyền (1789).",
-        "layer3Significance": "Nhờ không thỏa hiệp với thế lực cũ như ở Anh, Cách mạng Pháp mở đường thông thoáng nhất cho chủ nghĩa tư bản phát triển khắp châu Âu."
+        "layer1Keyword": "Cách mạng tư sản Pháp (1789–1799) được đánh giá là triệt để nhất vì đã xóa bỏ tận gốc chế độ phong kiến và giải quyết trọn vẹn nhiệm vụ dân tộc, dân chủ.",
+        "layer2Evidence": "Dưới sức ép của quần chúng nhân dân Đẳng cấp thứ ba và ngọn cờ Triết học Ánh sáng, cách mạng đã lật đổ nền quân chủ chuyên chế Lu-i XVI, thiết lập nền Cộng hòa, giải phóng nông dân, giải quyết vấn đề ruộng đất và xóa bỏ rào cản công thương nghiệp.",
+        "layer3Significance": "Thắng lợi đó làm lung lay chế độ phong kiến khắp châu Âu và mở ra thời đại thắng lợi, củng cố của chủ nghĩa tư bản ở Âu – Mỹ."
       }
     },
-    "oneLineHook": "Tư sản lật đổ phong kiến để tự do làm giàu, sau 1945 tự điều chỉnh bằng công nghệ nhưng vẫn giữ mâu thuẫn cốt lõi.",
-    "memoryFormula": "Tiền đề (Kinh–Chính–Xã–Tư) → Anh (1642–1688) / Mỹ (1775–1783) / Pháp (1789–1799) → Sau 1945: Độc quyền Nhà nước + Mâu thuẫn nội tại.",
     "cheatSheet": {
       "corePoints": [
-        "Mục tiêu chung là {{nhiệm vụ dân tộc}} và {{nhiệm vụ dân chủ}}, mở đường cho kinh tế tư bản.",
-        "Cách mạng {{Anh (1642–1688)}} lập {{quân chủ lập hiến}} vì liên minh tư sản – {{quý tộc mới}} thỏa hiệp.",
-        "Cách mạng {{Pháp (1789)}} triệt để nhất nhờ quần chúng, {{Triết học Ánh sáng}} và {{chia ruộng đất}} cho nông dân.",
-        "Sau 1945, CNTB chuyển sang {{độc quyền nhà nước}}, có khả năng {{tự điều chỉnh}} nhưng giữ nguyên {{mâu thuẫn nội tại}}."
+        "4 tiền đề: Kinh tế ({{phương thức sản xuất TBCN}} bị kìm hãm) – Chính trị (chuyên chế/thuộc địa) – Xã hội ({{3 đẳng cấp}} ở Pháp tiêu biểu nhất) – Tư tưởng ({{Thanh giáo}}, Dân chủ Bắc Mỹ, {{Triết học Ánh sáng}}).",
+        "2 nhiệm vụ cơ bản: {{Nhiệm vụ dân tộc}} (độc lập, thống nhất thị trường 4 yếu tố) và {{Nhiệm vụ dân chủ}} (xóa chuyên chế, tự do chính trị – kinh doanh – tư hữu).",
+        "Lãnh đạo & kết quả: Anh ({{1642–1688}}, tư sản + {{quý tộc mới}}) lập {{quân chủ lập hiến}}; Bắc Mỹ (1775–1783, tư sản + chủ nô) lập Hợp chúng quốc Hoa Kỳ.",
+        "Động lực gồm {{lực lượng lãnh đạo và quần chúng}}; Pháp (1789–1799) triệt để nhất vì xóa sạch tàn dư phong kiến, giải quyết {{ruộng đất cho nông dân}} và lập {{Cộng hòa}}."
       ],
       "examPatterns": [
-        "Vì sao Cách mạng tư sản Pháp 1789 là cuộc cách mạng tư sản triệt để nhất?",
-        "So sánh vai trò quần chúng và kết quả thể chế giữa Cách mạng Anh (1640) và Pháp (1789).",
-        "Phân tích khả năng tự điều chỉnh và mâu thuẫn nội tại của CNTB hiện đại sau 1945."
+        "Phân tích tiền đề kinh tế, chính trị, xã hội, tư tưởng và hai nhiệm vụ dân tộc – dân chủ của cách mạng tư sản.",
+        "So sánh CMTS Anh (1642–1688), Chiến tranh giành độc lập Bắc Mỹ (1775–1783) và CMTS Pháp (1789–1799).",
+        "Phân tích nội dung, giá trị lịch sử của Tuyên ngôn Mỹ (1776), Tuyên ngôn Pháp (1789) và ảnh hưởng tới Hồ Chí Minh."
       ]
     },
     "visualFlow": [
       {
         "step": "01",
-        "phase": "Bối cảnh (Input)",
-        "headline": "Phong kiến kìm hãm kinh tế mới",
-        "detail": "Thuế khóa vô lý và bất công đẳng cấp châm ngòi cho Triết học Ánh sáng."
+        "phase": "Bối cảnh",
+        "headline": "Phong kiến & thực dân kìm hãm TBCN",
+        "detail": "Công trường thủ công phát triển; mâu thuẫn 3 đẳng cấp và Triết học Ánh sáng bùng nổ."
       },
       {
         "step": "02",
-        "phase": "Quyết sách (Process)",
-        "headline": "Thực hiện nhiệm vụ dân tộc, dân chủ",
-        "detail": "Tư sản dùng cờ Thanh giáo hoặc Ánh sáng để tập hợp dân chúng lật vua."
+        "phase": "Nước đi / Nội dung",
+        "headline": "Thực hiện nhiệm vụ dân tộc & dân chủ",
+        "detail": "Tư sản (cùng quý tộc mới/chủ nô) lãnh đạo quần chúng xóa chuyên chế, thống nhất thị trường."
       },
       {
         "step": "03",
-        "phase": "Bước ngoặt (Pivot)",
-        "headline": "Anh – Mỹ – Pháp đồng loạt thắng lợi",
-        "detail": "Tuyên ngôn 1776 ở Mỹ và ngục Ba-xti 14/7/1789 ở Pháp mở kỷ nguyên mới."
+        "phase": "Bước ngoặt",
+        "headline": "Anh – Bắc Mỹ – Pháp thắng lợi",
+        "detail": "Anh (1642–1688) lập hiến; Bắc Mỹ (1775–1783) độc lập; Pháp (1789) lập Cộng hòa, chia ruộng đất."
       },
       {
         "step": "04",
-        "phase": "Kết cục (Output)",
-        "headline": "Tư bản hiện đại dẫn đầu công nghệ",
-        "detail": "Nhà nước bắt tay tập đoàn lớn tự điều chỉnh nhưng vẫn phân hóa giàu nghèo."
+        "phase": "Kết quả / Ý nghĩa",
+        "headline": "Xác lập CNTB & Tam quyền phân lập",
+        "detail": "Thúc đẩy lực lượng sản xuất, mở thời đại thắng lợi và củng cố của CNTB ở Âu – Mỹ."
       }
     ]
   },
   {
     "id": "lesson-11-2",
     "code": "11.2",
+    "lessonNumber": 2,
+    "chapterNumber": 1,
     "grade": "11",
-    "topicId": "topic-11-world",
-    "topicTitle": "Thế giới Cận – Hiện đại & Khu vực Đông Nam Á",
+    "examScopes": [
+      "TRUONG_0601",
+      "CUM_2702",
+      "11"
+    ],
+    "topicId": "topic-11-cd1",
+    "topicTitle": "Chủ đề 1: Cách mạng tư sản và sự phát triển của chủ nghĩa tư bản",
     "order": 2,
-    "title": "Chủ nghĩa xã hội từ năm 1917 đến nay",
-    "wordCount": 596,
-    "estimatedMinutes": 9,
-    "step1Overview": "Chủ nghĩa xã hội trở thành hiện thực từ Cách mạng tháng Mười Nga (1917) và sự ra đời của Liên Xô (1922).\nSau Thế chiến II (1945), hệ thống XHCN mở rộng sang Đông Âu, châu Á và Mỹ Latinh.\nDù Liên Xô tan rã năm 1991 do mô hình bao cấp cứng nhắc, Trung Quốc (1978) và Việt Nam (1986) đã chứng minh CNXH vẫn phát triển mạnh khi linh hoạt mở cửa kinh tế.",
+    "title": "Bài 2: Sự xác lập và phát triển của chủ nghĩa tư bản",
+    "wordCount": 495,
+    "estimatedMinutes": 8,
+    "oneLineHook": "CNTB đi từ tự do cạnh tranh sang độc quyền toàn cầu, sau 1945 tự điều chỉnh nhờ công nghệ nhưng còn mâu thuẫn.",
+    "memoryFormula": "Xác lập Âu–Mỹ (Tự do cạnh tranh) → Cuối XIX–đầu XX (Đế quốc thuộc địa + Hệ thống TG + 5 đặc điểm Độc quyền) → Sau 1945 (CNTB hiện đại: Tiềm năng 4.0 >< Thách thức).",
+    "step1Overview": "Nhờ các cuộc cách mạng tư sản và cách mạng công nghiệp, chủ nghĩa tư bản xác lập ở châu Âu – Bắc Mỹ rồi mở rộng thành hệ thống thế giới vào cuối thế kỷ XIX – đầu XX.\nQuá trình cạnh tranh gay gắt làm xuất hiện các tổ chức độc quyền (Các-ten, Xanh-đi-ca, Tờ-rớt) gắn với chủ nghĩa đế quốc đi xâm lược thuộc địa.\nTừ sau năm 1945, CNTB hiện đại kết hợp sức mạnh độc quyền với nhà nước tư sản, dẫn đầu CMCN 4.0 nhưng không giải quyết triệt để mâu thuẫn xã hội.",
     "step2CoreAxis": {
-      "context": "- Sau 1917, các nước cộng hòa Xô viết non trẻ bị đế quốc bao vây, kinh tế kiệt quệ.\n- Thập niên 1970–1980, mô hình kinh tế kế hoạch hóa bao cấp rơi vào trì trệ nặng nề.",
-      "policy": "- Năm 1922: Lê-nin đề xuất lập Liên bang Xô viết theo 3 nguyên tắc: tự nguyện, bình đẳng, dân tộc tự quyết.\n- Trung Quốc (12/1978, Hội nghị TW 3 khóa XI): \"Bốn hiện đại hóa\", lập đặc khu kinh tế, kinh tế thị trường XHCN đặc sắc Trung Quốc.\n- Việt Nam (12/1986, Đại hội VI): Kiên định Đảng lãnh đạo, Đổi mới toàn diện đồng bộ, kinh tế thị trường định hướng XHCN.",
-      "turningPoint": "- 30/12/1922: Thành lập Liên bang Xô viết.\n- 1945–1959: Đông Âu, Trung Quốc (1949), Việt Nam, Cu-ba (1959) đi theo CNXH.\n- 1989–1991: Đông Âu và Liên Xô sụp đổ.",
-      "outcome": "- Chiến tranh lạnh chấm dứt, Liên Xô tan rã.\n- Trung Quốc vươn lên nền kinh tế thứ 2 thế giới; Việt Nam thoát khủng hoảng, hội nhập sâu rộng."
+      "context": "- Châu Âu & Bắc Mỹ: Sau CMTS Anh, Pháp và Chiến tranh độc lập Bắc Mỹ (xác lập ngoài châu Âu), Cách mạng công nghiệp (từ Anh) khẳng định sự thắng lợi của CNTB.\n- Nửa sau TK XIX: Phong trào đấu tranh thống nhất I-ta-li-a, Đức hoàn tất sự xác lập CNTB tự do cạnh tranh ở Âu – Mỹ.",
+      "policy": "- Xâm lược thuộc địa: Cuối TK XIX – đầu XX chuyển sang đế quốc chủ nghĩa (Anh là \"Đế quốc Mặt trời không bao giờ lặn\"), thôn tính châu Á (trừ Nhật, Xiêm; TQ nửa thuộc địa), chia xong châu Phi đầu TK XX.\n- Mở rộng thành hệ thống thế giới: Mỹ Latinh giành độc lập và lập quốc gia tư sản từ đầu – nửa đầu TK XIX (bị Mỹ can thiệp); Nhật, Xiêm cải cách và TQ có CM Tân Hợi (1911) theo hướng TBCN.",
+      "turningPoint": "- Chuyển sang độc quyền (cuối TK XIX – đầu XX): KHKT và cạnh tranh làm ra đời tổ chức độc quyền — liên minh tư bản lớn thâu tóm sản xuất/tiêu thụ (Các-ten, Xanh-đi-ca ở Đức–Pháp; Tờ-rớt ở Mỹ) với 5 đặc điểm Lênin.\n- CNTB hiện đại (từ sau 1945): Đặc điểm tiêu biểu nhất là kết hợp sức mạnh kinh tế của tổ chức độc quyền với sức mạnh chính trị của nhà nước tư sản, KHKT cao, tự điều chỉnh thích ứng.",
+      "outcome": "- Tiềm năng CNTB hiện đại: Sản xuất cao, dày kinh nghiệm quản lý, tự điều chỉnh, tận dụng toàn cầu hóa, đi đầu CMCN 4.0 (IoT, robot, in 3D, điện toán đám mây, AI).\n- Thách thức: Khủng hoảng tài chính – môi trường toàn cầu, dân chủ tư sản xói mòn chỉ phục vụ thiểu số, bất bình đẳng, kỳ thị chủng tộc, bạo lực xả súng (dẫn chứng Mỹ)."
     },
     "step3DeepAnalysis": {
       "capCum": {
-        "nature": "- Sự sụp đổ năm 1991 là sụp đổ của một mô hình CNXH tập trung bao cấp cứng nhắc, không phải sai lầm của lý tưởng Mác – Lê-nin.\n- Trung Quốc và Việt Nam thành công vì coi kinh tế thị trường là công cụ của nhân loại chứ không phải đặc quyền của tư bản.",
-        "leadershipArt": "- Giữ ổn định chính trị làm nền tảng để cải cách kinh tế từng bước vững chắc.\n- Tránh vết xe đổ của Goóc-ba-chốp: buông lỏng vai trò lãnh đạo của Đảng khi chưa ổn định kinh tế.",
-        "significance": "- Chứng minh CNXH hoàn toàn có khả năng tự đổi mới để thích ứng với toàn cầu hóa và công nghệ cao."
+        "nature": "- Năm đặc điểm CNTB độc quyền của Lênin: (1) Tập trung sản xuất tạo tổ chức độc quyền; (2) Tư bản tài chính & đầu sỏ tài chính; (3) Xuất khẩu tư bản; (4) Liên minh độc quyền quốc tế chia thị trường; (5) Cường quốc chia xong đất đai thế giới.",
+        "leadershipArt": "- Trong giai đoạn hiện đại, nhà nước tư sản can thiệp vĩ mô bằng thuế, lãi suất, đầu tư KHKT và phúc lợi để xoa dịu xung đột và kích thích tăng trưởng.",
+        "significance": "- Sự chuyển biến qua 3 thời kỳ chứng tỏ sức sản xuất năng động của CNTB nhưng cũng phơi bày giới hạn lịch sử không thể tự vượt qua."
       },
       "capTinh": {
-        "deepAnalysis": "- Từ năm 1991 đến nay, lý luận CNXH hiện đại được bổ sung sâu sắc: kết hợp tăng trưởng thị trường với công bằng xã hội và an sinh.\n- Phân biệt rõ kinh tế thị trường XHCN (Trung Quốc) với kinh tế thị trường định hướng XHCN (Việt Nam).",
-        "contemporaryLink": "- Giai đoạn 2024–2026, Việt Nam giữ vững ổn định chính trị để đột phá chuyển đổi số (NQ 57) và tinh gọn bộ máy, khẳng định con đường đi lên CNXH phù hợp thực tiễn dân tộc."
+        "deepAnalysis": "- Phân biệt rạch ròi: Tổ chức độc quyền cuối TK XIX là liên minh tư nhân lớn; còn sự dung hợp giữa tổ chức độc quyền với bộ máy nhà nước là đặc trưng CNTB hiện đại sau 1945.",
+        "contemporaryLink": "- Thực tiễn nước Mỹ giàu nhất thế giới nhưng vẫn nhức nhối khoảng cách giàu nghèo, phân biệt chủng tộc và các vụ xả súng trường học chứng minh CNTB không xóa được mâu thuẫn gốc."
       }
     },
     "step4BaremTraps": {
       "keywords": [
-        "Tự nguyện – Bình đẳng – Dân tộc tự quyết (1922)",
-        "Hệ thống xã hội chủ nghĩa thế giới (sau 1945)",
-        "Mô hình kế hoạch hóa tập trung quan liêu bao cấp",
-        "Sai lầm cải tổ (1985–1991) & Liên Xô tan rã (12/1991)",
-        "Cải cách mở cửa – Bốn hiện đại hóa (Trung Quốc 1978)",
-        "Công cuộc Đổi mới – KTTT định hướng XHCN (Việt Nam 1986)",
-        "Kiên định vai trò lãnh đạo của Đảng Cộng sản"
+        "Cách mạng công nghiệp",
+        "Đế quốc Mặt trời không bao giờ lặn",
+        "Hệ thống thế giới (cuối TK XIX – đầu XX)",
+        "Cách mạng Tân Hợi (1911)",
+        "Tổ chức độc quyền (Các-ten, Xanh-đi-ca, Tờ-rớt)",
+        "Tư bản tài chính & Đầu sỏ tài chính",
+        "Xuất khẩu tư bản",
+        "CNTB hiện đại (sau 1945)",
+        "Kết hợp kinh tế độc quyền với chính trị nhà nước",
+        "Tự điều chỉnh và thích ứng",
+        "Cách mạng công nghiệp 4.0 (AI, IoT, in 3D)",
+        "Xói mòn dân chủ tư sản & Bất bình đẳng"
       ],
       "traps": [
         {
-          "mistake": "Đánh đồng sự sụp đổ của Liên Xô (1991) là sự thất bại hoàn toàn của chủ nghĩa xã hội.",
-          "correction": "Đó chỉ là sự sụp đổ của mô hình bao cấp, chậm ứng dụng KHKT và sai lầm chủ quan trong cải tổ.",
-          "whyImportant": "Đây là bẫy nhận thức chính trị – lịch sử trọng tâm trong các đề thi phân loại Cấp Tỉnh."
+          "mistake": "Sai: Viết \"CNTB độc quyền là hình thức CNTB nhà nước, trong đó nhà nước là doanh nghiệp độc quyền duy nhất\".",
+          "correction": "Đúng: Tổ chức độc quyền là liên minh giữa các nhà tư bản lớn (Các-ten, Xanh-đi-ca, Tờ-rớt); còn kết hợp độc quyền với nhà nước tư sản là đặc trưng CNTB hiện đại (sau 1945).",
+          "whyImportant": "Lỗi sai bản chất khái niệm rất nặng trong đề cương thô, giám khảo HSG trừ thẳng điểm lý luận."
         },
         {
-          "mistake": "Nhầm lẫn thời điểm và trình tự cải cách giữa Trung Quốc (1978) và Việt Nam (1986).",
-          "correction": "Trung Quốc cải cách trước từ 12/1978 (lập đặc khu kinh tế), Việt Nam Đổi mới toàn diện đồng bộ từ 12/1986.",
-          "whyImportant": "Nhầm mốc hoặc trình tự sẽ mất điểm trực tiếp ở phần bảng so sánh ngang."
+          "mistake": "Sai: Ghi các nước Mỹ Latinh giành độc lập và lập quốc gia tư sản vào cuối thế kỷ XIX – đầu XX.",
+          "correction": "Đúng: Mỹ Latinh giành độc lập từ TBN, BĐN và lập quốc gia tư sản từ đầu – nửa đầu TK XIX; cuối TK XIX – đầu XX CNTB thành hệ thống thế giới và Mỹ tăng cường can thiệp.",
+          "whyImportant": "Đúng phân kỳ lịch sử khu vực Mỹ Latinh trong SGK Lịch sử 11."
+        },
+        {
+          "mistake": "Sai: Nhầm hình thức độc quyền tiêu biểu giữa Mỹ và Đức – Pháp.",
+          "correction": "Đúng: Các-ten, Xanh-đi-ca phổ biến ở Đức và Pháp; Tờ-rớt (Trust) tiêu biểu ở Mỹ.",
+          "whyImportant": "Chi tiết định danh dẫn chứng thường chấm 0,25đ riêng."
         }
       ]
     },
     "examApplication": {
-      "question": "Vì sao công cuộc cải tổ ở Liên Xô (1985–1991) thất bại, trong khi Cải cách mở cửa ở Trung Quốc (1978) và Đổi mới ở Việt Nam (1986) lại thành công?",
+      "question": "Phân tích tiềm năng và thách thức của chủ nghĩa tư bản hiện đại từ sau năm 1945 đến nay.",
       "sampleParagraph": {
-        "layer1Keyword": "Sự khác biệt thành bại xuất phát từ việc giữ vững định hướng chính trị và cách thức chuyển đổi mô hình kinh tế.",
-        "layer2Evidence": "Tại Liên Xô, Goóc-ba-chốp tiến hành cải tổ nóng vội về chính trị, xóa bỏ vai trò lãnh đạo của Đảng Cộng sản khi kinh tế bao cấp đang khủng hoảng, dẫn đến tan rã năm 1991. Ngược lại, Trung Quốc (1978) và Việt Nam (1986) kiên định sự lãnh đạo của Đảng, lấy phát triển kinh tế thị trường làm trọng tâm và mở cửa hội nhập có kiểm soát.",
-        "layer3Significance": "Thực tiễn đó khẳng định muốn đổi mới thành công phải ổn định chính trị và vận dụng sáng tạo lý luận vào đặc thù từng dân tộc."
+        "layer1Keyword": "Từ sau năm 1945, chủ nghĩa tư bản hiện đại vừa sở hữu tiềm năng phát triển lớn nhờ kết hợp sức mạnh độc quyền với nhà nước, vừa đối diện những thách thức nội tại nan giải.",
+        "layer2Evidence": "Về tiềm năng, các nước tư bản có trình độ sản xuất cao, dày kinh nghiệm quản lý, khả năng tự điều chỉnh và đi đầu CMCN 4.0 (AI, IoT, robot, in 3D). Tuy nhiên, ngay cả cường quốc số một là Mỹ vẫn đối mặt khủng hoảng tài chính – môi trường, phân hóa giàu nghèo, kỳ thị chủng tộc và nạn bạo lực xả súng.",
+        "layer3Significance": "Thực tế đó khẳng định sự tự điều chỉnh chỉ giúp CNTB thích nghi tạm thời chứ không thể giải quyết triệt để mâu thuẫn xã hội."
       }
     },
-    "oneLineHook": "CNXH ra đời từ 1917, từng sụp đổ ở Liên Xô do bao cấp cứng nhắc nhưng hồi sinh mạnh mẽ qua Đổi mới và Cải cách.",
-    "memoryFormula": "1917 Nga → 1922 Liên Xô → 1945 Hệ thống → 1991 Sụp đổ (Bao cấp) → 1978 TQ / 1986 VN (Thị trường XHCN).",
     "cheatSheet": {
       "corePoints": [
-        "Liên Xô thành lập (1922) dựa trên 3 nguyên tắc: {{tự nguyện}}, {{bình đẳng}} và {{dân tộc tự quyết}}.",
-        "Sau 1945, CNXH trở thành {{hệ thống thế giới}} trải dài từ Đông Âu sang châu Á và Cu-ba.",
-        "Liên Xô sụp đổ (1991) do mô hình {{tập trung quan liêu bao cấp}} chậm đổi mới và sai lầm cải tổ.",
-        "Trung Quốc (1978) và Việt Nam (1986) thành công nhờ giữ {{lãnh đạo của Đảng}} kết hợp {{kinh tế thị trường}}."
+        "3 thời kỳ phát triển: {{Tự do cạnh tranh}} (nửa sau XVI–giữa XIX) → {{Độc quyền / Đế quốc}} (cuối XIX–đầu XX) → {{CNTB hiện đại}} (sau 1945–nay).",
+        "Mở rộng toàn cầu: Mỹ Latinh lập quốc gia tư sản từ {{đầu – nửa đầu TK XIX}}; Nhật, Xiêm cải cách; TQ có {{CM Tân Hợi (1911)}} → CNTB thành {{hệ thống thế giới}}.",
+        "Độc quyền: Liên minh tư bản lớn ({{Các-ten, Xanh-đi-ca}} ở Đức–Pháp; {{Tờ-rớt}} ở Mỹ) với 5 đặc điểm Lênin ({{tư bản tài chính}}, {{xuất khẩu tư bản}}...).",
+        "CNTB hiện đại: Tiêu biểu nhất là kết hợp {{độc quyền với nhà nước tư sản}}; đi đầu {{CMCN 4.0}} nhưng vướng khủng hoảng, {{bất bình đẳng}} và xói mòn dân chủ (dẫn chứng Mỹ)."
       ],
       "examPatterns": [
-        "Lý giải nguyên nhân sụp đổ của mô hình XHCN ở Liên Xô và Đông Âu (1989–1991).",
-        "So sánh Cải cách mở cửa ở Trung Quốc (1978) và Đổi mới ở Việt Nam (1986).",
-        "Chứng minh nhận định: Sự sụp đổ của Liên Xô không phải là sự cáo chung của lý tưởng XHCN."
+        "Trình bày quá trình mở rộng và phát triển của CNTB cuối thế kỷ XIX – đầu thế kỷ XX (thuộc địa, hệ thống thế giới, 5 đặc điểm độc quyền).",
+        "Khái quát ba thời kỳ phát triển của chủ nghĩa tư bản từ nửa sau thế kỷ XVI đến nay.",
+        "Phân tích đặc điểm, tiềm năng và thách thức của chủ nghĩa tư bản hiện đại kèm dẫn chứng thực tế."
       ]
     },
     "visualFlow": [
       {
         "step": "01",
-        "phase": "Bối cảnh (Input)",
-        "headline": "Nước Nga Xô viết bị bao vây",
-        "detail": "Sau 1917, các nước cộng hòa phát triển không đều và bị đế quốc cô lập."
+        "phase": "Bối cảnh",
+        "headline": "Xác lập CNTB ở châu Âu & Bắc Mỹ",
+        "detail": "CMTS Anh, Bắc Mỹ, Pháp, CM công nghiệp và thống nhất Đức, I-ta-li-a mở thời tự do cạnh tranh."
       },
       {
         "step": "02",
-        "phase": "Quyết sách (Process)",
-        "headline": "Lê-nin lập Liên bang Xô viết",
-        "detail": "Liên kết bình đẳng, tự nguyện năm 1922 để tạo sức mạnh sống còn."
+        "phase": "Nước đi / Nội dung",
+        "headline": "Đế quốc xâm lược & Mở rộng toàn cầu",
+        "detail": "Chia thuộc địa Á–Phi; Mỹ Latinh (nửa đầu XIX), Nhật, Xiêm, Tân Hợi (1911) đưa CNTB thành hệ thống TG."
       },
       {
         "step": "03",
-        "phase": "Bước ngoặt (Pivot)",
-        "headline": "Phát triển thành hệ thống rồi khủng hoảng",
-        "detail": "Sau 1945 lan ra thế giới, nhưng 1989–1991 Đông Âu và Liên Xô tan rã."
+        "phase": "Bước ngoặt",
+        "headline": "Tổ chức độc quyền & CNTB hiện đại",
+        "detail": "Các-ten, Xanh-đi-ca, Tờ-rớt (5 đặc điểm Lênin); sau 1945 kết hợp kinh tế độc quyền với nhà nước."
       },
       {
         "step": "04",
-        "phase": "Kết cục (Output)",
-        "headline": "CNXH mang đặc sắc dân tộc trỗi dậy",
-        "detail": "Trung Quốc (1978) và Việt Nam (1986) chứng minh sức sống qua kinh tế thị trường."
+        "phase": "Kết quả / Ý nghĩa",
+        "headline": "Tiềm năng 4.0 >< Thách thức nan giải",
+        "detail": "Dẫn đầu AI, IoT, in 3D nhưng tiềm ẩn khủng hoảng toàn cầu, bất bình đẳng, kỳ thị, xả súng."
       }
     ]
   },
   {
     "id": "lesson-11-3",
     "code": "11.3",
+    "lessonNumber": 3,
+    "chapterNumber": 2,
     "grade": "11",
-    "topicId": "topic-11-world",
-    "topicTitle": "Thế giới Cận – Hiện đại & Khu vực Đông Nam Á",
+    "examScopes": [
+      "CUM_2702",
+      "11"
+    ],
+    "topicId": "topic-11-cd2",
+    "topicTitle": "Chủ đề 2: Chủ nghĩa xã hội từ năm 1917 đến nay",
     "order": 3,
-    "title": "Quá trình giành độc lập dân tộc của các nước Đông Nam Á",
-    "wordCount": 739,
-    "estimatedMinutes": 10,
-    "step1Overview": "Nằm trên tuyến hàng hải huyết mạch và giàu tài nguyên, Đông Nam Á bị thực dân phương Tây xâu xé bằng chính sách \"chia để trị\".\nDuy nhất Vương quốc Xiêm giữ được độc lập tương đối nhờ cải cách theo phương Tây và ngoại giao \"nước đệm\" giữa Anh – Pháp.\nQua nhiều thập kỷ vùng lên dưới ngọn cờ phong kiến, tư sản rồi vô sản, các nước Đông Nam Á lần lượt giành lại độc lập hoàn toàn sau năm 1945.",
+    "title": "Bài 3: Sự hình thành Liên bang Cộng hòa xã hội chủ nghĩa Xô viết",
+    "wordCount": 440,
+    "estimatedMinutes": 7,
+    "oneLineHook": "Cách mạng tháng Mười lập chính quyền Xô viết, tiến tới liên kết tự nguyện thành Liên Xô (1922) tạo sức mạnh tổng hợp.",
+    "memoryFormula": "CM tháng Hai (2/1917, 2 chính quyền) → CM tháng Mười (25/10/1917, Sắc lệnh Hòa bình & Ruộng đất) → Chống 14 đế quốc (1918–1920) → Thành lập Liên Xô (30/12/1922) & Hiến pháp 1924.",
+    "step1Overview": "Năm 1917, Đảng Bôn-sê-vích lãnh đạo nhân dân Nga lật đổ Nga hoàng (tháng 2) rồi làm Cách mạng tháng Mười thắng lợi, lập Chính quyền Xô viết do Lê-nin đứng đầu.\nSau khi liên minh đánh bại 14 nước đế quốc can thiệp (1918–1920), sự phát triển không đều giữa các nước cộng hòa đòi hỏi phải thống nhất nhà nước.\nNgày 30/12/1922, Liên bang CHXHCN Xô viết thành lập trên cơ sở tự nguyện (hoàn tất với Hiến pháp 1924), trở thành chỗ dựa của cách mạng thế giới.",
     "step2CoreAxis": {
-      "context": "- Vị trí địa – chiến lược nối Ấn Độ Dương với Thái Bình Dương, giàu hương liệu, cao su, thiếc, dầu mỏ.\n- Chế độ phong kiến khu vực suy yếu trầm trọng vào nửa sau thế kỷ XIX.",
-      "policy": "- Thực dân phương Tây: Áp dụng \"chia để trị\", kết hợp cai trị trực trị (Pháp ở Nam Kỳ, Anh ở Miến Điện) và gián trị (giữ lại vua bản xứ làm bình phong ở Bắc/Trung Kỳ, Lào, Cam-pu-chia).\n- Xiêm: Vua Rama IV (1851) – Rama V (1868) xóa nô lệ, hiện đại hóa hành chính – giáo dục, dùng ngoại giao \"nước đệm\" giữa Anh – Pháp.\n- Tái thiết sau độc lập (nhóm ASEAN-5): Chuyển từ chiến lược kinh tế hướng nội (thay thế nhập khẩu, thập niên 50–60) sang hướng ngoại (hướng về xuất khẩu, cuối thập niên 60–70).",
-      "turningPoint": "- Đầu thế kỷ XX: Chuyển từ ngọn cờ phong kiến sang tư sản và vô sản (ĐCS In-đô-nê-xi-a 1920, ĐCS Việt Nam 1930).\n- Tháng 8–10/1945: Nhật đầu hàng Đồng minh → In-đô-nê-xi-a (17/8/1945), Việt Nam (2/9/1945), Lào (12/10/1945) tuyên bố độc lập sớm nhất.\n- Thập niên 1960–1970: ASEAN-5 chuyển sang công nghiệp hóa hướng ngoại, đưa Xin-ga-po thành \"con rồng kinh tế châu Á\".",
-      "outcome": "- Các nước Đông Nam Á lần lượt hoàn thành độc lập qua kháng chiến vũ trang (Đông Dương, In-đô-nê-xi-a) hoặc đàm phán (Phi-líp-pin 1946, Mi-an-ma 1948, Mã Lai 1957), tới Bru-nây (1984) và Timor-Leste (2002).\n- Công nghiệp hóa hướng ngoại thúc đẩy tăng trưởng nhanh nhưng dễ phụ thuộc vốn và thị trường bên ngoài."
+      "context": "- Năm 1917, nước Nga gay gắt mâu thuẫn giữa các dân tộc với Nga hoàng và vô sản với tư sản; CM tháng Hai (2/1917 lịch Nga) lật Nga hoàng nhưng tạo cục diện hai chính quyền song song.\n- Đêm 25/10/1917 (lịch Nga), CM tháng Mười thắng lợi; Đại hội Xô viết toàn Nga lần II lập Chính quyền Xô viết (Lê-nin đứng đầu), ban Sắc lệnh Hòa bình và Sắc lệnh Ruộng đất.",
+      "policy": "- Giai đoạn 1918–1920: Nga Xô viết và các nước Cộng hòa Xô viết đồng minh liên minh quân sự đánh bại 14 nước đế quốc (Mỹ đứng đầu) câu kết phản động trong nước.\n- Đến 1922: Nga có công nghiệp khá phát triển còn các nước đồng minh nông nghiệp lạc hậu, chưa thống nhất chính sách KT–VH–GD → đòi hỏi hợp tác, liên bang hóa.",
+      "turningPoint": "- Ngày 30/12/1922: Đại hội lần thứ nhất các Xô viết toàn Liên bang tại Mát-xcơ-va thông qua Tuyên bố thành lập Liên bang CHXHCN Xô viết (Liên Xô) dựa trên sự tự nguyện.\n- Năm 1924: Thông qua bản Hiến pháp đầu tiên, hoàn thành quá trình thành lập Nhà nước Liên Xô.",
+      "outcome": "- Với Liên Xô: Xác lập CNXH toàn lãnh thổ, thể hiện quyền dân tộc tự quyết và đoàn kết, đập tan chia rẽ, tạo sức mạnh tổng hợp xây dựng và bảo vệ đất nước.\n- Với thế giới: Chứng minh học thuyết Mác – Lê-nin đúng đắn, xác lập mô hình nhà nước mới đối lập TBCN, cổ vũ giải phóng dân tộc và tạo tiền đề cho Hệ thống XHCN."
     },
     "step3DeepAnalysis": {
       "capCum": {
-        "nature": "- Chính sách \"chia để trị\" nhằm triệt tiêu sức mạnh đoàn kết dân tộc, biến thuộc địa thành thị trường tiêu thụ và nơi cung cấp nguyên liệu.\n- Độc lập của Xiêm là \"độc lập tương đối\" vì phải ký hiệp ước bất bình đẳng và cắt đất vùng ven.",
-        "leadershipArt": "- Tầng lớp trí thức Đông Nam Á biết tiếp thu trào lưu dân chủ tư sản và chủ nghĩa Mác – Lê-nin để thay thế ngọn cờ phong kiến lỗi thời.\n- Biết chớp thời cơ Nhật đầu hàng (8/1945) để giành thắng lợi ít đổ máu nhất.",
-        "significance": "- Đập tan hệ thống thuộc địa phương Tây tại châu Á, mở ra kỷ nguyên các quốc gia Đông Nam Á độc lập tự chủ."
+        "nature": "- Sự ra đời của Liên Xô là tất yếu lịch sử khách quan: vừa xóa bất bình đẳng thực tế về trình độ kinh tế giữa các dân tộc, vừa tập trung nguồn lực chống thù trong giặc ngoài.",
+        "leadershipArt": "- Lê-nin giải quyết đúng đắn vấn đề dân tộc trên nguyên tắc tự nguyện, bình đẳng và quyền dân tộc tự quyết, khác hẳn chính sách áp bức của đế quốc Nga hoàng.",
+        "significance": "- Đưa CNXH từ lý luận khoa học trở thành hiện thực nhà nước liên bang hùng mạnh đầu tiên trên hành tinh."
       },
       "capTinh": {
-        "deepAnalysis": "- So sánh 2 chiến lược kinh tế ASEAN-5: Hướng nội (1950–1960) giúp đáp ứng hàng tiêu dùng cơ bản nhưng sớm bế tắc do thị trường hẹp, thiếu vốn, quan liêu; Hướng ngoại (từ cuối 1960) thu hút FDI, đẩy mạnh xuất khẩu tạo bứt phá nhưng nhạy cảm với khủng hoảng tài chính quốc tế.\n- So sánh 2 con đường giành độc lập sau 1945: đấu tranh vũ trang quyết liệt vs đàm phán trao trả hòa bình.",
-        "contemporaryLink": "- Bài học từ chính sách \"chia để trị\" cho thấy ngày nay các nước ASEAN phải giữ vững đoàn kết nội khối để không bị các cường quốc lôi kéo, chia rẽ."
+        "deepAnalysis": "- Phân biệt rõ: Cách mạng tháng Hai (2/1917) là cách mạng dân chủ tư sản kiểu mới lật Nga hoàng; Cách mạng tháng Mười (10/1917) mới là cách mạng XHCN xóa chính phủ tư sản.",
+        "contemporaryLink": "- Chính sách bình đẳng, đoàn kết và tương trợ phát triển đồng đều giữa các vùng miền, dân tộc vẫn là bài học cốt lõi trong xây dựng khối đại đoàn kết Việt Nam hôm nay."
       }
     },
     "step4BaremTraps": {
       "keywords": [
-        "Chính sách \"chia để trị\" (trực trị & gián trị)",
-        "Cải cách Rama IV – Rama V (1851–1868)",
-        "Ngoại giao \"nước đệm\" & độc lập tương đối của Xiêm",
-        "Chuyển dịch ngọn cờ (Phong kiến → Tư sản → Vô sản)",
-        "Độc lập năm 1945 (In-đô-nê-xi-a, Việt Nam, Lào)",
-        "Chiến lược kinh tế hướng nội (thay thế nhập khẩu)",
-        "Chiến lược kinh tế hướng ngoại (hướng về xuất khẩu)",
-        "Kháng chiến vũ trang và Đàm phán trao trả độc lập"
+        "Cục diện hai chính quyền song song (2/1917)",
+        "Cách mạng tháng Mười Nga (25/10/1917)",
+        "Sắc lệnh Hòa bình và Sắc lệnh Ruộng đất",
+        "Liên minh chống 14 nước đế quốc (1918–1920)",
+        "Phát triển không đồng đều về kinh tế – văn hóa",
+        "Đại hội Xô viết toàn Liên bang lần I (30/12/1922)",
+        "Nguyên tắc tự nguyện, bình đẳng, dân tộc tự quyết",
+        "Hiến pháp đầu tiên của Liên Xô (1924)",
+        "Tiền đề cho Hệ thống xã hội chủ nghĩa"
       ],
       "traps": [
         {
-          "mistake": "Cho rằng Xiêm giữ được độc lập hoàn toàn mà không mất gì.",
-          "correction": "Xiêm chỉ giữ được độc lập tương đối vì phải cắt đất vùng ven và chịu nhiều đặc quyền kinh tế của Anh – Pháp.",
-          "whyImportant": "Barem yêu cầu đánh giá khách quan hai mặt của ngoại giao \"nước đệm\"."
+          "mistake": "Sai: Viết Cách mạng tháng Hai (2/1917) đã thiết lập ngay chế độ xã hội chủ nghĩa và giải quyết xong ruộng đất.",
+          "correction": "Đúng: Sau tháng 2/1917 tồn tại hai chính quyền (Xô viết & Chính phủ tư sản lâm thời), hòa bình và ruộng đất chưa giải quyết; phải tới Cách mạng tháng Mười mới lập Chính quyền Xô viết.",
+          "whyImportant": "Tránh nhầm tính chất và kết quả của hai cuộc cách mạng năm 1917 ở Nga."
         },
         {
-          "mistake": "Nghĩ mọi nước Đông Nam Á đều phải đánh trận đẫm máu mới giành được độc lập.",
-          "correction": "Nhiều nước (Phi-líp-pin, Mi-an-ma, Mã Lai) giành độc lập chủ yếu qua phong trào chính trị và đàm phán.",
-          "whyImportant": "Tránh quy chụp một chiều khi viết bài khái quát toàn khu vực."
+          "mistake": "Sai: Đồng nhất thời điểm thành lập Chính quyền Xô viết (1917) với thành lập Liên bang Xô viết (1922).",
+          "correction": "Đúng: Chính quyền Xô viết ở Nga ra đời đêm 25/10/1917; Nhà nước Liên bang CHXHCN Xô viết (Liên Xô) thành lập ngày 30/12/1922 và hoàn tất Hiến pháp năm 1924.",
+          "whyImportant": "Hai mốc 1917 và 30/12/1922 là bẫy câu hỏi niên biểu rất phổ biến."
         }
       ]
     },
     "examApplication": {
-      "question": "Vì sao trong thế kỷ XIX – đầu XX, hầu hết các nước Đông Nam Á đều biến thành thuộc địa của phương Tây, duy chỉ có Xiêm giữ được độc lập?",
+      "question": "Sự ra đời của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (1922) có phải là tất yếu lịch sử không? Vì sao?",
       "sampleParagraph": {
-        "layer1Keyword": "Vương quốc Xiêm thoát khỏi số phận thuộc địa nhờ sự kết hợp giữa cải cách tự cường bên trong và chính sách ngoại giao \"nước đệm\" khôn khéo bên ngoài.",
-        "layer2Evidence": "Trong khi các triều đình lân bang bảo thủ đóng cửa, vua Rama IV và Rama V đã chủ động xóa bỏ chế độ nô lệ, hiện đại hóa bộ máy hành chính, quân đội theo mô hình phương Tây. Về đối ngoại, Xiêm tận dụng mâu thuẫn Anh – Pháp, chấp nhận nhượng một phần lãnh thổ vùng ven để đứng làm vùng đệm trung lập.",
-        "layer3Significance": "Chính sự linh hoạt thích ứng thời cuộc đã giúp Xiêm giữ vững chủ quyền quốc gia dù vẫn chịu lệ thuộc nhất định về kinh tế."
+        "layer1Keyword": "Sự ra đời của Liên bang CHXHCN Xô viết ngày 30/12/1922 là một tất yếu lịch sử xuất phát từ yêu cầu sống còn về quốc phòng và phát triển kinh tế – xã hội.",
+        "layer2Evidence": "Sau Cách mạng tháng Mười, tuy bình đẳng về chính trị nhưng các nước cộng hòa chênh lệch lớn về trình độ kinh tế và chưa thống nhất chính sách. Thực tiễn liên minh đánh bại 14 nước đế quốc (1918–1920) cùng nhiệm vụ khôi phục kinh tế sau chiến tranh đòi hỏi phải hợp nhất thành một nhà nước liên bang thống nhất.",
+        "layer3Significance": "Dưới sự chỉ đạo của Lê-nin, Liên Xô thành lập trên cơ sở tự nguyện đã tạo sức mạnh tổng hợp bảo vệ thành quả cách mạng và xây dựng CNXH."
       }
     },
-    "oneLineHook": "Thực dân phương Tây dùng chiêu \"chia để trị\" xâu xé Đông Nam Á, duy chỉ Xiêm giữ độc lập nhờ cải cách và ngoại giao nước đệm.",
-    "memoryFormula": "Chia để trị (Trực/Gián trị) vs Xiêm (Cải cách + Nước đệm) → 1945 (Inđô–VN–Lào) → Tái thiết: Hướng nội (50–60) → Hướng ngoại (cuối 60–70).",
     "cheatSheet": {
       "corePoints": [
-        "Thực dân phương Tây dùng {{chia để trị}} (trực trị & gián trị); duy chỉ Xiêm giữ độc lập tương đối nhờ {{cải cách Rama IV–V}} và {{ngoại giao nước đệm}}.",
-        "Phong trào giải phóng chuyển qua 3 ngọn cờ: {{phong kiến}}, {{tư sản}} và {{vô sản}}.",
-        "Năm 1945, {{In-đô-nê-xi-a (17/8)}}, {{Việt Nam (2/9)}} và {{Lào (12/10)}} chớp thời cơ Nhật đầu hàng để tuyên bố độc lập.",
-        "Sau độc lập, nhóm ASEAN-5 chuyển từ kinh tế {{hướng nội}} (thay thế nhập khẩu) sang {{hướng ngoại}} (xuất khẩu, thu hút FDI)."
+        "Tháng 2/1917 lật Nga hoàng nhưng xuất hiện {{hai chính quyền song song}}; đêm {{25/10/1917}} CM tháng Mười lập Chính quyền Xô viết, ban {{Sắc lệnh Hòa bình}} & {{Sắc lệnh Ruộng đất}}.",
+        "Tất yếu liên bang: Liên minh đánh bại {{14 nước đế quốc}} (1918–1920) + khắc phục sự {{phát triển không đồng đều}} và thiếu thống nhất chính sách giữa các nước cộng hòa.",
+        "Ngày {{30/12/1922}}, Đại hội I Xô viết toàn Liên bang lập {{Liên bang CHXHCN Xô viết}} trên cơ sở {{tự nguyện}}; hoàn tất bằng {{Hiến pháp 1924}}.",
+        "Ý nghĩa: Tạo sức mạnh tổng hợp giữ nước, chứng minh {{học thuyết Mác – Lê-nin}}, trở thành chỗ dựa cách mạng thế giới và tiền đề lập {{Hệ thống XHCN}}."
       ],
       "examPatterns": [
-        "Giải thích vì sao Xiêm là nước Đông Nam Á duy nhất không bị biến thành thuộc địa thế kỷ XIX.",
-        "Phân tích tác động của chính sách \"chia để trị\" đối với kinh tế – xã hội Đông Nam Á thuộc địa.",
-        "Trình bày sự chuyển dịch ngọn cờ lãnh đạo trong phong trào giải phóng dân tộc Đông Nam Á."
+        "Chứng minh sự ra đời của Liên bang CHXHCN Xô viết (30/12/1922) là một tất yếu lịch sử.",
+        "Phân tích ý nghĩa trong nước và quốc tế của sự thành lập Liên bang CHXHCN Xô viết."
       ]
     },
     "visualFlow": [
       {
         "step": "01",
-        "phase": "Bối cảnh (Input)",
-        "headline": "Vị trí án ngữ đường biển huyết mạch",
-        "detail": "Đông Nam Á giàu tài nguyên, đứng giữa Ấn Độ Dương và Thái Bình Dương."
+        "phase": "Bối cảnh",
+        "headline": "Hai cuộc cách mạng Nga năm 1917",
+        "detail": "Tháng 2 lật Nga hoàng (2 chính quyền); tháng 10 lập Chính quyền Xô viết do Lê-nin đứng đầu."
       },
       {
         "step": "02",
-        "phase": "Quyết sách (Process)",
-        "headline": "Thực dân xâm chiếm, Xiêm tự cải cách",
-        "detail": "Phương Tây dùng \"chia để trị\", còn Xiêm cải cách hành chính và làm nước đệm."
+        "phase": "Nước đi / Nội dung",
+        "headline": "Liên minh chống giặc & Hợp tác kinh tế",
+        "detail": "Đánh bại 14 nước đế quốc (1918–1920); khắc phục chênh lệch trình độ giữa Nga và các nước đồng minh."
       },
       {
         "step": "03",
-        "phase": "Bước ngoặt (Pivot)",
-        "headline": "Nhật đầu hàng Đồng minh (8/1945)",
-        "detail": "Tạo khoảng trống quyền lực hiếm có cho các dân tộc vùng lên giành chính quyền."
+        "phase": "Bước ngoặt",
+        "headline": "Tuyên bố lập Liên Xô (30/12/1922)",
+        "detail": "Đại hội I Xô viết toàn Liên bang hợp nhất tự nguyện; thông qua Hiến pháp đầu tiên năm 1924."
       },
       {
         "step": "04",
-        "phase": "Kết cục (Output)",
-        "headline": "Đông Nam Á hoàn toàn độc lập",
-        "detail": "Kết hợp đấu tranh vũ trang và đàm phán, hoàn tất độc lập đến cuối thế kỷ XX."
+        "phase": "Kết quả / Ý nghĩa",
+        "headline": "Trụ cột phong trào cách mạng thế giới",
+        "detail": "Xác lập mô hình nhà nước mới đối lập TBCN, tạo tiền đề cho Hệ thống XHCN sau 1945."
       }
     ]
   },
   {
     "id": "lesson-11-4",
     "code": "11.4",
+    "lessonNumber": 4,
+    "chapterNumber": 2,
     "grade": "11",
-    "topicId": "topic-11-vn",
-    "topicTitle": "Bảo vệ Tổ quốc, Cải cách & Chủ quyền Biển Đông",
+    "examScopes": [
+      "CUM_2702",
+      "11"
+    ],
+    "topicId": "topic-11-cd2",
+    "topicTitle": "Chủ đề 2: Chủ nghĩa xã hội từ năm 1917 đến nay",
     "order": 4,
-    "title": "Chiến tranh bảo vệ Tổ quốc và Chiến tranh giải phóng dân tộc trong lịch sử Việt Nam (Thế kỷ X – XVIII)",
-    "wordCount": 752,
-    "estimatedMinutes": 10,
-    "step1Overview": "Từ thế kỷ X đến XVIII, dân tộc Việt Nam liên tục đối đầu với các đội quân xâm lược khổng lồ như Tống, Mông – Nguyên, Minh, Xiêm, Thanh.\nDù lấy ít địch nhiều, cha ông ta luôn thắng nhờ biết phân tích điểm yếu kẻ thù và huy động sức dân.\nĐiểm sáng nhất là nghệ thuật kết thúc chiến tranh nhân đạo, mở đường rút cho giặc để giữ hòa bình lâu dài.",
+    "title": "Bài 4: Sự phát triển của chủ nghĩa xã hội từ sau Chiến tranh thế giới thứ hai đến nay",
+    "wordCount": 510,
+    "estimatedMinutes": 8,
+    "oneLineHook": "Sau 1945 CNXH thành hệ thống thế giới; dù Liên Xô tan rã 1991, Trung Quốc và Việt Nam đổi mới khẳng định sức sống.",
+    "memoryFormula": "Đông Âu (1945–1949 → 1970s) + Châu Á (TQ 1949, VN, Lào) + Cu-ba (1959/1961) = Hệ thống TG → 1989–1991 Sụp đổ mô hình bao cấp → Cải cách TQ (12/1978) & Đổi mới VN (1986).",
+    "step1Overview": "Sau Thế chiến II, nhờ Hồng quân Liên Xô diệt phát xít và cao trào giải phóng dân tộc, CNXH mở rộng sang Đông Âu, châu Á và Cu-ba, trở thành hệ thống thế giới.\nCuối thập niên 1980 – 1991, mô hình XHCN ở Đông Âu và Liên Xô sụp đổ do cơ chế bao cấp duy ý chí, chậm ứng dụng KHKT, sai lầm cải tổ và sự chống phá bên ngoài.\nTừ năm 1991 đến nay, Trung Quốc (Cải cách mở cửa từ 12/1978), Việt Nam (Đổi mới 1986), Lào, Cu-ba kiên định phát triển, chứng minh sức sống của CNXH.",
     "step2CoreAxis": {
-      "context": "- Vị trí địa – chiến lược trọng yếu (cầu nối lục địa – hải đảo Đông Nam Á) khiến Việt Nam sớm đối mặt mưu đồ bành trướng phương Bắc và phương Tây.\n- Trước 938: hơn 1.000 năm Bắc thuộc với mạch khởi nghĩa liên tục (Hai Bà Trưng 40, Bà Triệu 248, Lý Bí 542, Phùng Hưng, Khúc Thừa Dụ 905).",
-      "policy": "- Thời Ngô (938) & Tiền Lê (981): Đóng cọc gỗ trên sông Bạch Đằng, đánh chặn quân Nam Hán và quân Tống.\n- Thời Lý (1075–1077): \"Tiên phát chế nhân\" đánh Ung – Khâm – Liêm Châu, phòng ngự sông Như Nguyệt.\n- Thời Trần (1258–1288): \"Vườn không nhà trống\", tránh thế mạnh đánh thế yếu, phục kích Bạch Đằng (1288).\n- Lam Sơn (1418–1427) & Tây Sơn (1785, 1789): \"Vây thành diệt viện\", \"tâm công\", tiến công thần tốc – táo bạo – bất ngờ.",
-      "turningPoint": "- Bạch Đằng (938 – Ngô Quyền) và Bình Lỗ – Bạch Đằng (981 – Lê Hoàn).\n- Phòng tuyến Như Nguyệt (1077 – Lý) và Bạch Đằng (1288 – Trần).\n- Tốt Động – Chúc Động (1426), Chi Lăng – Xương Giang (1427 – Lam Sơn).\n- Rạch Gầm – Xoài Mút (1785) và Ngọc Hồi – Đống Đa (1789 – Tây Sơn).",
-      "outcome": "- Thành công: Bảo vệ vững chắc độc lập và hình thành nghệ thuật quân sự \"lấy ít địch nhiều, lấy yếu thắng mạnh\".\n- Thất bại (bài học xương máu): Nhà Hồ chống Minh (1406–1407) và nhà Nguyễn chống Pháp (1858–1884) đều thất bại do mất lòng dân, nặng phòng thủ bị động, thiếu kiên quyết."
+      "context": "- Đông Âu (8 nước): Nhờ Hồng quân Liên Xô diệt phát xít, phát triển qua 2 chặng: 1945–1949 hoàn thành CM dân chủ nhân dân; 1949–giữa 1970s xây dựng CNXH thành nước công – nông nghiệp.\n- Mở rộng sang Á & Mỹ Latinh: Mông Cổ (1924/1940), Triều Tiên (9/1948), Trung Quốc (10/1949), Việt Nam (1954 miền Bắc, 1976 cả nước), Lào (12/1975) và Cu-ba (thắng 1959, lên CNXH 1961) → CNXH thành hệ thống thế giới.",
+      "policy": "- Nguyên nhân sụp đổ Đông Âu (1989) & Liên Xô (12/1991, sau 74 năm): Chủ quan do đường lối duy ý chí, máy móc cơ chế tập trung quan liêu bao cấp; chậm khai thác KHKT; cải tổ sai lầm xóa bỏ vai trò lãnh đạo của Đảng Cộng sản.\n- Khách quan: Sự chống phá quyết liệt của các thế lực thù địch nhằm thay đổi chế độ chính trị.",
+      "turningPoint": "- Từ 1991 đến nay: CNXH không còn là hệ thống thế giới nhưng duy trì, đẩy mạnh ở Trung Quốc, Việt Nam, Lào (tăng trưởng cao), Cu-ba (kiên định vượt cấm vận).\n- Cải cách mở cửa ở Trung Quốc: Mở đầu tại Hội nghị TW 3 khóa XI (12/1978), nâng thành đường lối chung ở Đại hội XII (1982), XIII (1987): lấy kinh tế làm trung tâm, xây dựng kinh tế thị trường XHCN đặc sắc Trung Quốc.",
+      "outcome": "- Thành tựu Trung Quốc: Tăng trưởng 9,6%/năm (1978–2012), từ 2010 giữ vị trí kinh tế thứ 2 thế giới; GNI 2021 >12.500 USD, >60 triệu người thoát nghèo (2016–2021).\n- KHKT, đối ngoại, quốc phòng: Tàu \"Thần Châu 5\" (2003, nước thứ 3 đưa người vào vũ trụ), tàu cao tốc, AI; thu hồi Hồng Kông, Ma Cao (1997–1999) → khẳng định sức sống CNXH và để lại bài học cho Việt Nam."
     },
     "step3DeepAnalysis": {
       "capCum": {
-        "nature": "- Phân định đúng SGK 11 KNTT Bài 7 vs Bài 8: Chiến tranh bảo vệ Tổ quốc (Ngô 938, Tiền Lê 981, Lý, Trần, Tây Sơn chống Xiêm 1785 & Thanh 1789) nổ ra khi đang có chính quyền tự chủ; Khởi nghĩa & chiến tranh giải phóng (thời Bắc thuộc, Lam Sơn 1418–1427, toàn bộ Phong trào Tây Sơn 1771–1789 lật đổ cát cứ & chống ngoại xâm) mang sứ mệnh giải phóng.\n- Bài học thất bại nhà Hồ (1407) và triều Nguyễn (1858–1884): mất \"lòng dân\", xa rời chiến tranh nhân dân và lỡ thời cơ phản công.",
-        "leadershipArt": "- Nghệ thuật kết thúc chiến tranh mềm dẻo: Lý Thường Kiệt chủ động \"dùng biện sĩ bàn hòa\"; Lê Lợi mở Hội thề Đông Quan cấp lương cho quân Minh rút về.\n- Mục tiêu cao nhất không phải tàn sát mà là dập tắt mầm mống chiến tranh về sau.",
-        "significance": "- Tôi luyện truyền thống yêu nước, ý chí tự cường và triết lý giữ nước \"khoan thư sức dân làm kế sâu rễ bền gốc\"."
+        "nature": "- Sự kiện 1989–1991 là sự sụp đổ của một mô hình CNXH tập trung quan liêu bao cấp khép kín, không phải sự cáo chung của lý luận Mác – Lê-nin.",
+        "leadershipArt": "- Điểm tương đồng cốt lõi giữa Cải cách TQ (1978) và Đổi mới VN (1986): lấy phát triển kinh tế làm trung tâm, chuyển sang kinh tế thị trường gắn với kiên định sự lãnh đạo của Đảng Cộng sản.",
+        "significance": "- Hệ thống XHCN sau 1945 từng là đối trọng trực tiếp với TBCN, chỗ dựa của phong trào giải phóng dân tộc và lực lượng ngăn chặn mưu đồ bá chủ thế giới."
       },
       "capTinh": {
-        "deepAnalysis": "- Sự chuyển hóa linh hoạt giữa phòng ngự chiến lược và phản công chiến lược: biết nhử địch vào thế bất lợi (thủy triều Bạch Đằng, đồi gò Đống Đa) để tung đòn quyết định.",
-        "contemporaryLink": "- Giai đoạn 2024–2026, nghệ thuật \"giữ nước từ khi nước chưa nguy\" và triết lý hòa hiếu được Việt Nam kế thừa thành chính sách Quốc phòng \"4 Không\" và ngoại giao \"cây tre\"."
+        "deepAnalysis": "- Bài học sống còn từ thất bại cải tổ ở Liên Xô: đổi mới phải toàn diện, đồng bộ, trọng tâm là kinh tế, tuyệt đối không buông lỏng vai trò lãnh đạo của Đảng và khối đại đoàn kết.",
+        "contemporaryLink": "- Qua gần 4 thập kỷ Đổi mới (từ 1986), Việt Nam thoát khủng hoảng thành nước đang phát triển thu nhập trung bình, đẩy mạnh CNH–HĐH, chuyển đổi số và hội nhập sâu rộng."
       }
     },
     "step4BaremTraps": {
       "keywords": [
-        "Bạch Đằng (938 – Ngô Quyền) & Chống Tống (981 – Lê Hoàn)",
-        "Khởi nghĩa Bắc thuộc (Hai Bà Trưng 40, Lý Bí 542)",
-        "Tiên phát chế nhân & Phòng tuyến Như Nguyệt (1075–1077)",
-        "Vườn không nhà trống & Bạch Đằng (1288)",
-        "Vây thành diệt viện, tâm công & Hội thề Đông Quan (1427)",
-        "Thần tốc – táo bạo – bất ngờ (1785, 1789)",
-        "Bài học thất bại: Nhà Hồ (1407) & Nhà Nguyễn (1858–1884)",
-        "Khoan thư sức dân & Đại đoàn kết toàn dân"
+        "Hệ thống xã hội chủ nghĩa thế giới",
+        "Cách mạng Cu-ba (1959, đi lên CNXH 1961)",
+        "Bức tường Béc-lin sụp đổ (1989) & Liên Xô tan rã (12/1991)",
+        "Cơ chế tập trung, quan liêu, bao cấp",
+        "Xóa bỏ vai trò lãnh đạo của Đảng Cộng sản",
+        "Hội nghị Trung ương 3 khóa XI (12/1978)",
+        "Chủ nghĩa xã hội đặc sắc Trung Quốc",
+        "Kinh tế thị trường xã hội chủ nghĩa",
+        "Nền kinh tế thứ hai thế giới (từ 2010)",
+        "Tàu vũ trụ Thần Châu 5 (2003)"
       ],
       "traps": [
         {
-          "mistake": "Gộp chung Khởi nghĩa Lam Sơn vào nhóm \"Chiến tranh bảo vệ Tổ quốc\".",
-          "correction": "Lam Sơn là \"Chiến tranh giải phóng dân tộc\" vì bùng nổ khi nước ta đã mất độc lập dưới ách đô hộ nhà Minh.",
-          "whyImportant": "Đề thi GDPT 2018 rất hay hỏi phân biệt hai khái niệm này, sai sẽ mất điểm phần tính chất."
+          "mistake": "Sai: Cho rằng sau năm 1991 chủ nghĩa xã hội vẫn còn là một hệ thống thế giới (hoặc đã hoàn toàn diệt vong).",
+          "correction": "Đúng: Từ 1991, CNXH không còn là một hệ thống thế giới, nhưng công cuộc xây dựng CNXH vẫn tiếp tục phát triển mạnh ở Trung Quốc, Việt Nam, Lào, Cu-ba.",
+          "whyImportant": "Nhận định chuẩn xác nguyên văn SGK Kết nối tri thức mục 2a Bài 4."
         },
         {
-          "mistake": "Kể lể chi tiết diễn biến từng trận đánh mà quên rút ra nghệ thuật quân sự.",
-          "correction": "Chỉ nêu tên trận đánh then chốt làm dẫn chứng, trọng tâm phải phân tích kế sách và cách kết thúc chiến tranh.",
-          "whyImportant": "Giám khảo chấm HSG chấm tư duy nghệ thuật quân sự, không chấm kể chuyện."
+          "mistake": "Sai: Nhầm nguyên nhân trực tiếp làm Liên Xô và Đông Âu sụp đổ là do chống phá từ bên ngoài.",
+          "correction": "Đúng: Chống phá bên ngoài là nguyên nhân khách quan; sai lầm chủ quan trong cải tổ — đặc biệt là xóa bỏ vai trò lãnh đạo của Đảng Cộng sản — mới trực tiếp dẫn tới sụp đổ.",
+          "whyImportant": "Giám khảo chấm rất kỹ việc phân tầng nguyên nhân chủ quan (quyết định) và khách quan."
         }
       ]
     },
     "examApplication": {
-      "question": "Phân tích nghệ thuật kết thúc chiến tranh độc đáo của cha ông ta trong kháng chiến chống Tống (thời Lý) và Khởi nghĩa Lam Sơn (thời Lê Lợi).",
+      "question": "Từ thành tựu cải cách mở cửa của Trung Quốc (từ 1978), rút ra bài học kinh nghiệm cho công cuộc xây dựng CNXH ở Việt Nam.",
       "sampleParagraph": {
-        "layer1Keyword": "Nét độc đáo nhất trong nghệ thuật kết thúc chiến tranh của Lý Thường Kiệt và Lê Lợi – Nguyễn Trãi là biết chuyển thắng lợi quân sự thành giải pháp hòa bình giữ hòa hiếu lâu dài.",
-        "layer2Evidence": "Năm 1077, khi quân Tống suy sụp tại phòng tuyến Như Nguyệt, Lý Thường Kiệt chủ động \"dùng biện sĩ bàn hòa\" mở đường cho địch rút quân trong danh dự. Tương tự năm 1427, sau chiến thắng Chi Lăng – Xương Giang, Lê Lợi – Nguyễn Trãi tổ chức Hội thề Đông Quan, cấp ngựa và lương thực cho tàn quân Minh rút về nước.",
-        "layer3Significance": "Cách làm nhân đạo này vừa giữ thể diện cho nước lớn để dập tắt ý đồ trả thù, vừa thể hiện bản lĩnh tự chủ của dân tộc Đại Việt."
+        "layer1Keyword": "Thành công của công cuộc cải cách mở cửa ở Trung Quốc từ tháng 12/1978 để lại nhiều bài học chiến lược cho sự nghiệp Đổi mới và xây dựng CNXH ở Việt Nam.",
+        "layer2Evidence": "Trước hết, phải luôn đổi mới thích ứng thực tiễn, kiên định con đường XHCN và củng cố năng lực lãnh đạo của Đảng Cộng sản. Đồng thời, cần cải cách toàn diện, đồng bộ nhưng lấy phát triển kinh tế làm trọng tâm, chuyển sang kinh tế thị trường, mở cửa hội nhập gắn với đối ngoại hòa bình, độc lập, tự chủ.",
+        "layer3Significance": "Vận dụng sáng tạo các bài học đó trên nền tảng đại đoàn kết toàn dân giúp Việt Nam phát triển bền vững và nâng cao vị thế quốc tế."
       }
     },
-    "oneLineHook": "Dân tộc Việt Nam luôn lấy nhỏ thắng lớn nhờ đoàn kết toàn dân và nghệ thuật đánh giặc linh hoạt theo từng thời kỳ.",
-    "memoryFormula": "Bắc thuộc (40–905) → 938/981 (Bạch Đằng) → Lý (Tiên phát) → Trần (Vườn không) → Lam Sơn (Vây thành) → Tây Sơn (Thần tốc) | Tránh vết xe đổ: Hồ 1407 & Nguyễn 1858.",
     "cheatSheet": {
       "corePoints": [
-        "Phân biệt {{chiến tranh bảo vệ Tổ quốc}} (938, 981, Lý, Trần, Tây Sơn 1785/1789) với {{chiến tranh giải phóng}} (Bắc thuộc, Lam Sơn).",
-        "Thời Lý dùng {{tiên phát chế nhân}} (1075) và {{phòng tuyến Như Nguyệt}}; thời Trần dùng {{vườn không nhà trống}} và {{Bạch Đằng (1288)}}.",
-        "Lam Sơn áp dụng {{vây thành diệt viện}}, {{Hội thề Đông Quan}}; Tây Sơn thắng bằng lối đánh {{thần tốc}} (1785, 1789).",
-        "Thất bại của {{nhà Hồ (1407)}} và {{triều Nguyễn (1858–1884)}} chứng minh bài học sống còn về {{lòng dân}} và thế chủ động."
+        "Sau 1945, CNXH mở rộng sang {{Đông Âu}} (2 giai đoạn), châu Á (TQ {{10/1949}}, Triều Tiên, VN, Lào) và {{Cu-ba (1959/1961)}} → trở thành {{hệ thống thế giới}}.",
+        "Đông Âu (1989) & Liên Xô ({{12/1991}}) sụp đổ do mô hình {{tập trung, quan liêu, bao cấp}} duy ý chí, tụt hậu KHKT, sai lầm cải tổ {{xóa vai trò lãnh đạo ĐCS}} và chống phá bên ngoài.",
+        "Từ 1991, CNXH không còn là hệ thống thế giới nhưng phát triển mạnh ở {{Trung Quốc, Việt Nam, Lào, Cu-ba}}.",
+        "Trung Quốc cải cách từ {{Hội nghị TW 3 khóa XI (12/1978)}}: lấy kinh tế làm trung tâm, {{kinh tế thị trường XHCN}} → từ {{2010}} đứng thứ 2 thế giới, phóng {{Thần Châu 5 (2003)}}."
       ],
       "examPatterns": [
-        "So sánh kháng chiến chống Mông – Nguyên (chiến tranh bảo vệ) với Khởi nghĩa Lam Sơn (chiến tranh giải phóng).",
-        "Phân tích nghệ thuật kết thúc chiến tranh bằng hòa bình của Lý Thường Kiệt và Lê Lợi – Nguyễn Trãi.",
-        "Lý giải nguyên nhân thắng lợi chung của các cuộc chiến tranh giữ nước thế kỷ X–XVIII."
+        "Khái quát quá trình hình thành, mở rộng hệ thống XHCN sau 1945 và ý nghĩa đối với quan hệ quốc tế.",
+        "Phân tích nguyên nhân khủng hoảng, sụp đổ của mô hình CNXH ở Đông Âu và Liên Xô.",
+        "So sánh điểm tương đồng giữa Cải cách mở cửa ở Trung Quốc (1978) với Đổi mới ở Việt Nam (1986) và rút ra bài học."
       ]
     },
     "visualFlow": [
       {
         "step": "01",
-        "phase": "Bối cảnh (Input)",
-        "headline": "Đối mặt các đế chế phương Bắc khổng lồ",
-        "detail": "Tống, Mông – Nguyên, Minh, Thanh đều có quân số và trang bị vượt trội."
+        "phase": "Bối cảnh",
+        "headline": "Mở rộng thành Hệ thống XHCN thế giới",
+        "detail": "Sau 1945 lan rộng từ Đông Âu sang châu Á (TQ, VN, Lào, Triều Tiên) và Mỹ Latinh (Cu-ba)."
       },
       {
         "step": "02",
-        "phase": "Quyết sách (Process)",
-        "headline": "Chiến tranh nhân dân và khoan thư sức dân",
-        "detail": "Triều đình hoặc hào kiệt huy động sức mạnh toàn dân, chọn kế sách khắc chế địch."
+        "phase": "Nước đi / Nội dung",
+        "headline": "Khủng hoảng mô hình bao cấp (1970s–80s)",
+        "detail": "Duy ý chí, chậm áp dụng KHKT, cải tổ sai lầm xóa bỏ vai trò ĐCS cộng thêm thù địch chống phá."
       },
       {
         "step": "03",
-        "phase": "Bước ngoặt (Pivot)",
-        "headline": "Những trận quyết chiến xoay chuyển cục diện",
-        "detail": "Như Nguyệt (1077), Bạch Đằng (1288), Chi Lăng (1427), Ngọc Hồi – Đống Đa (1789)."
+        "phase": "Bước ngoặt",
+        "headline": "Liên Xô tan rã (1991) & Bước ngoặt Cải cách",
+        "detail": "Mô hình cũ sụp đổ; TQ (TW 3 khóa XI, 12/1978) và VN (1986) chuyển sang kinh tế thị trường."
       },
       {
         "step": "04",
-        "phase": "Kết cục (Output)",
-        "headline": "Giữ vững chủ quyền và mở đường hòa hiếu",
-        "detail": "Đập tan ý chí xâm lược, giữ nền hòa bình lâu dài bằng ngoại giao khôn khéo."
+        "phase": "Kết quả / Ý nghĩa",
+        "headline": "Khẳng định sức sống CNXH hiện đại",
+        "detail": "TQ thành kinh tế số 2 TG (2010), phóng Thần Châu 5; VN thoát khủng hoảng, nâng tầm vị thế."
       }
     ]
   },
   {
     "id": "lesson-11-5",
     "code": "11.5",
+    "lessonNumber": 5,
+    "chapterNumber": 3,
     "grade": "11",
-    "topicId": "topic-11-vn",
-    "topicTitle": "Bảo vệ Tổ quốc, Cải cách & Chủ quyền Biển Đông",
+    "examScopes": [
+      "CUM_2702",
+      "11"
+    ],
+    "topicId": "topic-11-cd3",
+    "topicTitle": "Chủ đề 3: Quá trình giành độc lập dân tộc của các quốc gia Đông Nam Á",
     "order": 5,
-    "title": "Một số cuộc cải cách lớn trong lịch sử Việt Nam (Trước năm 1858)",
-    "wordCount": 690,
-    "estimatedMinutes": 10,
-    "step1Overview": "Trước năm 1858, Việt Nam chứng kiến 3 cuộc cải cách lớn nhằm cứu vãn khủng hoảng hoặc siết chặt quản lý quốc gia.\nHồ Quý Ly cải cách táo bạo kinh tế – xã hội nhưng thiếu lòng dân nên thất bại.\nNgược lại, Lê Thánh Tông và Minh Mạng tổ chức lại bộ máy cực kỳ khoa học từ trung ương đến địa phương, tạo ra chuẩn mực quản trị nhà nước phong kiến.",
+    "title": "Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+    "wordCount": 495,
+    "estimatedMinutes": 8,
+    "oneLineHook": "Thực dân phương Tây thôn tính Đông Nam Á và áp đặt chia để trị; duy nhất Xiêm giữ độc lập nhờ cải cách.",
+    "memoryFormula": "TK XVI buôn bán/truyền giáo → Hải đảo trước (1511 Ma-lắc-ca) → Lục địa TK XIX → Cai trị (\"Chia để trị\" + Vơ vét + Ngu dân) >< Ngoại lệ Xiêm (Rama IV–V cải cách + Vùng đệm).",
+    "step1Overview": "Từ thế kỷ XVI, nhân lúc chế độ phong kiến Đông Nam Á suy thoái, phương Tây xâm nhập qua buôn bán, truyền giáo rồi đánh chiếm khu vực hải đảo trước và lục địa vào thế kỷ XIX.\nThực dân áp đặt chính sách \"chia để trị\", vơ vét nguyên liệu và kìm hãm văn hóa – giáo dục làm hơn 90% dân số thuộc địa mù chữ.\nRiêng Vương quốc Xiêm dưới thời vua Rama IV và Rama V đã cải cách toàn diện kết hợp ngoại giao \"vùng đệm\" mềm dẻo nên giữ được độc lập.",
     "step2CoreAxis": {
-      "context": "- Cuối XIV: Nhà Trần suy thoái, quý tộc chiếm ruộng đất, giặc Minh đe dọa.\n- Thế kỷ XV & XIX: Cần tinh gọn bộ máy, xóa bỏ nạn phân quyền cát cứ (Bắc Thành, Gia Định Thành).",
-      "policy": "- Hồ Quý Ly (cuối XIV–đầu XV): Phát hành tiền giấy Thông bảo hội sao (1396), Hạn điền (1397), Hạn nô (1401), xây thành Tây Đô, chế súng thần cơ, đề cao chữ Nôm và cải cách thi cử thực dụng.\n- Lê Thánh Tông (1460–1497): Bỏ Tể tướng, lập Lục bộ – Lục khoa – Lục tự; chia 12 đạo (1466) → 13 đạo thừa tuyên (1471 thêm Quảng Nam) với 3 ty Đô – Thừa – Hiến; thực hiện Lộc điền – Quân điền; ban hành Luật Hồng Đức (1483), Bia Tiến sĩ (1484).\n- Minh Mạng (nửa đầu XIX): Lập Nội các (1829), Cơ mật viện (1834); xóa Bắc Thành & Gia Định Thành chia 30 tỉnh + phủ Thừa Thiên (1831–1832); thi hành nghiêm quy chế Hồi tỵ.",
-      "turningPoint": "- 1396–1401: Chuỗi cải cách tài chính – xã hội táo bạo của Hồ Quý Ly.\n- 1466 / 1471 & 1483: Hoàn chỉnh 13 đạo thừa tuyên và Quốc triều hình luật (Luật Hồng Đức).\n- 1829–1834: Lập Nội các (1829), chia 30 tỉnh (1831–1832), lập Cơ mật viện (1834).",
-      "outcome": "- Cải cách Lê Thánh Tông đưa Đại Việt lên đỉnh cao thịnh trị Hồng Đức.\n- Cải cách Minh Mạng hoàn chỉnh bản đồ hành chính thống nhất Bắc – Trung – Nam."
+      "context": "- Từ đầu TK XVI, phương Tây qua thương điếm buôn bán, truyền giáo chuẩn bị xâm lược khi phong kiến ĐNA khủng hoảng.\n- ĐNA hải đảo bị đánh trước (giàu hương liệu, tuyến biển huyết mạch): Bồ Đào Nha chiếm Ma-lắc-ca (1511); TBN rồi Mỹ (1898) chiếm Phi-líp-pin; Hà Lan chiếm In-đô-nê-xi-a; Anh chiếm Ma-lai-xi-a, Xin-ga-po, Bru-nây.",
+      "policy": "- ĐNA lục địa (từ TK XIX): Anh qua 3 cuộc chiến chiếm Mi-an-ma; Pháp chiếm Việt Nam (1/9/1858–1884), bảo hộ Cam-pu-chia (1863), Lào (1893) lập Liên bang Đông Dương.\n- Cai trị thâm độc: Chính trị (\"chia để trị\", giữ PK bản xứ làm công cụ, dùng quân bản địa đàn áp); Kinh tế (vơ vét nguyên liệu, tiêu thụ hàng); Văn hóa (ngu dân, rượu cồn, thuốc phiện — VN 1926 >90% mù chữ).",
+      "turningPoint": "- Ngoại lệ Xiêm: Kẹp giữa Anh (Mi-an-ma, Mã Lai) và Pháp (Đông Dương), vua Rama IV (1851–1868) mở cửa và Rama V (1868–1910) đẩy mạnh cải cách toàn diện theo hướng hiện đại hóa.\n- Nội dung cải cách Xiêm: Lập chính phủ các bộ hiện đại, thuê cố vấn Tây phát triển công thương, xóa lao dịch và nô lệ (Luật việc làm trả lương), lập đại học – cử du học, ngoại giao mềm dẻo xóa hiệp ước bất bình đẳng.",
+      "outcome": "- Đầu TK XX, hầu hết ĐNA thành thuộc địa phương Tây; riêng Xiêm là nước duy nhất giữ được độc lập chủ quyền (dù còn lệ thuộc nhiều mặt và phải cắt một số vùng đất phụ thuộc làm \"vùng đệm\").\n- Đưa kinh tế Xiêm phát triển theo con đường TBCN, phản ánh bản lĩnh độc lập tự chủ và ngoại giao thực dụng, linh hoạt."
     },
     "step3DeepAnalysis": {
       "capCum": {
-        "nature": "- Điểm chung cốt lõi: Chống phân quyền cát cứ, đưa quyền lực tối cao về tay nhà vua nhưng có cơ chế kiểm tra chéo.\n- Cải cách Hồ Quý Ly thất bại vì cướp ngôi nhà Trần và đánh mạnh vào tầng lớp quý tộc, chưa tạo được đồng thuận dân chúng.",
-        "leadershipArt": "- Lê Thánh Tông thiết kế cơ chế \"tam quyền giám sát\" ở địa phương (Đô ty lo quân sự, Thừa ty lo dân sự, Hiến ty lo thanh tra).\n- Minh Mạng dùng quy chế Hồi tỵ để cắt đứt mạng lưới quan hệ họ hàng trong bộ máy công quyền.",
-        "significance": "- Đặt nền móng phân chia đơn vị hành chính cấp tỉnh hiện đại và truyền thống thượng tôn pháp luật."
+        "nature": "- Dù cai trị trực tiếp hay gián tiếp, mọi quyền hành chính, lập pháp, tư pháp, quân sự, ngoại giao đều tập trung tuyệt đối vào tay đại diện chính quyền thực dân.",
+        "leadershipArt": "- Bí quyết giữ nước của Xiêm gồm 2 vế không tách rời: nội lực cải cách toàn diện từ trên xuống (vua nắm quyền trực tiếp khởi xướng) + ngoại giao \"nước đệm\" lợi dụng sự kiềm chế Anh – Pháp.",
+        "significance": "- Thành công của Xiêm chứng minh: cuối TK XIX, các nước châu Á bị thực dân xâm lược là tất yếu nhưng mất nước không phải là tất yếu."
       },
       "capTinh": {
-        "deepAnalysis": "- Sự khác biệt về bối cảnh thế kỷ XV và XIX: Lê Thánh Tông cải cách khi chế độ phong kiến đang đi lên; Minh Mạng cải cách khi chế độ phong kiến bắt đầu bộc lộ trì trệ trước làn sóng thực dân phương Tây.",
-        "contemporaryLink": "- Giai đoạn 2024–2026, Việt Nam thực hiện cuộc cách mạng tinh gọn bộ máy hành chính, phân định rõ chức năng và kiểm soát quyền lực cán bộ (kế thừa tinh thần Hồi tỵ)."
+        "deepAnalysis": "- Đối chiếu Xiêm và Việt Nam TK XIX: Vương triều Chakri ổn định, cởi mở, vua trực tiếp cải cách; ngược lại triều Nguyễn khủng hoảng (405 cuộc nổi dậy 1802–1862), khước từ canh tân và phân hóa chủ hòa – chủ chiến.",
+        "contemporaryLink": "- Bài học tự cường nội lực kết hợp đối ngoại mềm dẻo, đa phương hóa vẫn là kim chỉ nam giữ vững chủ quyền quốc gia trước cạnh tranh nước lớn."
       }
     },
     "step4BaremTraps": {
       "keywords": [
-        "Thông bảo hội sao (1396), Hạn điền (1397), Hạn nô (1401)",
-        "Lục bộ – Lục khoa – Lục tự (bãi bỏ Tể tướng)",
-        "12 đạo (1466) → 13 đạo thừa tuyên (1471) & 3 ty Đô–Thừa–Hiến",
-        "Chế độ Lộc điền – Quân điền & Quốc triều hình luật (1483)",
-        "Nội các (1829) và Cơ mật viện (1834)",
-        "30 tỉnh và phủ Thừa Thiên (1831–1832)",
-        "Quy chế Hồi tỵ (chống tham nhũng, bè phái)",
-        "Quân chủ chuyên chế trung ương tập quyền cao độ"
+        "Bồ Đào Nha chiếm Ma-lắc-ca (1511)",
+        "Mỹ thay Tây Ban Nha ở Phi-líp-pin (1898)",
+        "Hiệp ước Pa-tơ-nốt (1884)",
+        "Chính sách \"chia để trị\"",
+        "Chính sách ngu dân (>90% dân số mù chữ)",
+        "Vua Rama IV (1851–1868) và Rama V (1868–1910)",
+        "Xóa bỏ chế độ lao dịch và nô lệ (Luật việc làm)",
+        "Vị trí \"vùng đệm\" giữa Anh và Pháp",
+        "Quốc gia duy nhất ở ĐNA giữ được độc lập"
       ],
       "traps": [
         {
-          "mistake": "Nhầm lẫn 13 Đạo thừa tuyên (Lê Thánh Tông) với 30 tỉnh (Minh Mạng).",
-          "correction": "Thế kỷ XV chia 13 Đạo thừa tuyên; năm 1831–1832 Minh Mạng mới chính thức chia cả nước thành 30 tỉnh.",
-          "whyImportant": "Nhầm lẫn đơn vị hành chính hai triều đại sẽ mất ngay điểm tiêu chí so sánh."
+          "mistake": "Sai: Viết thực dân phương Tây xâm lược Đông Nam Á lục địa sớm hơn Đông Nam Á hải đảo.",
+          "correction": "Đúng: Đông Nam Á hải đảo bị xâm lược đầu tiên từ TK XVI (1511 chiếm Ma-lắc-ca) vì giàu hương liệu và nằm trên tuyến biển huyết mạch; lục địa bị xâm lược muộn hơn vào TK XIX.",
+          "whyImportant": "Câu hỏi giải thích trình tự xâm lược hải đảo → lục địa rất hay ra ở đề Cụm."
         },
         {
-          "mistake": "Đánh giá cải cách Hồ Quý Ly là vô giá trị vì nhà Hồ sụp đổ nhanh.",
-          "correction": "Cải cách Hồ Quý Ly chứa nhiều tư tưởng tiến bộ vượt thời đại (tiền giấy, thi cử thực học) nhưng thất bại do thiếu lòng dân.",
-          "whyImportant": "Tư duy biện chứng đòi hỏi tách bạch giá trị tư tưởng với nguyên nhân thất bại."
+          "mistake": "Sai: Khẳng định Xiêm giữ được độc lập hoàn toàn tuyệt đối, không chịu bất kỳ sự lệ thuộc hay nhượng bộ nào.",
+          "correction": "Đúng: Xiêm không bị biến thành thuộc địa nhưng vẫn bị lệ thuộc về kinh tế – chính trị vào Anh, Pháp và phải cắt nhượng một số vùng lãnh thổ phụ thuộc (ở Lào, CPC, Mã Lai).",
+          "whyImportant": "Đánh giá đúng hai mặt kết quả giữ nước của Xiêm theo chuẩn Barem HSG."
         }
       ]
     },
     "examApplication": {
-      "question": "Rút ra những bài học kinh nghiệm về quản trị nhà nước từ các cuộc cải cách của Lê Thánh Tông và Minh Mạng cho công cuộc xây dựng đất nước hiện nay.",
+      "question": "Vì sao Vương quốc Xiêm là quốc gia duy nhất ở Đông Nam Á không bị biến thành thuộc địa của thực dân phương Tây?",
       "sampleParagraph": {
-        "layer1Keyword": "Cải cách hành chính thời Lê Thánh Tông và Minh Mạng để lại hai bài học lớn về tinh gọn bộ máy và kiểm soát quyền lực cán bộ.",
-        "layer2Evidence": "Trước hết, việc Lê Thánh Tông chia 13 Đạo với ba ty giám sát chéo hay Minh Mạng xóa tổng trấn lập 30 tỉnh đã giúp bộ máy thống nhất, loại bỏ tầng nấc trung gian cồng kềnh. Bên cạnh đó, quy chế Hồi tỵ thời Minh Mạng cấm quan lại làm việc tại quê hương và chung cơ quan với người thân đã ngăn chặn hiệu quả nạn bè phái, tham nhũng.",
-        "layer3Significance": "Những kinh nghiệm này đang được vận dụng trực tiếp vào công cuộc tinh gọn bộ máy và phòng chống tham nhũng, tiêu cực tại Việt Nam hiện nay."
+        "layer1Keyword": "Vương quốc Xiêm giữ được nền độc lập trước làn sóng thực dân phương Tây nhờ kết hợp chặt chẽ cải cách tự cường bên trong với đường lối ngoại giao mềm dẻo bên ngoài.",
+        "layer2Evidence": "Dưới thời vua Rama IV và Rama V, Xiêm chủ động mở cửa, cải cách toàn diện hành chính, kinh tế, giáo dục, xóa bỏ nô lệ theo mô hình phương Tây để tăng thực lực quốc gia. Đồng thời, triều đình tận dụng vị trí \"vùng đệm\" giữa Anh và Pháp, khéo léo nhượng một số vùng đất phụ thuộc để bảo toàn chủ quyền lãnh thổ cốt lõi.",
+        "layer3Significance": "Thành công đó đưa Xiêm phát triển theo con đường tư bản chủ nghĩa và chứng minh mất nước không phải định mệnh tất yếu nếu biết cải cách hợp thời đại."
       }
     },
-    "oneLineHook": "Ba cuộc cải cách lớn trước 1858 đều nhằm tập trung quyền lực về trung ương và chấn chỉnh kỷ cương bộ máy nhà nước.",
-    "memoryFormula": "Hồ Quý Ly (Tiền giấy, Hạn điền – Thất bại) → Lê Thánh Tông (6 Bộ, 13 Đạo, Hồng Đức) → Minh Mạng (30 tỉnh, Hồi tỵ).",
     "cheatSheet": {
       "corePoints": [
-        "{{Hồ Quý Ly}} phát hành tiền giấy ({{1396}}), {{Hạn điền (1397)}}, {{Hạn nô (1401)}}, trọng chữ Nôm nhưng vội vã gây {{mất lòng dân}}.",
-        "{{Lê Thánh Tông}} lập {{Lục bộ – Lục khoa – Lục tự}}, chia 12 đạo (1466) → {{13 đạo thừa tuyên (1471)}}, {{Lộc điền – Quân điền}} và {{Luật Hồng Đức (1483)}}.",
-        "{{Minh Mạng}} lập {{Nội các (1829)}}, {{Cơ mật viện (1834)}}, xóa tổng trấn chia {{30 tỉnh}} và phủ Thừa Thiên ({{1831–1832}}).",
-        "Triều Nguyễn áp dụng nghiêm {{quy chế Hồi tỵ}} để cắt đứt mạng lưới bè phái, tham nhũng địa phương."
+        "Trình tự xâm lược: {{ĐNA hải đảo}} bị đánh trước từ TK XVI ({{1511 Ma-lắc-ca}}, Phi-líp-pin, In-đô-nê-xi-a) vì giàu hương liệu & tuyến biển; {{ĐNA lục địa}} từ TK XIX (Mi-an-ma, 3 nước Đông Dương).",
+        "Chính sách cai trị: Chính trị dùng {{\"chia để trị\"}} và duy trì PK bản xứ làm công cụ; Kinh tế vơ vét nguyên liệu; Văn hóa {{ngu dân}} (VN 1926 >90% mù chữ), đầu độc rượu cồn – thuốc phiện.",
+        "Cải cách ở Xiêm: Vua {{Rama IV}} (1851–1868) mở cửa và {{Rama V}} (1868–1910) hiện đại hóa chính phủ, xóa lao dịch – nô lệ ({{Luật việc làm}}), cải cách giáo dục theo phương Tây.",
+        "Nhờ nội lực cải cách kết hợp ngoại giao {{\"vùng đệm\"}} giữa Anh – Pháp (cắt đất phụ thuộc giữ chủ quyền), Xiêm là {{nước duy nhất ở ĐNA}} không thành thuộc địa."
       ],
       "examPatterns": [
-        "So sánh cải cách hành chính thời Lê Thánh Tông và thời Minh Mạng (kèm 3 nguyên nhân khác biệt).",
-        "Lý giải vì sao cải cách của Hồ Quý Ly mang tư tưởng tiến bộ nhưng vẫn thất bại trước nhà Minh.",
-        "Rút ra bài học quản trị bộ máy và chống tham nhũng cho Việt Nam hiện nay."
+        "Vì sao Xiêm là nước duy nhất ở Đông Nam Á không bị biến thành thuộc địa? Từ đó làm rõ nhận định \"xâm lược là tất yếu nhưng mất nước không phải tất yếu\".",
+        "So sánh nguyên nhân cải cách ở Xiêm thành công trong khi cải cách ở Việt Nam nửa sau thế kỷ XIX thất bại."
       ]
     },
     "visualFlow": [
       {
         "step": "01",
-        "phase": "Bối cảnh (Input)",
-        "headline": "Khủng hoảng hoặc phân quyền địa phương",
-        "detail": "Cuối Trần suy thoái; đầu Lê sơ cồng kềnh; đầu Nguyễn phân quyền Bắc – Nam."
+        "phase": "Bối cảnh",
+        "headline": "Phương Tây xâm nhập khi PK suy thoái",
+        "detail": "Thương điếm, truyền giáo dọn đường; đánh hải đảo (1511 Ma-lắc-ca) trước rồi tới lục địa (TK XIX)."
       },
       {
         "step": "02",
-        "phase": "Quyết sách (Process)",
-        "headline": "Tái cơ cấu trung ương và địa phương",
-        "detail": "Tăng quyền trực tiếp cho vua, phân định rạch ròi cơ quan hành pháp và giám sát."
+        "phase": "Nước đi / Nội dung",
+        "headline": "Ách cai trị \"Chia để trị\" & Ngu dân",
+        "detail": "Thâu tóm quyền lực, vơ vét tài nguyên, kìm hãm giáo dục (>90% mù chữ) ở các thuộc địa."
       },
       {
         "step": "03",
-        "phase": "Bước ngoặt (Pivot)",
-        "headline": "Luật hóa công vụ và chống lạm quyền",
-        "detail": "Ban hành Luật Hồng Đức (1483), chia 30 tỉnh (1831–1832) và áp dụng Hồi tỵ."
+        "phase": "Bước ngoặt",
+        "headline": "Cải cách Rama IV – Rama V ở Xiêm",
+        "detail": "Mở cửa, lập bộ máy hiện đại, xóa nô lệ, du học Âu–Mỹ và ngoại giao \"vùng đệm\" Anh – Pháp."
       },
       {
         "step": "04",
-        "phase": "Kết cục (Output)",
-        "headline": "Bộ máy tập quyền đạt đỉnh cao hiệu lực",
-        "detail": "Lê Thánh Tông và Minh Mạng thành công rực rỡ; riêng Hồ Quý Ly thất bại năm 1407."
+        "phase": "Kết quả / Ý nghĩa",
+        "headline": "Xiêm giữ độc lập, đi lên TBCN",
+        "detail": "Hầu hết ĐNA mất nước đầu TK XX; riêng Xiêm giữ chủ quyền nhờ cải cách đồng bộ từ trên xuống."
       }
     ]
   },
   {
     "id": "lesson-11-6",
     "code": "11.6",
+    "lessonNumber": 6,
+    "chapterNumber": 3,
     "grade": "11",
-    "topicId": "topic-11-vn",
-    "topicTitle": "Bảo vệ Tổ quốc, Cải cách & Chủ quyền Biển Đông",
+    "examScopes": [
+      "CUM_2702",
+      "11"
+    ],
+    "topicId": "topic-11-cd3",
+    "topicTitle": "Chủ đề 3: Quá trình giành độc lập dân tộc của các quốc gia Đông Nam Á",
     "order": 6,
-    "title": "Lịch sử bảo vệ chủ quyền, các quyền và lợi ích hợp pháp của Việt Nam ở Biển Đông",
-    "wordCount": 537,
+    "title": "Bài 6: Hành trình đi đến độc lập dân tộc ở Đông Nam Á",
+    "wordCount": 490,
     "estimatedMinutes": 8,
-    "step1Overview": "Biển Đông không chỉ là kho tài nguyên khổng lồ mà còn là lá chắn an ninh hướng biển của Việt Nam.\nTừ thế kỷ XVII, Nhà nước Việt Nam đã là chủ thể đầu tiên chiếm hữu thực sự và hòa bình đối với hai quần đảo Hoàng Sa, Trường Sa.\nNgày nay, Việt Nam kết hợp chứng cứ lịch sử với Luật Biển UNCLOS 1982 để bảo vệ chủ quyền bằng biện pháp hòa bình.",
+    "oneLineHook": "Đông Nam Á đấu tranh qua ba giai đoạn giành lại độc lập, sau đó khắc phục hậu quả thuộc địa để phát triển.",
+    "memoryFormula": "Chống xâm lược ban đầu → 3 Giai đoạn độc lập (Cuối XIX–1920 · 1920–1945 [2 khuynh hướng, 1945 3 nước] · 1945–1975 [Bru-nây 1984]) → Hậu quả thuộc địa (VN chia 3 kỳ) & Tái thiết.",
+    "step1Overview": "Ngay từ khi thực dân nổ súng xâm lược, nhân dân Đông Nam Á hải đảo và lục địa đã kháng chiến quyết liệt rồi phát triển qua ba giai đoạn đi tới độc lập dân tộc.\nNăm 1945, In-đô-nê-xi-a, Việt Nam, Lào chớp thời cơ Nhật đầu hàng giành độc lập; đến năm 1975 ba nước Đông Dương toàn thắng và năm 1984 Bru-nây độc lập.\nSau độc lập, các nước nỗ lực xóa bỏ hậu quả nặng nề của chế độ thực dân để tái thiết theo chiến lược công nghiệp hóa hoặc chuyển đổi sang kinh tế thị trường.",
     "step2CoreAxis": {
-      "context": "- Kinh tế: Tuyến hàng hải quốc tế nhộn nhịp, giàu hải sản, dầu khí, băng cháy.\n- Quốc phòng: Tạo chiều sâu phòng thủ bảo vệ dải đất hình chữ S.",
-      "policy": "- Thế kỷ XVII: Chúa Nguyễn lập Đội Hoàng Sa, Đội Bắc Hải ra khai thác, đo đạc.\n- Thế kỷ XIX: Vua Gia Long, Minh Mạng cắm mốc, dựng miếu, ghi chép vào Châu bản.\n- Hiện đại: Giải quyết tranh chấp hòa bình trên cơ sở UNCLOS 1982, DOC và COC.",
-      "turningPoint": "- Thế kỷ XVII–XIX: Chiếm hữu thực sự khi hai quần đảo chưa thuộc chủ quyền quốc gia nào.\n- 1982 & 2012: Công ước UNCLOS 1982 và Luật Biển Việt Nam 2012.",
-      "outcome": "- Khẳng định vững chắc chủ quyền không thể chối cãi tại Hoàng Sa, Trường Sa.\n- Bảo vệ môi trường hòa bình, ổn định để phát triển kinh tế biển bền vững."
+      "context": "- Kháng chiến chống xâm lược sôi nổi: Hải đảo có vương triều Hồi giáo, Đi-pô-nê-gô-rô ở Gia-va (In-đô-nê-xi-a), Phi-líp-pin (từ TK XVI); Lục địa có Mi-an-ma (6 thập kỷ đến 1885), Việt Nam (1858–1884), Cam-pu-chia (Xi-vô-tha, A-cha Xoa), Lào (sau 1893).\n- Giai đoạn 1 (cuối TK XIX – 1920): Ý thức hệ phong kiến/nông dân (VN, Lào, CPC) và xu hướng tư sản xuất hiện sớm ở Phi-líp-pin, In-đô-nê-xi-a, Mi-an-ma.",
+      "policy": "- Giai đoạn 2 (1920–1945): Phát triển đồng thời 2 khuynh hướng tư sản và vô sản với các đảng phái tiến bộ; năm 1945 Nhật hàng Đồng minh → In-đô-nê-xi-a, Việt Nam, Lào giành độc lập.\n- Giai đoạn 3 (1945–1975): Phi-líp-pin, Mi-an-ma, Ma-lai-xi-a, In-đô-nê-xi-a buộc thực dân trao trả độc lập; VN – Lào – CPC kháng chiến thắng Pháp, Mỹ (1975); Bru-nây độc lập (1/1/1984).",
+      "turningPoint": "- Ảnh hưởng thực dân: Tích cực cục bộ (gắn thị trường TG, một số hạ tầng, chữ viết); Tiêu cực nặng nề (\"chia để trị\" gây xung đột sắc tộc – biên giới, kinh tế lệ thuộc, văn hóa nô dịch).\n- Liên hệ Việt Nam (>80 năm Pháp thuộc): Bị chia 3 kỳ với 3 chế độ (Bắc bảo hộ, Trung nửa bảo hộ, Nam thuộc địa), xóa tên nước trên bản đồ, kinh tế què quặt lệ thuộc, >90% dân số mù chữ.",
+      "outcome": "- Tái thiết: Nhóm 5 nước sáng lập ASEAN đi từ CNH thay thế nhập khẩu sang CNH hướng về xuất khẩu; 3 nước Đông Dương chuyển sang kinh tế thị trường từ cuối thập niên 1980.\n- Các nước khác: Bru-nây (độc lập 1/1/1984, mạnh dầu mỏ, GDP/người 2021 đạt 31.723 USD); Mi-an-ma (quân sự cầm quyền từ 1960s, cải cách 2011 còn bất ổn); Đông Ti-mo (độc lập 2002)."
     },
     "step3DeepAnalysis": {
       "capCum": {
-        "nature": "- Tính hợp pháp quốc tế: Việt Nam đáp ứng đủ nguyên tắc \"chiếm hữu thực sự, liên tục, hòa bình và công khai\" từ khi đất vô chủ.\n- Pháp và các chính quyền Việt Nam sau này đều kế thừa liên tục việc quản lý hành chính.",
-        "leadershipArt": "- Kết hợp nhuần nhuyễn \"cương\" (kiên quyết giữ đảo, phản đối vi phạm) và \"nhu\" (đối thoại, thượng tôn luật pháp quốc tế).",
-        "significance": "- Bảo vệ không gian sinh tồn, khẳng định trách nhiệm của Việt Nam với tự do hàng hải khu vực."
+        "nature": "- Những chuyển biến tích cực thời thuộc địa (cầu cảng, đồn điền, đường sắt) thực chất chỉ là hệ quả phụ phục vụ mục tiêu khai thác, vơ vét thuộc địa của chính quốc.",
+        "leadershipArt": "- Bước chuyển sang giai đoạn 1920–1945 đánh dấu sự trưởng thành về tổ chức chính đảng và kết hợp linh hoạt đấu tranh hòa bình với đấu tranh vũ trang chớp thời cơ 1945.",
+        "significance": "- Thắng lợi giải phóng dân tộc ở Đông Nam Á góp phần làm tan rã hệ thống thuộc địa của chủ nghĩa thực dân cũ và mới trên thế giới."
       },
       "capTinh": {
-        "deepAnalysis": "- Phân biệt pháp lý UNCLOS 1982: Nội thủy và Lãnh hải (12 hải lý) thuộc Chủ quyền tuyệt đối; Vùng đặc quyền kinh tế EEZ (200 hải lý) và Thềm lục địa thuộc Quyền chủ quyền (độc quyền tài nguyên nhưng cho tàu thuyền đi lại hòa bình).",
-        "contemporaryLink": "- Giai đoạn 2024–2026, học sinh cần nắm chắc chứng cứ pháp lý để đấu tranh phản bác luận điệu xuyên tạc chủ quyền trên không gian mạng và hướng tới kinh tế biển xanh."
+        "deepAnalysis": "- Sự phân hóa tốc độ tái thiết giữa nhóm ASEAN-5 và 3 nước Đông Dương bắt nguồn từ bối cảnh lịch sử: Việt Nam, Lào, Cam-pu-chia phải trải qua 30 năm chiến tranh chống Pháp – Mỹ (1945–1975).",
+        "contemporaryLink": "- Sau thống nhất (1976), Việt Nam vượt qua khủng hoảng 10 năm đầu (1976–1986) bằng đường lối Đổi mới tại Đại hội VI (12/1986), đạt thành tựu to lớn qua 40 năm phát triển."
       }
     },
     "step4BaremTraps": {
       "keywords": [
-        "Tuyến hàng hải huyết mạch Ấn Độ Dương – Thái Bình Dương",
-        "Đội Hoàng Sa & Đội Bắc Hải (Chúa Nguyễn, TK XVII)",
-        "Châu bản triều Nguyễn & Đại Nam thực lục (TK XIX)",
-        "Nguyên tắc chiếm hữu thực sự – liên tục – hòa bình",
-        "Công ước UNCLOS 1982 & Luật Biển Việt Nam 2012",
-        "Chủ quyền (Nội thủy, Lãnh hải 12 hải lý)",
-        "Quyền chủ quyền (EEZ 200 hải lý, Thềm lục địa)",
-        "Tuyên bố DOC (2002) & Bộ Quy tắc ứng xử COC"
+        "Khởi nghĩa Đi-pô-nê-gô-rô (In-đô-nê-xi-a)",
+        "Hai khuynh hướng tư sản và vô sản (1920–1945)",
+        "In-đô-nê-xi-a, Việt Nam, Lào giành độc lập (1945)",
+        "Bru-nây độc lập (1/1/1984) & Đông Ti-mo (2002)",
+        "Chia Việt Nam thành 3 kỳ (Bắc bảo hộ, Trung nửa bảo hộ, Nam thuộc địa)",
+        "Công nghiệp hóa thay thế nhập khẩu",
+        "Công nghiệp hóa hướng về xuất khẩu",
+        "Chuyển đổi sang nền kinh tế thị trường (cuối thập niên 1980)"
       ],
       "traps": [
         {
-          "mistake": "Đánh đồng \"Chủ quyền\" và \"Quyền chủ quyền\" trên toàn bộ vùng biển 200 hải lý.",
-          "correction": "Chủ quyền chỉ áp dụng tới Lãnh hải (12 hải lý); vùng EEZ 200 hải lý và Thềm lục địa là Quyền chủ quyền.",
-          "whyImportant": "Nhầm khái niệm luật biển quốc tế sẽ mất trọn vẹn điểm phân tích pháp lý (0,5đ–0,75đ)."
+          "mistake": "Sai: Đánh giá chế độ thực dân phương Tây mang lại tác động tích cực và tiêu cực ngang bằng nhau ở Đông Nam Á.",
+          "correction": "Đúng: Hậu quả tiêu cực là cơ bản, bao trùm và nặng nề trên mọi lĩnh vực; các yếu tố tích cực chỉ mang tính cục bộ nhằm phục vụ khai thác thuộc địa.",
+          "whyImportant": "Sai quan điểm đánh giá bản chất chủ nghĩa thực dân sẽ mất điểm lập luận câu liên hệ."
         },
         {
-          "mistake": "Chỉ kể sự kiện thời hiện đại mà bỏ quên chứng cứ thời Chúa Nguyễn – Triều Nguyễn.",
-          "correction": "Chứng cứ thế kỷ XVII–XIX mới là gốc rễ chứng minh nguyên tắc chiếm hữu đầu tiên khi vô chủ.",
-          "whyImportant": "Thiếu giai đoạn phong kiến sẽ làm đứt gãy tính liên tục của lập luận lịch sử."
+          "mistake": "Sai: Nhầm lẫn chế độ cai trị 3 kỳ của Pháp ở Việt Nam (ghi cả 3 kỳ đều là thuộc địa hoặc đều là bảo hộ).",
+          "correction": "Đúng: Bắc Kỳ là xứ bảo hộ, Trung Kỳ là xứ nửa bảo hộ, Nam Kỳ là xứ thuộc địa; tên nước Việt Nam bị xóa trên bản đồ chính trị thế giới.",
+          "whyImportant": "Dẫn chứng liên hệ Việt Nam chuẩn SGK Lịch sử 11 trang Bài 6."
         }
       ]
     },
     "examApplication": {
-      "question": "Chứng minh Việt Nam có đầy đủ cơ sở lịch sử và pháp lý để khẳng định chủ quyền đối với hai quần đảo Hoàng Sa và Trường Sa.",
+      "question": "Nêu ảnh hưởng của chế độ thực dân đối với các thuộc địa Đông Nam Á và liên hệ thực tế Việt Nam.",
       "sampleParagraph": {
-        "layer1Keyword": "Việt Nam là quốc gia đầu tiên xác lập và thực thi chủ quyền liên tục, hòa bình đối với hai quần đảo Hoàng Sa và Trường Sa.",
-        "layer2Evidence": "Về lịch sử, từ thế kỷ XVII các chúa Nguyễn đã lập Đội Hoàng Sa, Đội Bắc Hải ra đo đạc, cắm mốc; đến triều Nguyễn việc quản lý được ghi nhận rõ trong Châu bản và Đại Nam thực lục. Về pháp lý, quyền quản lý này được chính quyền Pháp và các nhà nước Việt Nam tiếp nối liên tục, phù hợp với nguyên tắc thụ đắc lãnh thổ và Công ước UNCLOS 1982.",
-        "layer3Significance": "Hệ thống bằng chứng xác thực đó là cơ sở vững chắc để Việt Nam kiên trì bảo vệ chủ quyền bằng biện pháp hòa bình."
+        "layer1Keyword": "Hơn bốn thế kỷ thống trị của chủ nghĩa thực dân phương Tây tuy tạo ra vài biến đổi hạ tầng cục bộ nhưng đã để lại hậu quả kìm hãm hết sức nặng nề cho Đông Nam Á và Việt Nam.",
+        "layer2Evidence": "Chính sách \"chia để trị\" khoét sâu xung đột sắc tộc, biên giới; kinh tế què quặt lệ thuộc chính quốc; văn hóa bị nô dịch. Tại Việt Nam, hơn 80 năm Pháp cai trị đã chia đất nước thành 3 kỳ (Bắc bảo hộ, Trung nửa bảo hộ, Nam thuộc địa), xóa tên Việt Nam trên bản đồ thế giới và làm hơn 90% dân số mù chữ.",
+        "layer3Significance": "Nhận rõ di hại đó giúp các quốc gia Đông Nam Á kiên trì đoàn kết dân tộc và xây dựng nền kinh tế độc lập, tự chủ sau khi giành chính quyền."
       }
     },
-    "oneLineHook": "Việt Nam nắm giữ đầy đủ bằng chứng lịch sử liên tục từ thế kỷ XVII và cơ sở pháp lý UNCLOS 1982 tại Biển Đông.",
-    "memoryFormula": "Địa-chiến lược (Huyết mạch) → Lịch sử (Đội Hoàng Sa, Châu bản) → Pháp lý (UNCLOS 1982, Luật Biển 2012) → Hòa bình (DOC/COC).",
     "cheatSheet": {
       "corePoints": [
-        "Biển Đông là {{tuyến hàng hải huyết mạch}} nối Ấn Độ Dương – Thái Bình Dương và {{tuyến phòng thủ}} hướng biển.",
-        "Từ thế kỷ XVII, Chúa Nguyễn lập {{Đội Hoàng Sa, Bắc Hải}} xác lập chủ quyền {{liên tục, hòa bình}}.",
-        "Triều Nguyễn ghi nhận chính thức việc thực thi chủ quyền trong {{Châu bản}} và {{Đại Nam thực lục}}.",
-        "Theo {{UNCLOS 1982}}, phải phân biệt rõ {{Chủ quyền}} (12 hải lý) với {{Quyền chủ quyền}} (EEZ 200 hải lý)."
+        "3 giai đoạn giành độc lập: {{Cuối XIX–1920}} (phong kiến + tư sản sớm) → {{1920–1945}} (song song tư sản & vô sản; 1945 {{In-đô-nê-xi-a, VN, Lào}} độc lập) → {{1945–1975}} (Đông Dương thắng Pháp–Mỹ; {{Bru-nây 1984}}).",
+        "Hậu quả thực dân: Tích cực chỉ {{mang tính cục bộ}} (hạ tầng khai thác, gắn thị trường); Tiêu cực nặng nề ({{\"chia để trị\"}} gây xung đột sắc tộc – biên giới, kinh tế lệ thuộc, ngu dân).",
+        "Liên hệ Việt Nam (>80 năm Pháp thuộc): Chia 3 xứ ({{Bắc bảo hộ, Trung nửa bảo hộ, Nam thuộc địa}}), xóa tên nước, kinh tế lạc hậu mất cân đối, {{hơn 90% dân số mù chữ}}.",
+        "Tái thiết: Nhóm {{5 nước sáng lập ASEAN}} đi từ {{CNH thay thế nhập khẩu}} sang {{CNH hướng về xuất khẩu}}; 3 nước Đông Dương chuyển sang {{kinh tế thị trường}} cuối thập niên 1980."
       ],
       "examPatterns": [
-        "Chứng minh Việt Nam có đầy đủ cơ sở lịch sử và pháp lý đối với Hoàng Sa và Trường Sa.",
-        "Phân biệt \"Chủ quyền\" và \"Quyền chủ quyền\" theo Công ước Luật Biển UNCLOS 1982.",
-        "Phân tích chủ trương giải quyết tranh chấp bằng biện pháp hòa bình và trách nhiệm thế hệ trẻ."
+        "Trình bày ba giai đoạn phát triển của cuộc đấu tranh giành độc lập dân tộc ở Đông Nam Á.",
+        "Phân tích ảnh hưởng hai mặt của chế độ thực dân ở Đông Nam Á và liên hệ hậu quả hơn 80 năm Pháp cai trị Việt Nam.",
+        "Khái quát con đường tái thiết, phát triển của Việt Nam từ sau thống nhất (1976) đến nay."
       ]
     },
     "visualFlow": [
       {
         "step": "01",
-        "phase": "Bối cảnh (Input)",
-        "headline": "Vị trí địa – chiến lược sống còn",
-        "detail": "Biển Đông giàu tài nguyên dầu khí, hải sản và án ngữ tuyến giao thương toàn cầu."
+        "phase": "Bối cảnh",
+        "headline": "Kháng chiến chống xâm lược đầu tiên",
+        "detail": "Đi-pô-nê-gô-rô (Gia-va), Mi-an-ma 60 năm, Việt Nam (1858–1884), Cam-pu-chia, Lào nổi dậy."
       },
       {
         "step": "02",
-        "phase": "Quyết sách (Process)",
-        "headline": "Nhà nước phong kiến xác lập chủ quyền sớm",
-        "detail": "Chúa Nguyễn lập Đội Hoàng Sa; vua Minh Mạng sai thủy quân cắm mốc, vẽ bản đồ."
+        "phase": "Nước đi / Nội dung",
+        "headline": "Ba chặng đường giải phóng dân tộc",
+        "detail": "Từ PK/tư sản sớm (đến 1920) sang song hành tư sản – vô sản (1920–1945) và toàn thắng (1945–1984)."
       },
       {
         "step": "03",
-        "phase": "Bước ngoặt (Pivot)",
-        "headline": "Pháp lý hóa theo chuẩn mực quốc tế",
-        "detail": "Phê chuẩn UNCLOS 1982 (1994) và ban hành Luật Biển Việt Nam (2012)."
+        "phase": "Bước ngoặt",
+        "headline": "Xóa di hại \"Chia để trị\" & Lệ thuộc",
+        "detail": "Khắc phục chia cắt (như 3 kỳ ở VN), nghèo đói, >90% mù chữ và xung đột sắc tộc hậu thuộc địa."
       },
       {
         "step": "04",
-        "phase": "Kết cục (Output)",
-        "headline": "Kiên định hòa bình nhưng không nhân nhượng",
-        "detail": "Giữ vững chủ quyền biển đảo, thúc đẩy DOC và Bộ Quy tắc ứng xử COC."
+        "phase": "Kết quả / Ý nghĩa",
+        "headline": "Tái thiết công nghiệp hóa & Đổi mới",
+        "detail": "ASEAN-5 hướng về xuất khẩu; Đông Dương chuyển sang kinh tế thị trường; Bru-nây (1984), Đông Ti-mo (2002)."
+      }
+    ]
+  },
+  {
+    "id": "lesson-11-7",
+    "code": "11.7",
+    "lessonNumber": 7,
+    "chapterNumber": 4,
+    "grade": "11",
+    "examScopes": [
+      "TRUONG_0601",
+      "11"
+    ],
+    "topicId": "topic-11-cd4",
+    "topicTitle": "Chủ đề 4: Chiến tranh bảo vệ Tổ quốc và chiến tranh giải phóng dân tộc (trước năm 1945)",
+    "order": 7,
+    "title": "Bài 7: Khái quát về chiến tranh bảo vệ Tổ quốc trong lịch sử Việt Nam",
+    "wordCount": 520,
+    "estimatedMinutes": 9,
+    "oneLineHook": "Án ngữ vị trí cửa ngõ, Việt Nam thắng ngoại xâm nhờ lòng dân và mưu lược, thua khi chủ quan mất đoàn kết.",
+    "memoryFormula": "Địa chiến lược (Ngã tư · Tiền tiêu · Cửa ngõ) → 6 Thắng lợi (938 · 981 · Lý 1075–1077 · Trần 3 lần · Xiêm 1785 · Thanh 1789) >< 3 Thất bại (Triệu 179 TCN · Minh 1406–1407 · Pháp 1858–1884).",
+    "step1Overview": "Nằm ở ngã tư giao thương Á – Âu – Đại Dương, là \"tiền tiêu\" Đông Nam Á và \"cửa ngõ\" Trung – Ấn, Việt Nam liên tục phải tiến hành chiến tranh bảo vệ Tổ quốc quyết định sự tồn vong dân tộc.\nQuân dân ta lập 6 thắng lợi tiêu biểu (938, 981, 1075–1077, 1258–1288, 1785, 1789) nhờ chính nghĩa, đoàn kết toàn dân và nghệ thuật quân sự sáng tạo.\nNgược lại, 3 cuộc kháng chiến thất bại (chống Triệu 179 TCN, chống Minh 1406–1407, chống Pháp 1858–1884) để lại bài học xương máu về cảnh giác, lòng dân và đường lối giữ nước.",
+    "step2CoreAxis": {
+      "context": "- Vị trí địa chiến lược: Ngã tư lục địa Á–Âu với Đại Dương, TBD với ẤĐD; liền kề Trung Quốc, án ngữ Biển Đông, cầu nối ĐNA lục địa – hải đảo (\"tiền tiêu\" phía bắc, \"cửa ngõ\" Trung–Ấn) → luôn bị nước lớn nhòm ngó.\n- Vai trò & Ý nghĩa: Quyết định sự tồn vong quốc gia, tác động lớn đến tiến trình lịch sử và quản lý đất nước; hun đúc truyền thống yêu nước, đoàn kết và tự hào dân tộc.",
+      "policy": "- Thắng lợi TK X–XI: Ngô Quyền đóng cọc Bạch Đằng diệt Lưu Hoằng Tháo (938, kết thúc >1000 năm Bắc thuộc); Lê Hoàn thắng Tống ở Bạch Đằng (981); Lý Thường Kiệt (1069 đánh Chăm-pa → 10/1075 \"Tiên phát chế nhân\" đánh Ung–Khâm–Liêm → phòng tuyến bờ Nam Như Nguyệt → xuân 1077 đánh úp bờ Bắc → giảng hòa).\n- Thắng lợi TK XIII & XVIII: Nhà Trần 3 lần thắng Mông – Nguyên bằng kế \"thanh dã\" (Đông Bộ Đầu 1258; Hàm Tử–Chương Dương 1285; cắt lương Vân Đồn & Bạch Đằng 1288); Tây Sơn thắng Xiêm ở Rạch Gầm – Xoài Mút (19/1/1785) và Quang Trung lên ngôi (12/1788) đại thắng 29 vạn quân Thanh ở Ngọc Hồi – Đống Đa (Tết Kỷ Dậu 1789).",
+      "turningPoint": "- Nguyên nhân thắng lợi: Chủ quan gồm yêu nước bất khuất, tính chính nghĩa, đoàn kết toàn dân (triều đình – tướng sĩ – nhân dân) và đường lối – nghệ thuật quân sự sáng tạo; Khách quan do địch hành quân xa, lạ địa hình/thủy thổ, thiếu lương.\n- Ba cuộc kháng chiến thất bại: An Dương Vương thua Triệu Đà (179 TCN); nhà Hồ thua Minh (1406–1407, Đa Bang – Tây Đô, bị bắt ở Kỳ La 6/1407); nhà Nguyễn thua Pháp (1/9/1858 Đà Nẵng → Nhâm Tuất 1862, Giáp Tuất 1874, Hác-măng 1883, Pa-tơ-nốt 1884).",
+      "outcome": "- Nguyên nhân thất bại: Âu Lạc chủ quan, trúng kế nội gián, chia rẽ nội bộ; Nhà Hồ mất lòng dân (cải cách bất cập, phế vua Trần) và quá nặng phòng thủ thành lũy – quân chính quy.\n- Triều Nguyễn thất bại vì Pháp hơn hẳn một phương thức sản xuất (TBCN > PK), chế độ khủng hoảng bảo thủ không canh tân, thiếu quyết tâm, cầu hòa và ngăn cản phong trào nhân dân."
+    },
+    "step3DeepAnalysis": {
+      "capCum": {
+        "nature": "- Chiến tranh bảo vệ Tổ quốc diễn ra khi đất nước đang có chính quyền độc lập tự chủ, mang tính chính nghĩa tự vệ nên quy tụ được sức mạnh chiến tranh nhân dân.",
+        "leadershipArt": "- Đỉnh cao nghệ thuật từng thời kỳ: Cọc ngầm & nghi binh (938, 981); Chủ động tiến công – phòng ngự – bàn hòa (1075–1077); Thanh dã & cắt lương (1258–1288); Thần tốc, táo bạo, bất ngờ (1785, 1789).",
+        "significance": "- Không chỉ giữ vững độc lập Đại Việt mà còn có tầm vóc quốc tế, như nhà Trần chặn đứng làn sóng Mông – Nguyên sang Nhật Bản và Đông Nam Á."
+      },
+      "capTinh": {
+        "deepAnalysis": "- Đối sánh nhà Nguyễn (1858–1884) với Lý – Trần (TK XI–XIII): Kẻ thù Pháp khác hẳn phương thức sản xuất là khó khăn khách quan, nhưng việc không cố kết nhân tâm và đường lối cầu hòa mới là nguyên nhân chủ quan quyết định gây mất nước.",
+        "contemporaryLink": "- Tư tưởng chủ động phòng vệ và kết thúc chiến tranh bằng hòa bình thời Lý được kế thừa trong đường lối bảo vệ Tổ quốc \"từ sớm, từ xa\" và đối ngoại đa phương hóa, giải quyết tranh chấp hòa bình hôm nay."
+      }
+    },
+    "step4BaremTraps": {
+      "keywords": [
+        "Vị trí địa chiến lược (\"tiền tiêu\", \"cửa ngõ\")",
+        "Quyết định sự tồn vong của quốc gia",
+        "Chiến thắng Bạch Đằng (938, 981, 1288)",
+        "Kế sách \"Tiên phát chế nhân\" (10/1075)",
+        "Phòng tuyến bờ Nam sông Như Nguyệt & phản công bờ Bắc (xuân 1077)",
+        "Kế sách \"thanh dã\" (vườn không nhà trống) & Vân Đồn (2/1288)",
+        "Rạch Gầm – Xoài Mút (19/1/1785)",
+        "Ngọc Hồi – Đống Đa (Tết Kỷ Dậu 1789)",
+        "Thành Đa Bang & cửa biển Kỳ La (1406–1407)",
+        "Hiệp ước Nhâm Tuất (1862) đến Pa-tơ-nốt (1884)"
+      ],
+      "traps": [
+        {
+          "mistake": "Sai: Ghi nhà Lý chinh phạt Chăm-pa cùng năm 1075 hoặc đắp phòng tuyến ở bờ Bắc sông Như Nguyệt.",
+          "correction": "Đúng: Năm 1069 nhà Lý đánh Chăm-pa phá thế gọng kìm phía Nam trước; 10/1075 đánh Ung–Khâm–Liêm; rút về đắp phòng tuyến bờ Nam sông Như Nguyệt; xuân 1077 vượt sông đánh úp doanh trại Tống ở bờ Bắc rồi chủ động giảng hòa.",
+          "whyImportant": "Chuẩn hóa tuyệt đối trình tự thời gian và không gian bờ Nam – bờ Bắc sông Như Nguyệt."
+        },
+        {
+          "mistake": "Sai: Xếp Khởi nghĩa Lam Sơn (1418–1427) vào Bài 7 (Chiến tranh bảo vệ Tổ quốc).",
+          "correction": "Đúng: Khởi nghĩa Lam Sơn thuộc Bài 8 (Khởi nghĩa và chiến tranh giải phóng dân tộc) vì nổ ra khi Đại Việt đã mất độc lập dưới 20 năm đô hộ của nhà Minh.",
+          "whyImportant": "Đưa nhầm dẫn chứng Lam Sơn vào câu hỏi kháng chiến bảo vệ Tổ quốc sẽ bị gạch cả ý."
+        },
+        {
+          "mistake": "Sai: Ghi Quang Trung lên ngôi tháng 12/1789 hoặc đại thắng quân Thanh vào Tết Kỷ Dậu 1780.",
+          "correction": "Đúng: Nguyễn Huệ lên ngôi Hoàng đế Quang Trung tháng 12/1788 (22/12/1788 DL = 25/11/1788 ÂL) và đại thắng Ngọc Hồi – Đống Đa vào Tết Kỷ Dậu 1789.",
+          "whyImportant": "Sửa triệt để lỗi gõ nhầm mốc năm trong tài liệu thô."
+        }
+      ]
+    },
+    "examApplication": {
+      "question": "Chứng minh tính chủ động của nhà Lý trong kháng chiến chống Tống (1075–1077) và liên hệ chính sách đối ngoại Việt Nam hiện nay.",
+      "sampleParagraph": {
+        "layer1Keyword": "Tính chủ động là nét đặc sắc xuyên suốt cuộc kháng chiến chống Tống (1075–1077) dưới sự chỉ huy của Thái úy Lý Thường Kiệt từ khâu phòng vệ, phản công đến kết thúc chiến tranh.",
+        "layer2Evidence": "Sau khi yên mặt Nam (1069), tháng 10/1075 Lý Thường Kiệt thực hiện \"Tiên phát chế nhân\" đánh phá kho tàng địch ở Ung – Khâm – Liêm Châu, rút về đắp phòng tuyến bờ Nam sông Như Nguyệt, rồi xuân 1077 vượt sông đánh úp doanh trại Tống ở bờ Bắc và chủ động đề nghị giảng hòa để tránh hao tổn xương máu.",
+        "layer3Significance": "Tinh thần hòa bình và chủ động đó được Đảng ta phát huy qua đường lối đối ngoại độc lập tự chủ, đa phương hóa và chiến lược bảo vệ Tổ quốc từ sớm, từ xa."
+      }
+    },
+    "cheatSheet": {
+      "corePoints": [
+        "Vị trí {{địa chiến lược}}: Ngã tư Á–Âu–Đại Dương, án ngữ Biển Đông, {{\"tiền tiêu\"}} ĐNA phía bắc và {{\"cửa ngõ\"}} Trung–Ấn → chiến tranh BVTQ quyết định {{sự tồn vong quốc gia}}.",
+        "Chống Tống thời Lý: {{1069}} yên mặt Chăm-pa → {{10/1075}} {{\"Tiên phát chế nhân\"}} đánh Ung–Khâm–Liêm → phòng tuyến {{bờ Nam sông Như Nguyệt}} → xuân {{1077}} đánh úp {{bờ Bắc}} → chủ động giảng hòa.",
+        "Thắng lợi tiêu biểu khác: {{938}} & {{981}} (cọc Bạch Đằng); 3 lần Trần 1258–1288 (kế {{\"thanh dã\"}}, cắt lương {{Vân Đồn}}, {{Bạch Đằng 1288}}); Tây Sơn thắng {{Rạch Gầm – Xoài Mút (19/1/1785)}} & {{Ngọc Hồi – Đống Đa (Tết Kỷ Dậu 1789)}}.",
+        "3 thất bại & căn nguyên: Triệu {{179 TCN}} (chủ quan, nội gián); Minh {{1406–1407}} (mất lòng dân, nặng phòng thủ {{Đa Bang}}); Pháp {{1858–1884}} (Pháp hơn PTSX, Nguyễn bảo thủ, cầu hòa từ {{Nhâm Tuất}} đến {{Pa-tơ-nốt}})."
+      ],
+      "examPatterns": [
+        "Phân tích nét độc đáo về nghệ thuật quân sự của các cuộc kháng chiến thắng lợi từ thế kỷ X đến thế kỷ XVIII.",
+        "Chứng minh tính chủ động trong kháng chiến chống Tống (1075–1077) và liên hệ đường lối đối ngoại hiện nay.",
+        "So sánh sự khác biệt về kẻ thù, tiềm lực và đường lối giữa kháng chiến chống Pháp thời Nguyễn (1858–1884) với thời Lý – Trần."
+      ]
+    },
+    "visualFlow": [
+      {
+        "step": "01",
+        "phase": "Bối cảnh",
+        "headline": "Địa bàn \"Tiền tiêu\" & \"Cửa ngõ\"",
+        "detail": "Ngã tư Á–Âu–Đại Dương, liền kề Trung Quốc, án ngữ Biển Đông nên thường xuyên bị xâm lược."
+      },
+      {
+        "step": "02",
+        "phase": "Nước đi / Nội dung",
+        "headline": "6 Cuộc kháng chiến thắng lợi (938–1789)",
+        "detail": "Bạch Đằng (938, 981, 1288), Tiên phát – Như Nguyệt (1075–1077), Thanh dã, Rạch Gầm (1785), Đống Đa (1789)."
+      },
+      {
+        "step": "03",
+        "phase": "Bước ngoặt",
+        "headline": "3 Cuộc kháng chiến thất bại",
+        "detail": "Âu Lạc (179 TCN, chủ quan), Nhà Hồ (1406–1407, mất lòng dân), Nhà Nguyễn (1858–1884, bảo thủ cầu hòa)."
+      },
+      {
+        "step": "04",
+        "phase": "Kết quả / Ý nghĩa",
+        "headline": "Chính nghĩa, Đoàn kết & Giữ nước từ sớm",
+        "detail": "Khẳng định thế trận lòng dân và nghệ thuật lấy nhỏ thắng lớn là cội nguồn giữ độc lập."
+      }
+    ]
+  },
+  {
+    "id": "lesson-11-8",
+    "code": "11.8",
+    "lessonNumber": 8,
+    "chapterNumber": 4,
+    "grade": "11",
+    "examScopes": [
+      "TRUONG_0601",
+      "11"
+    ],
+    "topicId": "topic-11-cd4",
+    "topicTitle": "Chủ đề 4: Chiến tranh bảo vệ Tổ quốc và chiến tranh giải phóng dân tộc (trước năm 1945)",
+    "order": 8,
+    "title": "Bài 8: Một số cuộc khởi nghĩa và chiến tranh giải phóng trong lịch sử Việt Nam (từ thế kỷ III TCN đến cuối thế kỷ XIX)",
+    "wordCount": 520,
+    "estimatedMinutes": 9,
+    "oneLineHook": "Khi mất nước hay bị áp bức, dân tộc Việt vùng lên qua khởi nghĩa Bắc thuộc, toàn thắng ở Lam Sơn và Tây Sơn.",
+    "memoryFormula": "4 Khởi nghĩa Bắc thuộc (Trưng 40–43 · Triệu 248 · Lý Bí 542 [Vạn Xuân 544] · Phùng Hưng 766 [Tống Bình]) → Lam Sơn (1418–1427, 3 chặng) → Tây Sơn (1771–1802, 4 chặng) → 3 Bài học.",
+    "step1Overview": "Suốt thời Bắc thuộc, các cuộc khởi nghĩa Hai Bà Trưng (40–43), Bà Triệu (248), Lý Bí (542–602, lập nước Vạn Xuân) và Phùng Hưng (chiếm thành Tống Bình) khẳng định ý chí quật cường giành tự chủ.\nThế kỷ XV, Khởi nghĩa Lam Sơn (1418–1427) của Lê Lợi – Nguyễn Trãi phát triển thành chiến tranh giải phóng toàn quốc, đánh tan quân Minh bằng \"vây thành diệt viện\" và tư tưởng nhân nghĩa.\nCuối thế kỷ XVIII, phong trào Tây Sơn lật đổ các tập đoàn Nguyễn – Trịnh – Lê đặt cơ sở thống nhất quốc gia, đồng thời đại phá quân Xiêm (1785) và quân Thanh (1789).",
+    "step2CoreAxis": {
+      "context": "- Thời Bắc thuộc: Hai Bà Trưng chống Đông Hán (40–43, xưng vương ở Mê Linh, hi sinh tại Hát Môn — mở đầu đấu tranh vũ trang); Bà Triệu chống Ngô (248, Cửu Chân – Thanh Hóa).\n- Lý Bí chống Lương (542), năm 544 lập nước Vạn Xuân (Triệu Quang Phục kế vị 550 đến đầu TK VII); Phùng Hưng chống Đường (766–791), chiếm thành Tống Bình (Hà Nội) làm tiền đề tự chủ đầu TK X.",
+      "policy": "- Khởi nghĩa Lam Sơn (1418–1427, chống ách đô hộ Minh từ 1407): GĐ 1418–1423 dựng cờ ở Lam Sơn, 3 lần rút lên Chí Linh, tạm hòa 1423.\n- GĐ 1424–1426 theo kế Nguyễn Chích chuyển vào Nghệ An, giải phóng Nghệ An – Thanh Hóa – Thuận Hóa rồi tiến ra Bắc; GĐ 1426–1427 thắng Tốt Động – Chúc Động (>5 vạn), Chi Lăng – Xương Giang (10/1427, diệt 15 vạn Liễu Thăng – Mộc Thạnh), Vương Thông nghị hòa rút quân (12/1427) → lập nhà Lê sơ.",
+      "turningPoint": "- Phong trào Tây Sơn (cuối TK XVIII, khi Lê–Trịnh Đàng Ngoài và Trương Phúc Loan Đàng Trong khủng hoảng): GĐ 1771–1777 chiếm Quy Nhơn (1773), diệt chúa Nguyễn (1777), Nguyễn Nhạc xưng đế ở thành Đồ Bàn — Bình Định cũ (nay thuộc Gia Lai) năm 1778.\n- GĐ 1777–1785 thắng Xiêm ở Rạch Gầm – Xoài Mút; GĐ 1786–1789 lật Trịnh – Lê xóa chia cắt, thắng Thanh ở Ngọc Hồi – Đống Đa (1789); GĐ 1789–1802 Quang Trung mất (1792), Quang Toản suy yếu, thất bại trước Nguyễn Ánh (1802).",
+      "outcome": "- Ba bài học lịch sử: (1) Vận động, tập hợp lực lượng (vai trò quyết định); (2) Xây dựng khối đại đoàn kết dân tộc (nền tảng, then chốt); (3) Nghệ thuật quân sự chiến tranh nhân dân, kết hợp quân sự – chính trị – ngoại giao – binh vận.\n- Giá trị hiện nay: Giữ ổn định chính trị – xã hội, củng cố quốc phòng bảo vệ chủ quyền và định hướng đối ngoại trước biến động thế giới."
+    },
+    "step3DeepAnalysis": {
+      "capCum": {
+        "nature": "- Lam Sơn mang tính chất chiến tranh giải phóng dân tộc chống ngoại bang đô hộ; Tây Sơn hội tụ cả đấu tranh giai cấp (lật PK cát cứ, đặt cơ sở thống nhất) lẫn bảo vệ độc lập dân tộc.",
+        "leadershipArt": "- Sức mạnh đại đoàn kết tỏa sáng qua Hội thề Lũng Nhai, đạo lý \"hòa nước sông chén rượu ngọt ngào\" (Lam Sơn) và hình ảnh Quang Trung cưỡi voi ở Nghệ An, đọc bài dụ tuyển quân ở Thanh Hóa.",
+        "significance": "- Tây Sơn là phong trào nông dân duy nhất thời phong kiến giành thắng lợi trên quy mô toàn quốc và lập nên vương triều tiến bộ."
+      },
+      "capTinh": {
+        "deepAnalysis": "- Phản biện chuẩn Barem: Quang Trung – Tây Sơn mới đặt cơ sở/nền móng thống nhất (vì nội bộ chia 3 vùng: Nguyễn Nhạc ở Nam Trung Bộ, Nguyễn Lữ ở Gia Định/Nam Bộ, Nguyễn Huệ từ Phú Xuân ra Bắc); thống nhất nhà nước hoàn thành năm 1802 và hành chính thời Minh Mạng (1831–1832).",
+        "contemporaryLink": "- Nghệ thuật \"thần tốc, táo bạo, bất ngờ\" (tuyển quân hội Tam Điệp 20/12/1788 ÂL = 15/01/1789 DL, giải phóng Thăng Long 5 ngày Tết) được Đảng kế thừa ở Tết Mậu Thân 1968 và 5 cánh quân (4 quân đoàn chủ lực + Đoàn 232) trong Chiến dịch Hồ Chí Minh (26–30/4/1975)."
+      }
+    },
+    "step4BaremTraps": {
+      "keywords": [
+        "Khởi nghĩa Hai Bà Trưng (40–43) & Bà Triệu (248)",
+        "Nhà nước Vạn Xuân (544, Lý Bí – Triệu Quang Phục)",
+        "Phùng Hưng chiếm thành Tống Bình",
+        "Kế sách Nguyễn Chích (chuyển vào Nghệ An)",
+        "Tốt Động – Chúc Động & Chi Lăng – Xương Giang (1426–1427)",
+        "Hội thề Lũng Nhai & Hội thề Đông Quan",
+        "Thành Đồ Bàn (Bình Định cũ, nay thuộc Gia Lai)",
+        "Đặt cơ sở cho sự nghiệp thống nhất quốc gia",
+        "Hội quân Tam Điệp (20/12/1788 ÂL = 15/01/1789 DL)",
+        "Khối đại đoàn kết dân tộc (nền tảng, then chốt)"
+      ],
+      "traps": [
+        {
+          "mistake": "Sai: Viết Phùng Hưng đánh chiếm \"thành Tổng Bình\" hoặc Nguyễn Lữ cai quản vùng \"Bắc Trung Bộ\".",
+          "correction": "Đúng: Phùng Hưng chiếm thành Tống Bình (Hà Nội); Tây Sơn chia 3 vùng: Nguyễn Nhạc (Nam Trung Bộ), Nguyễn Lữ (Gia Định / Nam Bộ), Nguyễn Huệ (từ Phú Xuân / Bắc Trung Bộ trở ra Bắc).",
+          "whyImportant": "Hai lỗi địa danh và phân vùng rất dễ mất điểm trong đề cương chưa hiệu đính."
+        },
+        {
+          "mistake": "Sai: Khẳng định \"Nguyễn Huệ – Quang Trung đã hoàn thành sự nghiệp thống nhất đất nước\".",
+          "correction": "Đúng: Phong trào Tây Sơn xóa bỏ ranh giới Đàng Trong – Đàng Ngoài, đặt cơ sở/nền móng thống nhất; việc thống nhất về lãnh thổ và nhà nước hoàn thành năm 1802 (hoàn chỉnh hành chính 30 tỉnh thời Minh Mạng 1831–1832).",
+          "whyImportant": "Câu phản biện phân loại học sinh giỏi số 1 của Chủ đề 4."
+        },
+        {
+          "mistake": "Sai: Khi liên hệ Chiến dịch Hồ Chí Minh 1975 lại ghi \"5 quân đoàn chia 5 cánh quân\".",
+          "correction": "Đúng: Chiến dịch Hồ Chí Minh (26–30/4/1975) tiến công vào Sài Gòn bằng 5 cánh quân (gồm 4 quân đoàn chủ lực và Đoàn 232 tương đương quân đoàn).",
+          "whyImportant": "Chuẩn xác thuật ngữ lịch sử quân sự Việt Nam trong câu liên hệ Tây Sơn – 1975."
+        }
+      ]
+    },
+    "examApplication": {
+      "question": "Có ý kiến cho rằng: \"Nguyễn Huệ – Quang Trung là người đã hoàn thành sự nghiệp thống nhất đất nước\". Em đồng ý không? Vì sao?",
+      "sampleParagraph": {
+        "layer1Keyword": "Ý kiến trên là không chính xác; phong trào Tây Sơn và Quang Trung có công lao vĩ đại đặt nền móng thống nhất đất nước nhưng chưa hoàn thành trọn vẹn sự nghiệp này.",
+        "layer2Evidence": "Quốc gia thống nhất đòi hỏi thống nhất cả lãnh thổ lẫn bộ máy nhà nước. Tây Sơn đã lật đổ Nguyễn – Trịnh – Lê, xóa giới tuyến sông Gianh, song nội bộ lại chia 3 vùng cai quản: Nguyễn Nhạc (Nam Trung Bộ), Nguyễn Lữ (Gia Định/Nam Bộ) và Nguyễn Huệ (từ Phú Xuân ra Bắc), chưa có một chính quyền trung ương duy nhất.",
+        "layer3Significance": "Phải đến năm 1802 khi nhà Nguyễn thành lập và qua cải cách Minh Mạng (1831–1832) lập 30 tỉnh, sự nghiệp thống nhất về lãnh thổ và nhà nước mới hoàn thành."
+      }
+    },
+    "cheatSheet": {
+      "corePoints": [
+        "4 khởi nghĩa Bắc thuộc: {{Hai Bà Trưng (40–43)}} mở đầu đấu tranh vũ trang; {{Bà Triệu (248)}} ở Cửu Chân; {{Lý Bí (542)}} lập nước {{Vạn Xuân (544)}}; {{Phùng Hưng}} chiếm {{thành Tống Bình}}.",
+        "Lam Sơn ({{1418–1427}}): Chí Linh tạm hòa → kế {{Nguyễn Chích}} vào Nghệ An → thắng {{Tốt Động – Chúc Động}}, diệt 15 vạn viện binh ở {{Chi Lăng – Xương Giang (10/1427)}}, Vương Thông nghị hòa → lập nhà Lê sơ.",
+        "Tây Sơn (1771–1802): Đỉnh cao quần chúng lật {{Nguyễn – Trịnh – Lê}} ({{đặt cơ sở thống nhất}}) và đại phá {{Xiêm (1785), Thanh (1789)}}; chia 3 vùng: Nhạc (Nam Trung Bộ) – {{Lữ (Gia Định/Nam Bộ)}} – Huệ (Phú Xuân ra Bắc).",
+        "3 bài học cốt lõi: Vận động {{tập hợp lực lượng}} (quyết định) · {{Khối đại đoàn kết dân tộc}} (nền tảng, then chốt) · Nghệ thuật chiến tranh nhân dân kết hợp {{quân sự – chính trị – ngoại giao – binh vận}}."
+      ],
+      "examPatterns": [
+        "Phân tích nguyên nhân thắng lợi, đặc điểm nổi bật của Khởi nghĩa Lam Sơn và vai trò \"vị tổ trung hưng thứ 2\" Lê Lợi.",
+        "Chứng minh Tây Sơn là phong trào nông dân tiêu biểu nhất và phản biện nhận định \"Quang Trung hoàn thành thống nhất đất nước\".",
+        "Phân tích nghệ thuật \"thần tốc, táo bạo, bất ngờ\" năm 1789 (liên hệ 1968, 1975) và bài học đại đoàn kết qua tư liệu Lam Sơn – Tây Sơn."
+      ]
+    },
+    "visualFlow": [
+      {
+        "step": "01",
+        "phase": "Bối cảnh",
+        "headline": "Mạch khởi nghĩa thời Bắc thuộc",
+        "detail": "Hai Bà Trưng (40), Bà Triệu (248), Lý Bí lập Vạn Xuân (544), Phùng Hưng chiếm thành Tống Bình."
+      },
+      {
+        "step": "02",
+        "phase": "Nước đi / Nội dung",
+        "headline": "Khởi nghĩa Lam Sơn 10 năm (1418–1427)",
+        "detail": "Chí Linh → Nghệ An → Tốt Động, Chi Lăng – Xương Giang, vây thành diệt viện, tâm công lập Lê sơ."
+      },
+      {
+        "step": "03",
+        "phase": "Bước ngoặt",
+        "headline": "Phong trào Tây Sơn (1771–1802)",
+        "detail": "Lật Nguyễn – Trịnh – Lê đặt cơ sở thống nhất; đại thắng Rạch Gầm (1785) và Ngọc Hồi – Đống Đa (1789)."
+      },
+      {
+        "step": "04",
+        "phase": "Kết quả / Ý nghĩa",
+        "headline": "3 Bài học giữ nước & Đại đoàn kết",
+        "detail": "Tập hợp lực lượng, đại đoàn kết toàn dân và kết hợp quân sự – chính trị – ngoại giao – binh vận."
+      }
+    ]
+  },
+  {
+    "id": "lesson-11-9",
+    "code": "11.9",
+    "lessonNumber": 9,
+    "chapterNumber": 5,
+    "grade": "11",
+    "examScopes": [
+      "11"
+    ],
+    "topicId": "topic-11-cd5",
+    "topicTitle": "Chủ đề 5: Một số cuộc cải cách lớn trong lịch sử Việt Nam (trước năm 1858)",
+    "order": 9,
+    "title": "Bài 9: Cuộc cải cách của Hồ Quý Ly và triều Hồ (cuối thế kỷ XIV, đầu thế kỷ XV)",
+    "wordCount": 465,
+    "estimatedMinutes": 7,
+    "oneLineHook": "Trước khủng hoảng cuối thời Trần và họa nhà Minh, Hồ Quý Ly cải cách toàn diện, táo bạo nhưng chưa hợp lòng dân.",
+    "memoryFormula": "Trần suy thoái (từ 1358) + Họa Minh/Chiêm → Cải cách (Chính trị–Quân sự · Tiền giấy 1396 · Hạn điền 1397 · Hạn nô 1401 · Chữ Nôm & Khoa cử) → Tự cường nhưng chưa triệt để, mất lòng dân.",
+    "step1Overview": "Từ nửa sau thế kỷ XIV, triều Trần khủng hoảng trầm trọng (mất mùa, quý tộc cướp ruộng, nông dân – nô tì khởi nghĩa, Chiêm Thành tấn công, nhà Minh sách nhiễu).\nTừ năm 1371 đến khi lập triều Hồ (1400–1406), Hồ Quý Ly tiến hành cải cách toàn diện về chính trị, quân sự, tiền giấy, hạn điền, hạn nô và văn hóa chữ Nôm.\nCải cách thể hiện ý thức tự cường và bước đầu xác lập tập quyền pháp trị, nhưng do một số chính sách chưa triệt để gây mất lòng dân nên không thành công trước họa xâm lược Minh.",
+    "step2CoreAxis": {
+      "context": "- Chính trị & Ngoại giao: Từ 1358 (Trần Minh Tông mất), Trần Dụ Tông ăn chơi, gian thần lũng đoạn; phía nam Chiêm Thành liên tục đánh phá, phía bắc nhà Minh ép cống nạp gắt gao.\n- Kinh tế – Xã hội: Từ thập niên 1340 thiên tai mất mùa, quý tộc chiếm ruộng làm ruộng công thu hẹp; khởi nghĩa nông dân – nô tì nổ ra liên tục (Ngô Bệ 1344–1360, Phạm Sư Ôn 1390).",
+      "policy": "- Chính trị & Quân phòng: Đổi đơn vị hành chính, tăng giám sát quan lại, mở khoa cử định kỳ, ban hình luật mới; chọn tướng giỏi võ không theo nguồn gốc tôn thất, thải binh già, tăng hương quân, cải tiến vũ khí.\n- Kinh tế – Xã hội: Phát hành tiền giấy \"Thông bảo hội sao\" thu tiền đồng (1396), hạn điền (1397), lập sổ ruộng (1398), hạn nô & hộ tịch (1401), thuế theo hạng đất (1402), đặt chức Thị giám và kho \"Thường bình\".",
+      "turningPoint": "- Văn hóa – Giáo dục: Đề cao Nho giáo có phê phán chọn lọc, hạn chế Phật – Đạo (sư <50 tuổi phải hoàn tục); khuyến khích chữ Nôm (dịch Kinh Thi); mở rộng trường học, bổ sung thi viết và làm tính vào thi Hương – Hội.",
+      "outcome": "- Kết quả & Ý nghĩa: Bước đầu xác lập quân chủ chuyên chế tập quyền theo đường lối pháp trị, củng cố quốc phòng, đưa Nho giáo dần thành chủ đạo; thể hiện tinh thần dân tộc tự cường.\n- Hạn chế khiến thất bại: Tiền giấy dễ làm giả, hạn điền chưa đem lợi rõ cho nông dân nghèo, hạn nô chỉ chuyển gia nô thành quan nô, hạn chế Phật giáo gây phản ứng → chưa thu phục đoàn kết toàn dân."
+    },
+    "step3DeepAnalysis": {
+      "capCum": {
+        "nature": "- Cải cách mang tính toàn diện, táo bạo nhằm tăng quyền lực và nguồn lực cho nhà nước trung ương nhưng đụng chạm nhiều tầng lớp mà chưa đem lại lợi ích thiết thực cho dân nghèo.",
+        "leadershipArt": "- Nhiều tư tưởng vượt thời đại trong giáo dục – văn hóa: đề cao tiếng nói dân tộc qua chữ Nôm và đưa môn làm tính (toán thực hành) vào khoa cử.",
+        "significance": "- Đặt tiền đề thử nghiệm mô hình nhà nước tập quyền pháp trị và khoa cử quy củ cho triều Lê sơ kế thừa ở thế kỷ XV."
+      },
+      "capTinh": {
+        "deepAnalysis": "- Nguyên nhân thất bại kép: Vừa do nội dung cải cách chưa triệt để làm giảm khả năng cố kết nhân tâm, vừa do hoàn cảnh \"thù trong giặc ngoài\" khiến nhà Hồ không kịp tập trung nguồn lực.",
+        "contemporaryLink": "- Để lại bài học lớn cho đổi mới hôm nay: mọi chủ trương cải cách phải xuất phát từ thực tiễn, hợp lòng dân, lấy lợi ích nhân dân và đại đoàn kết làm gốc."
+      }
+    },
+    "step4BaremTraps": {
+      "keywords": [
+        "Khởi nghĩa Ngô Bệ (1344–1360) & Phạm Sư Ôn (1390)",
+        "Tiền giấy \"Thông bảo hội sao\" (1396)",
+        "Chính sách hạn điền (1397) & lập sổ ruộng (1398)",
+        "Chính sách hạn nô (1401, gia nô → quan nô)",
+        "Thị giám & Kho \"Thường bình\"",
+        "Khuyến khích chữ Nôm & bổ sung thi làm tính",
+        "Tập quyền theo đường lối pháp trị",
+        "Chưa triệt để, ảnh hưởng khả năng đoàn kết nhân dân"
+      ],
+      "traps": [
+        {
+          "mistake": "Sai: Viết chính sách \"hạn nô\" (1401) của Hồ Quý Ly đã giải phóng hoàn toàn nô tì thành nông dân tự do.",
+          "correction": "Đúng: Chính sách hạn nô chưa giải phóng triệt để nô tì mà chủ yếu chuyển số nô tì vượt mức từ gia nô của quý tộc thành quan nô (nô tì của nhà nước).",
+          "whyImportant": "Ý then chốt giải thích vì sao cải cách của Hồ Quý Ly chưa thu phục được lòng dân."
+        },
+        {
+          "mistake": "Sai: Cho rằng Hồ Quý Ly đưa Nho giáo lên địa vị độc tôn tuyệt đối như thời Lê Thánh Tông.",
+          "correction": "Đúng: Hồ Quý Ly đề cao Nho giáo trên cơ sở có phê phán, chọn lọc và từng bước đưa Nho giáo thành chủ đạo, đồng thời hạn chế sự phát triển thái quá của Phật – Đạo.",
+          "whyImportant": "Phân biệt chính xác mức độ Nho giáo thời Hồ (bước đầu chủ đạo) với thời Lê Thánh Tông (độc tôn)."
+        }
+      ]
+    },
+    "examApplication": {
+      "question": "Vì sao cải cách của Hồ Quý Ly và triều Hồ không thành công? Rút ra bài học kinh nghiệm cho hiện nay.",
+      "sampleParagraph": {
+        "layer1Keyword": "Cải cách của Hồ Quý Ly không thành công do những hạn chế nội tại làm suy giảm khối đoàn kết nhân dân giữa bối cảnh đất nước vừa khủng hoảng vừa bị nhà Minh đe dọa.",
+        "layer2Evidence": "Tiền giấy \"Thông bảo hội sao\" dễ làm giả, dân chưa tin dùng; hạn điền đụng chạm quý tộc nhưng lợi ích nông dân nghèo chưa rõ; hạn nô chỉ chuyển gia nô thành quan nô; việc ép sư tăng hoàn tục gây phản ứng từ lực lượng Phật giáo đông đảo.",
+        "layer3Significance": "Bài học sâu sắc rút ra là cải cách muốn thắng lợi phải phù hợp thực tiễn, chú trọng giáo dục nhân tài và luôn củng cố khối đại đoàn kết toàn dân tộc."
+      }
+    },
+    "cheatSheet": {
+      "corePoints": [
+        "Bối cảnh: Từ {{1358}} triều Trần suy yếu, quý tộc chiếm ruộng, nông dân – nô tì nổi dậy ({{Ngô Bệ, Phạm Sư Ôn}}), phía nam Chiêm Thành đánh, phía bắc {{nhà Minh}} ép cống.",
+        "Kinh tế – Xã hội: Phát hành tiền giấy {{\"Thông bảo hội sao\" (1396)}}, {{hạn điền (1397)}}, lập sổ ruộng (1398), {{hạn nô (1401)}}, đặt chức {{Thị giám}} và kho {{\"Thường bình\"}}.",
+        "Chính trị – Văn hóa: Tập quyền {{pháp trị}}, chọn tướng giỏi võ, mở khoa cử định kỳ, đề cao {{chữ Nôm}}, thêm thi viết & {{làm tính}}, hạn chế Phật – Đạo.",
+        "Đánh giá: Thể hiện {{tinh thần tự cường}}, nhưng chưa thành công vì chính sách chưa triệt để ({{gia nô → quan nô}}, tiền giấy mất tín nhiệm) làm giảm đoàn kết giữa lúc họa xâm lược cận kề."
+      ],
+      "examPatterns": [
+        "Trình bày bối cảnh, nội dung chủ yếu và kết quả, ý nghĩa của cuộc cải cách Hồ Quý Ly.",
+        "Giải thích vì sao cải cách của Hồ Quý Ly và triều Hồ không thành công; rút ra bài học trị nước."
+      ]
+    },
+    "visualFlow": [
+      {
+        "step": "01",
+        "phase": "Bối cảnh",
+        "headline": "Triều Trần khủng hoảng & Ngoại họa",
+        "detail": "Quý tộc cướp ruộng, khởi nghĩa Ngô Bệ – Phạm Sư Ôn, Chiêm Thành quấy phá, Minh đe dọa."
+      },
+      {
+        "step": "02",
+        "phase": "Nước đi / Nội dung",
+        "headline": "Cải cách Kinh tế – Hành chính – Quân sự",
+        "detail": "Tiền giấy Thông bảo hội sao (1396), hạn điền (1397), hạn nô (1401), kho Thường bình, tuyển tướng giỏi."
+      },
+      {
+        "step": "03",
+        "phase": "Bước ngoặt",
+        "headline": "Đổi mới Văn hóa – Giáo dục thực tiễn",
+        "detail": "Đề cao chữ Nôm, hạn chế Phật–Đạo, sửa khoa cử định kỳ bổ sung thi viết và làm tính."
+      },
+      {
+        "step": "04",
+        "phase": "Kết quả / Ý nghĩa",
+        "headline": "Tự cường nhưng chưa thu phục lòng dân",
+        "detail": "Bước đầu lập tập quyền pháp trị nhưng bất cập (gia nô → quan nô, tiền giấy) gây mất đoàn kết."
+      }
+    ]
+  },
+  {
+    "id": "lesson-11-10",
+    "code": "11.10",
+    "lessonNumber": 10,
+    "chapterNumber": 5,
+    "grade": "11",
+    "examScopes": [
+      "11"
+    ],
+    "topicId": "topic-11-cd5",
+    "topicTitle": "Chủ đề 5: Một số cuộc cải cách lớn trong lịch sử Việt Nam (trước năm 1858)",
+    "order": 10,
+    "title": "Bài 10: Cuộc cải cách của Lê Thánh Tông (thế kỷ XV)",
+    "wordCount": 475,
+    "estimatedMinutes": 8,
+    "oneLineHook": "Lê Thánh Tông cải cách toàn diện hành chính, luật pháp, kinh tế, đưa nhà nước quân chủ tập quyền Đại Việt đạt đỉnh cao.",
+    "memoryFormula": "Công thần lộng quyền + Tham ô → Trung ương (Bỏ Tể tướng · Lục bộ · Lục khoa · Lục tự) + Địa phương (13 Đạo thừa tuyên · Tam ty) + Luật Hồng Đức + Ngũ phủ quân + Lộc điền/Quân điền (1477).",
+    "step1Overview": "Trước tình trạng phe cánh công thần lộng quyền, quan lại tham nhũng và bất cập ruộng đất đầu thời Lê sơ, vua Lê Thánh Tông tiến hành cải cách toàn diện từ năm 1466.\nÔng bãi bỏ chức quan quyền lực lớn, giao Lục bộ trực tiếp cho vua điều hành dưới sự giám sát của Lục khoa, chia 13 đạo thừa tuyên quản lý bởi Tam ty và ban hành Luật Hồng Đức.\nCải cách đưa nhà nước quân chủ chuyên chế tập quyền pháp trị đạt đỉnh cao thịnh trị và đặt nền móng hành chính Đại Việt nhiều thế kỷ.",
+    "step2CoreAxis": {
+      "context": "- Chính trị: Từ Lê Thái Tổ đến Lê Nhân Tông, bộ máy còn kế thừa Trần – Hồ, nội bộ triều đình biến động do phe cánh và một bộ phận công thần lộng quyền.\n- Kinh tế – Xã hội: Nông dân thiếu ruộng canh tác ảnh hưởng nguồn thu nhà nước; cường hào lộng hành, quan lại tham ô coi thường pháp luật → cải cách mạnh từ năm 1466.",
+      "policy": "- Trung ương: Bãi bỏ chức quan quá lớn (Tể tướng, Đại hành khiển), tập trung việc triều đình vào Lục bộ do vua trực tiếp điều hành; đặt Lục khoa giám sát Lục bộ và Lục tự chuyên trách (Hồng lô tự, Đại lí tự).\n- Địa phương: Chia 5 đạo cũ thành 12 đạo thừa tuyên (1466), thêm đạo thứ 13 Quảng Nam (1471) do Tam ty cai quản (Đô ty quân sự – Thừa ty hành chính/thuế – Hiến ty thanh tra/xét án); dưới đạo là phủ – huyện/châu – xã.",
+      "turningPoint": "- Luật pháp & Quân đội: Ban hành Quốc triều hình luật (Luật Hồng Đức) tiến bộ (bảo vệ quyền lợi phụ nữ, giảm nhẹ cho người nhỏ/tàn tật); năm 1466 chia quân đội thành 5 khu vực (Ngũ phủ quân), tập trận hằng năm.\n- Kinh tế & Văn hóa: Năm 1477 ban hành Lộc điền (cấp cho quý tộc, quan cao cấp) và Quân điền (chia ruộng công đến cả người tàn tật, góa bụa, mồ côi); độc tôn Nho giáo, thi Hương – Hội – Đình, khắc bia Tiến sĩ Văn Miếu.",
+      "outcome": "- Kết quả: Xác lập hoàn chỉnh thể chế quân chủ chuyên chế trung ương tập quyền quan liêu theo đường lối pháp trị; kinh tế tiểu nông ổn định, Nho giáo thống trị.\n- Ý nghĩa: Thể hiện tinh thần dân tộc, đưa nhà nước Lê sơ đạt đỉnh cao thịnh trị và đặt cơ sở cho hệ thống hành chính Đại Việt nhiều thế kỷ sau."
+    },
+    "step3DeepAnalysis": {
+      "capCum": {
+        "nature": "- Tinh thần cốt lõi của bộ máy Lê Thánh Tông là \"trên dưới liên kết hiệp đồng, trong ngoài kiềm chế lẫn nhau\" — không cho bất kỳ cá nhân hay cơ quan địa phương nào thâu tóm độc quyền.",
+        "leadershipArt": "- Kết hợp chặt chẽ tập trung quyền lực tối cao về nhà vua với tuyển dụng quan lại công khai qua khoa cử và kiểm soát quyền lực bằng Lục khoa – Hiến ty.",
+        "significance": "- Bộ Quốc triều hình luật (722 điều) vừa bảo vệ trật tự phong kiến vừa mang tính dân tộc và nhân văn sâu sắc hiếm có thời trung đại."
+      },
+      "capTinh": {
+        "deepAnalysis": "- So với Hồ Quý Ly, Lê Thánh Tông thành công rực rỡ vì cải cách diễn ra trong thời bình độc lập, hợp lòng dân (Quân điền chia ruộng công làng xã) và đồng bộ từ trung ương xuống xã.",
+        "contemporaryLink": "- Nhiều giá trị tiến bộ vẫn được vận dụng hôm nay: quản lý nhà nước bằng pháp luật, phân quyền giám sát chéo chống tham nhũng, thi tuyển công chức minh bạch và trọng dụng hiền tài."
+      }
+    },
+    "step4BaremTraps": {
+      "keywords": [
+        "Lục bộ – Lục khoa – Lục tự",
+        "13 đạo thừa tuyên (thêm Quảng Nam 1471)",
+        "Tam ty (Đô ty – Thừa ty – Hiến ty)",
+        "Quốc triều hình luật (Luật Hồng Đức)",
+        "Bảo vệ quyền lợi phụ nữ",
+        "Ngũ phủ quân (1466)",
+        "Chính sách Lộc điền và Quân điền (1477)",
+        "Độc tôn Nho giáo & Bia Tiến sĩ Văn Miếu",
+        "Tập quyền quan liêu theo đường lối pháp trị"
+      ],
+      "traps": [
+        {
+          "mistake": "Sai: Nhầm lẫn chức năng của Tam ty ở đạo thừa tuyên hoặc nhầm Lục tự với Lục khoa.",
+          "correction": "Đúng: Lục khoa giám sát Lục bộ (Lục tự làm nhiệm vụ chuyên biệt như Đại lí tự, Hồng lô tự); ở đạo có Đô ty (quân sự), Thừa ty (hành chính, thuế), Hiến ty (thanh tra, kiện tụng).",
+          "whyImportant": "Chi tiết cơ chế kiểm soát quyền lực là câu hỏi phân loại trọng tâm của Chủ đề 5."
+        },
+        {
+          "mistake": "Sai: Ghi Lê Thánh Tông chia ngay 13 đạo thừa tuyên vào năm 1466.",
+          "correction": "Đúng: Năm 1466 chia 5 đạo cũ thành 12 đạo thừa tuyên; đến năm 1471 mới lập thêm đạo thừa tuyên thứ 13 là Quảng Nam.",
+          "whyImportant": "Phân biệt chính xác hai mốc 1466 (12 đạo) và 1471 (13 đạo)."
+        }
+      ]
+    },
+    "examApplication": {
+      "question": "Những điểm tiến bộ nào trong cải cách của vua Lê Thánh Tông có thể kế thừa, vận dụng trong xây dựng đất nước hiện nay?",
+      "sampleParagraph": {
+        "layer1Keyword": "Cuộc cải cách thế kỷ XV của vua Lê Thánh Tông kết tinh nhiều nguyên tắc quản trị nhà nước tiến bộ có giá trị tham khảo thiết thực cho Việt Nam hiện nay.",
+        "layer2Evidence": "Về chính trị – pháp luật, đó là nguyên tắc phân công kiềm chế, giám sát quyền lực (Lục khoa giám sát Lục bộ, Tam ty ở địa phương), thượng tôn pháp luật (Luật Hồng Đức bảo vệ nhóm yếu thế, phụ nữ) và kiên quyết chống tham nhũng. Về nhân sự, đó là tuyển chọn công chức công khai qua khoa cử và tôn vinh hiền tài (bia Tiến sĩ).",
+        "layer3Significance": "Kế thừa tinh hoa ấy góp phần xây dựng Nhà nước pháp quyền XHCN Việt Nam tinh gọn, minh bạch và trọng dụng nhân tài."
+      }
+    },
+    "cheatSheet": {
+      "corePoints": [
+        "Trung ương (từ {{1466}}): Bỏ Tể tướng, vua trực tiếp nắm {{Lục bộ}}, đặt {{Lục khoa}} giám sát tương ứng và {{Lục tự}} phụ trách chuyên môn → kiềm chế, chống lộng quyền.",
+        "Địa phương: Chia 12 đạo (1466) → {{13 đạo thừa tuyên (1471, thêm Quảng Nam)}}, đứng đầu là {{Tam ty}} (Đô ty quân sự – Thừa ty hành chính – Hiến ty thanh tra); dưới là phủ, huyện/châu, xã.",
+        "Luật pháp & Quân đội: Ban hành {{Quốc triều hình luật (Luật Hồng Đức)}} bảo vệ quyền lợi {{phụ nữ}}, phân biệt người nhỏ/tàn tật; cải tổ quân đội thành {{Ngũ phủ quân}}.",
+        "Kinh tế & Văn hóa: Ban hành {{Lộc điền}} và {{Quân điền (1477)}} chia ruộng công tới cả người yếu thế; {{độc tôn Nho giáo}}, khoa cử Hương–Hội–Đình, dựng {{bia Tiến sĩ}} → đỉnh cao tập quyền Lê sơ."
+      ],
+      "examPatterns": [
+        "Phân tích nội dung, kết quả, ý nghĩa cải cách Lê Thánh Tông và rút ra các điểm tiến bộ vận dụng hiện nay.",
+        "So sánh điểm giống và khác nhau giữa cải cách hành chính của Lê Thánh Tông (TK XV) và Minh Mạng (nửa đầu TK XIX)."
+      ]
+    },
+    "visualFlow": [
+      {
+        "step": "01",
+        "phase": "Bối cảnh",
+        "headline": "Phe cánh công thần & Tham nhũng",
+        "detail": "Bộ máy đầu Lê sơ chưa đồng bộ, cường hào lộng hành, nông dân thiếu ruộng canh tác."
+      },
+      {
+        "step": "02",
+        "phase": "Nước đi / Nội dung",
+        "headline": "Tái cấu trúc Lục bộ & 13 Đạo thừa tuyên",
+        "detail": "Vua nắm 6 Bộ, 6 Khoa giám sát; địa phương lập 13 đạo với Tam ty (Đô – Thừa – Hiến)."
+      },
+      {
+        "step": "03",
+        "phase": "Bước ngoặt",
+        "headline": "Luật Hồng Đức, Quân điền & Bia Tiến sĩ",
+        "detail": "Hoàn chỉnh Quốc triều hình luật, Ngũ phủ quân, Lộc điền – Quân điền (1477), khoa cử Nho học."
+      },
+      {
+        "step": "04",
+        "phase": "Kết quả / Ý nghĩa",
+        "headline": "Đỉnh cao tập quyền pháp trị Đại Việt",
+        "detail": "Đưa nhà Lê sơ đạt thịnh trị và định hình nền tảng hành chính quốc gia nhiều thế kỷ."
+      }
+    ]
+  },
+  {
+    "id": "lesson-11-11",
+    "code": "11.11",
+    "lessonNumber": 11,
+    "chapterNumber": 5,
+    "grade": "11",
+    "examScopes": [
+      "11"
+    ],
+    "topicId": "topic-11-cd5",
+    "topicTitle": "Chủ đề 5: Một số cuộc cải cách lớn trong lịch sử Việt Nam (trước năm 1858)",
+    "order": 11,
+    "title": "Bài 11: Cuộc cải cách của Minh Mạng (nửa đầu thế kỷ XIX)",
+    "wordCount": 470,
+    "estimatedMinutes": 7,
+    "oneLineHook": "Minh Mạng xóa các thành tổng trấn, chia 30 tỉnh để hoàn thiện thống nhất hành chính và tập quyền cao độ.",
+    "memoryFormula": "Phân quyền Bắc Thành (11 trấn) & Gia Định Thành (5 trấn) → Trung ương (Nội các 1829 · Đô sát viện 1832 · Cơ mật viện 1834) → Địa phương (1831–1832: 30 tỉnh + Lưu quan + Hồi tỵ).",
+    "step1Overview": "Đầu thời Nguyễn (1802), lãnh thổ kéo dài từ Nam Quan đến Cà Mau nhưng hành chính phân quyền mạnh cho Bắc Thành và Gia Định Thành khiến triều đình khó kiểm soát.\nVua Minh Mạng kiện toàn trung ương với Nội các (1829), Đô sát viện (1832), Cơ mật viện (1834), đồng thời xóa bỏ cấp Thành để chia cả nước thành 30 tỉnh (1831–1832), đặt lưu quan và chế độ hồi tỵ.\nCải cách hoàn thiện sự nghiệp thống nhất hành chính quốc gia, để lại di sản phân cấp tỉnh – huyện – xã cho thời cận – hiện đại.",
+    "step2CoreAxis": {
+      "context": "- Năm 1802, nhà Nguyễn quản lý lãnh thổ rộng lớn từ ải Nam Quan đến mũi Cà Mau nhưng bộ máy thời Gia Long thiếu thống nhất, phân quyền nặng.\n- Trung ương ở Phú Xuân chỉ nắm trực tiếp 4 dinh, 7 trấn (Thanh Hóa – Bình Thuận); 11 trấn bắc thuộc Bắc Thành, 5 trấn nam thuộc Gia Định Thành do Tổng trấn đứng đầu; an ninh bất ổn.",
+      "policy": "- Trung ương: Hoàn thiện Lục bộ, Lục khoa, Lục tự và lập 3 cơ quan trọng yếu: Nội các (1829, văn thư – ấn tín – châu bản), Đô sát viện (1832, can gián vua, giám sát quan lại), Cơ mật viện (1834, tham mưu chiến lược quân sự – an ninh – bang giao).\n- Tăng cường giám sát chặt chẽ qua Lục khoa (giám sát Lục bộ) và Giám sát ngự sử 16 đạo (giám sát các địa phương).",
+      "turningPoint": "- Địa phương (1831–1832): Xóa bỏ Bắc Thành, Gia Định Thành và chức Tổng trấn; đổi các dinh – trấn thành 30 tỉnh (cùng phủ Thừa Thiên) trực thuộc trung ương, dưới tỉnh là phủ – huyện/châu – tổng – xã.\n- Vùng dân tộc thiểu số phía bắc & công vụ: Bãi bỏ thổ quan thế tập để đặt lưu quan (quan người Kinh), đổi bản/sách/động thành xã; thực thi nghiêm chế độ hồi tỵ chống cấu kết bè phái.",
+      "outcome": "- Kết quả: Hệ thống hành chính thống nhất, tập trung cao độ quyền lực vào hoàng đế; cơ quan các cấp ràng buộc giám sát chặt, an ninh – xã hội địa phương chuyển biến tích cực.\n- Ý nghĩa: Thể hiện tài năng quản trị của Minh Mạng, hoàn thiện thống nhất đất nước về hành chính và để lại di sản cấu trúc tỉnh – huyện – xã tới ngày nay."
+    },
+    "step3DeepAnalysis": {
+      "capCum": {
+        "nature": "- Ưu điểm lớn nhất là phân chia địa giới hành chính 30 tỉnh khoa học (theo địa lý, dân cư, kinh tế – văn hóa), chấm dứt triệt để nguy cơ cát cứ Tổng trấn.",
+        "leadershipArt": "- Thiết kế tam giác tham mưu – văn phòng – thanh tra ở trung ương (Cơ mật viện – Nội các – Đô sát viện) kết hợp luật Hồi tỵ để kiểm soát quan trường.",
+        "significance": "- Đánh dấu bước hoàn thành trọn vẹn sự nghiệp thống nhất quốc gia về mặt tổ chức hành chính nhà nước trên dải đất hình chữ S."
+      },
+      "capTinh": {
+        "deepAnalysis": "- Hạn chế lịch sử: Cải cách của Minh Mạng chưa đổi mới tư duy thời đại, quá thiên về củng cố vương quyền phong kiến và khước từ phương Tây hơn là cải cách kinh tế – dân sinh.",
+        "contemporaryLink": "- Bài học tinh gọn đầu mối trung gian (xóa cấp Thành lập cấp Tỉnh), phân định rõ chức trách và mở rộng quy tắc \"hồi tỵ\" có giá trị trực tiếp với cải cách hành chính hiện nay."
+      }
+    },
+    "step4BaremTraps": {
+      "keywords": [
+        "Bắc Thành, Gia Định Thành và chức Tổng trấn",
+        "Nội các (1829)",
+        "Đô sát viện (1832) & Giám sát ngự sử 16 đạo",
+        "Cơ mật viện (1834)",
+        "Chia cả nước thành 30 tỉnh (1831–1832)",
+        "Chế độ lưu quan (bãi bỏ thổ quan thế tập)",
+        "Chế độ hồi tỵ (chống bè phái địa phương)",
+        "Di sản phân cấp hành chính tỉnh – huyện – xã"
+      ],
+      "traps": [
+        {
+          "mistake": "Sai: Tráo đổi chức năng và năm thành lập giữa Nội các (1829) với Cơ mật viện (1834).",
+          "correction": "Đúng: Nội các (1829) chuyên khởi thảo văn bản, xử lý công văn, giữ ấn tín – châu bản; Cơ mật viện (1834) tham mưu các vấn đề chiến lược quân sự, quốc phòng, an ninh, bang giao.",
+          "whyImportant": "Câu hỏi bảng so sánh hoặc giải nghĩa thiết chế trung ương thời Minh Mạng luôn hỏi cặp này."
+        },
+        {
+          "mistake": "Sai: Chỉ ca ngợi cải cách Minh Mạng mà bỏ qua hạn chế về tư duy thời đại và dân sinh.",
+          "correction": "Đúng: Bên cạnh cống hiến thống nhất hành chính 30 tỉnh, cải cách vẫn mang tư duy phong kiến lỗi thời, nặng củng cố vương quyền hơn cải thiện dân sinh và khước từ phương Tây.",
+          "whyImportant": "Câu hỏi nhận xét hai mặt (ưu điểm – hạn chế) ở Chủ đề 5 chiếm trọn 1,0đ phần hạn chế."
+        }
+      ]
+    },
+    "examApplication": {
+      "question": "Nhận xét ưu điểm, hạn chế trong cải cách của vua Minh Mạng và nêu bài học vận dụng hiện nay.",
+      "sampleParagraph": {
+        "layer1Keyword": "Cải cách nửa đầu thế kỷ XIX của vua Minh Mạng là đỉnh cao tổ chức hành chính phong kiến Việt Nam, vừa có cống hiến thống nhất đất nước vừa mang hạn chế thời đại.",
+        "layer2Evidence": "Ưu điểm lớn nhất là xóa bỏ Bắc Thành, Gia Định Thành, phân chia hợp lý 30 tỉnh (1831–1832), lập Nội các – Đô sát viện – Cơ mật viện và áp dụng chế độ hồi tỵ. Tuy nhiên, cải cách chưa vượt thoát tư duy phong kiến lỗi thời, chú trọng củng cố vương quyền hơn chăm lo kinh tế – dân sinh.",
+        "layer3Significance": "Ngày nay, di sản phân cấp tỉnh – xã, tinh gọn đầu mối, giám sát công vụ và quy chế hồi tỵ vẫn được vận dụng hiệu quả trong cải cách bộ máy nhà nước."
+      }
+    },
+    "cheatSheet": {
+      "corePoints": [
+        "Bối cảnh: Lãnh thổ từ {{Nam Quan đến Cà Mau}} nhưng thời Gia Long phân quyền cho {{Bắc Thành (11 trấn)}} và {{Gia Định Thành (5 trấn)}} do Tổng trấn nắm quyền lớn.",
+        "Trung ương: Lập {{Nội các (1829)}} giữ văn thư – châu bản, {{Đô sát viện (1832)}} can gián – thanh tra, {{Cơ mật viện (1834)}} tham mưu chiến lược quân sự – an ninh.",
+        "Địa phương ({{1831–1832}}): Xóa các Thành và Tổng trấn, chia cả nước thành {{30 tỉnh}} (và phủ Thừa Thiên); miền núi phía bắc bỏ thổ quan đặt {{lưu quan}}; thực thi nghiêm chế độ {{hồi tỵ}}.",
+        "Nhận xét: Hoàn thiện thống nhất hành chính quốc gia, để lại cấu trúc {{tỉnh – huyện – xã}} hiện đại; hạn chế là nặng {{củng cố vương quyền}} hơn cải thiện dân sinh."
+      ],
+      "examPatterns": [
+        "Nhận xét ưu điểm, hạn chế trong cải cách của vua Minh Mạng và khả năng kế thừa hiện nay.",
+        "Lập bảng so sánh chính quyền thời Lê Thánh Tông (TK XV) với Minh Mạng (TK XIX) và rút ra 6 điểm tương đồng."
+      ]
+    },
+    "visualFlow": [
+      {
+        "step": "01",
+        "phase": "Bối cảnh",
+        "headline": "Lãnh thổ rộng nhưng hành chính phân quyền",
+        "detail": "Bắc Thành và Gia Định Thành (Tổng trấn) làm giảm sự kiểm soát trực tiếp của triều Huế."
+      },
+      {
+        "step": "02",
+        "phase": "Nước đi / Nội dung",
+        "headline": "Kiện toàn Nội các – Đô sát – Cơ mật viện",
+        "detail": "Tập trung quyền lực về hoàng đế (1829–1834), tăng giám sát qua Lục khoa và Ngự sử 16 đạo."
+      },
+      {
+        "step": "03",
+        "phase": "Bước ngoặt",
+        "headline": "Chia 30 tỉnh, đặt Lưu quan & Hồi tỵ",
+        "detail": "Năm 1831–1832 xóa Bắc Thành – Gia Định Thành, thống nhất hệ thống tỉnh – phủ – huyện – tổng – xã."
+      },
+      {
+        "step": "04",
+        "phase": "Kết quả / Ý nghĩa",
+        "headline": "Hoàn thiện thống nhất hành chính quốc gia",
+        "detail": "Củng cố tập quyền, ổn định an ninh và đặt nền móng phân cấp tỉnh – xã cận hiện đại."
+      }
+    ]
+  },
+  {
+    "id": "lesson-11-12",
+    "code": "11.12",
+    "lessonNumber": 12,
+    "chapterNumber": 6,
+    "grade": "11",
+    "examScopes": [
+      "11"
+    ],
+    "topicId": "topic-11-cd6",
+    "topicTitle": "Chủ đề 6: Lịch sử bảo vệ chủ quyền, các quyền và lợi ích hợp pháp của Việt Nam ở Biển Đông",
+    "order": 12,
+    "title": "Bài 12: Vị trí và tầm quan trọng của Biển Đông",
+    "wordCount": 475,
+    "estimatedMinutes": 7,
+    "oneLineHook": "Biển Đông là tuyến hàng hải thứ hai thế giới, giàu tài nguyên với Hoàng Sa – Trường Sa giữ thế phòng thủ nhiều tầng.",
+    "memoryFormula": "Rìa tây TBD (>3,447 triệu km², 9 nước + Đài Loan) → Tuyến hàng hải số 2 TG (45% hàng biển TG, eo Ma-lắc-ca) + Sinh vật & Dầu khí → Vùng biển VN (>1 triệu km², ~4.000 đảo, Hoàng Sa – Trường Sa).",
+    "step1Overview": "Biển Đông nằm ở rìa tây Thái Bình Dương, rộng hơn 3,447 triệu km², là biển chung của 9 quốc gia và vùng lãnh thổ Đài Loan, giữ vị trí tuyến hàng hải nhộn nhịp thứ hai thế giới.\nNơi đây điều tiết 45% lượng vận tải thương mại đường biển toàn cầu, giàu tài nguyên sinh vật – dầu khí nhưng cũng tiềm ẩn cạnh tranh địa – chính trị phức tạp.\nVùng biển Việt Nam rộng hơn 1 triệu km² với khoảng 4.000 đảo; đặc biệt Hoàng Sa và Trường Sa ở trung tâm Biển Đông tạo tuyến phòng thủ nhiều tầng bảo vệ đất liền từ xa.",
+    "step2CoreAxis": {
+      "context": "- Vị trí địa lý: Rìa tây Thái Bình Dương, dài ~1.900 hải lý (3°N–26°B), ngang rộng nhất ~600 hải lý (100°Đ–121°Đ), diện tích >3,447 triệu km²; chung của 9 nước ven biển và Đài Loan.\n- Giao thông huyết mạch: Nối Thái Bình Dương – Ấn Độ Dương, Á – Âu – Trung Đông; tuyến hàng hải nhộn nhịp thứ hai thế giới với các eo biển trọng yếu (Ma-lắc-ca, Xun-đa, Lôm-bốc).",
+      "policy": "- Địa bàn chiến lược châu Á – TBD: Về kinh tế, >90% thương mại thế giới đi đường biển và 45% số đó qua Biển Đông; Về chính trị – an ninh, là nơi giao thoa văn hóa và cạnh tranh ảnh hưởng nước lớn, tranh chấp chủ quyền phức tạp.\n- Tài nguyên biển: Đa dạng sinh vật (cá, tôm, mực, hải sâm, rong tảo) và giàu khoáng sản (đặc biệt dầu mỏ, khí tự nhiên, năng lượng gió/thủy triều, cát, muối).",
+      "turningPoint": "- Hệ thống đảo Việt Nam (>1 triệu km² biển, ~4.000 đảo): Gồm đảo tiền tiêu (Thổ Chu, Phú Quốc, Côn Đảo, Phú Quý, Lý Sơn), đảo lớn (Cô Tô, Cát Bà, Cù Lao Chàm), đảo ven bờ và 2 quần đảo xa bờ.\n- Tọa độ chiến lược: Hoàng Sa (~30.000 km², cách Đà Nẵng ~170 hải lý, Lý Sơn ~120 hải lý); Trường Sa (cách Hoàng Sa >200 hải lý về đông nam, cách vịnh Cam Ranh ~248 hải lý).",
+      "outcome": "- Vai trò kinh tế – hàng hải của Hoàng Sa & Trường Sa: Cơ sở phát triển vận tải, dầu khí, đóng tàu, thủy sản, du lịch; nằm ở trung tâm Biển Đông thuận lợi lập trạm thông tin, dừng chân, tiếp nhiên liệu quốc tế.\n- Vai trò quốc phòng – an ninh: Liên kết đảo – cụm đảo – quần đảo thành tuyến phòng thủ nhiều tầng, từ xa đến gần bảo vệ vững chắc vùng biển, vùng trời và đất liền."
+    },
+    "step3DeepAnalysis": {
+      "capCum": {
+        "nature": "- Vị trí địa – chính trị và nguồn tài nguyên phân bố rộng vừa thúc đẩy hợp tác khu vực (nghề cá AFCF, khai thác chung dầu khí, xây dựng COC) vừa làm nảy sinh tranh chấp chồng lấn.",
+        "leadershipArt": "- Phát triển kinh tế biển đảo gắn chặt với củng cố thế trận quốc phòng liên hoàn từ đảo ven bờ, đảo tiền tiêu tới Hoàng Sa – Trường Sa.",
+        "significance": "- An ninh hàng hải trên Biển Đông tác động trực tiếp đến sinh mệnh kinh tế của cả Đông Bắc Á (Nhật Bản, Hàn Quốc, Trung Quốc) lẫn Đông Nam Á."
+      },
+      "capTinh": {
+        "deepAnalysis": "- Phân tích chuẩn 3 trụ tạo vị thế chiến lược của Hoàng Sa và Trường Sa: (1) Vị trí án ngữ đường hàng hải quốc tế; (2) Tiềm năng hải sản quý & dịch vụ hàng hải; (3) Thế kiểm soát đường biển và phòng thủ nhiều tầng.",
+        "contemporaryLink": "- Tính đến 2022, Việt Nam đã ký 4 điều ước và 17 thỏa thuận quốc tế về nghề cá/hợp tác biển, khẳng định chủ trương hợp tác bền vững trên Biển Đông."
+      }
+    },
+    "step4BaremTraps": {
+      "keywords": [
+        "Diện tích hơn 3,447 triệu km² (9 quốc gia + Đài Loan)",
+        "Tuyến hàng hải quốc tế nhộn nhịp thứ hai thế giới",
+        "Eo biển Ma-lắc-ca, Xun-đa, Lôm-bốc",
+        "45% lượng vận tải thương mại đường biển thế giới",
+        "Tài nguyên sinh vật và khoáng sản (dầu mỏ, khí tự nhiên)",
+        "Vùng biển Việt Nam rộng hơn 1 triệu km² (~4.000 đảo)",
+        "Quần đảo Hoàng Sa và quần đảo Trường Sa",
+        "Tuyến phòng thủ nhiều tầng, từ xa đến gần"
+      ],
+      "traps": [
+        {
+          "mistake": "Sai: Viết Biển Đông là tuyến hàng hải quốc tế nhộn nhịp nhất (số 1) thế giới.",
+          "correction": "Đúng: Biển Đông giữ vị trí là tuyến hàng hải quốc tế nhộn nhịp thứ hai thế giới tính theo tổng lượng hàng hóa thương mại vận chuyển hằng năm (chiếm 45% vận tải biển toàn cầu).",
+          "whyImportant": "Số liệu thứ bậc và tỷ lệ % trong SGK Bài 12 thường được chấm chính xác tuyệt đối."
+        },
+        {
+          "mistake": "Sai: Nhầm khoảng cách tham chiếu của hai quần đảo Hoàng Sa và Trường Sa với đất liền Việt Nam.",
+          "correction": "Đúng: Hoàng Sa cách Đà Nẵng ~170 hải lý và đảo Lý Sơn (Quảng Ngãi) ~120 hải lý; Trường Sa cách vịnh Cam Ranh (Khánh Hòa) ~248 hải lý.",
+          "whyImportant": "Giúp định vị chuẩn xác hai quần đảo xa bờ khi chứng minh vị thế chiến lược."
+        }
+      ]
+    },
+    "examApplication": {
+      "question": "Những yếu tố nào tạo nên vị thế chiến lược của quần đảo Hoàng Sa và quần đảo Trường Sa?",
+      "sampleParagraph": {
+        "layer1Keyword": "Vị thế chiến lược đặc biệt của hai quần đảo Hoàng Sa và Trường Sa được hợp thành từ ba yếu tố cốt lõi: vị trí địa lý trung tâm, tiềm năng kinh tế biển và giá trị quân sự – quốc phòng.",
+        "layer2Evidence": "Hai quần đảo nằm án ngữ tuyến hàng hải huyết mạch nối Thái Bình Dương với Ấn Độ Dương; giàu hải sản quý (hải sâm, cá ngừ, tôm hùm) và thuận lợi đặt trạm tiếp nhiên liệu, dịch vụ hàng hải; đồng thời liên kết các cụm đảo tạo thế kiểm soát đường biển và tuyến phòng thủ nhiều tầng bảo vệ đất liền từ xa.",
+        "layer3Significance": "Vì vậy, bảo vệ chủ quyền Hoàng Sa và Trường Sa gắn liền trực tiếp với an ninh và sự phát triển bền vững của Tổ quốc."
+      }
+    },
+    "cheatSheet": {
+      "corePoints": [
+        "Quy mô Biển Đông: Rìa tây TBD, rộng {{hơn 3,447 triệu km²}}, biển chung của {{9 quốc gia}} và Đài Loan; là tuyến hàng hải nhộn nhịp {{thứ hai thế giới}} (qua eo {{Ma-lắc-ca}}, Xun-đa, Lôm-bốc).",
+        "Địa bàn chiến lược: Điều tiết {{45% lượng vận tải biển}} thương mại thế giới; giàu {{tài nguyên sinh vật}} và {{dầu mỏ, khí tự nhiên}}; vừa thúc đẩy hợp tác vừa tiềm ẩn tranh chấp phức tạp.",
+        "Hệ thống đảo VN: Vùng biển rộng {{hơn 1 triệu km²}} với {{~4.000 đảo}} (đảo tiền tiêu Lý Sơn, Phú Quốc, Côn Đảo... và 2 quần đảo xa bờ {{Hoàng Sa}}, {{Trường Sa}}).",
+        "Vai trò Hoàng Sa – Trường Sa: Căn cứ tiến ra biển phát triển kinh tế, trạm thông tin – tiếp nhiên liệu trung tâm và {{tuyến phòng thủ nhiều tầng}} bảo vệ đất liền từ xa."
+      ],
+      "examPatterns": [
+        "Phân tích những yếu tố tạo nên vị thế chiến lược của quần đảo Hoàng Sa và quần đảo Trường Sa.",
+        "Phân tích tác động của vị trí và tài nguyên Biển Đông đối với sự hợp tác và xung đột khu vực hiện nay."
+      ]
+    },
+    "visualFlow": [
+      {
+        "step": "01",
+        "phase": "Bối cảnh",
+        "headline": "Biển lớn rìa tây Thái Bình Dương",
+        "detail": "Rộng >3,447 triệu km², tiếp giáp 9 quốc gia và Đài Loan, sở hữu eo biển Ma-lắc-ca huyết mạch."
+      },
+      {
+        "step": "02",
+        "phase": "Nước đi / Nội dung",
+        "headline": "Hàng hải số 2 TG & Kho dầu khí, hải sản",
+        "detail": "45% vận tải thương mại biển thế giới đi qua; giàu sinh vật, dầu khí nhưng tranh chấp phức tạp."
+      },
+      {
+        "step": "03",
+        "phase": "Bước ngoặt",
+        "headline": "~4.000 đảo Việt Nam & Hoàng Sa – Trường Sa",
+        "detail": "Hoàng Sa (cách Lý Sơn 120 hải lý) và Trường Sa (cách Cam Ranh 248 hải lý) ở trung tâm Biển Đông."
+      },
+      {
+        "step": "04",
+        "phase": "Kết quả / Ý nghĩa",
+        "headline": "Căn cứ kinh tế & Phòng thủ nhiều tầng",
+        "detail": "Trạm dịch vụ hàng hải quốc tế và lá chắn an ninh từ xa bảo vệ vùng biển, vùng trời, đất liền."
+      }
+    ]
+  },
+  {
+    "id": "lesson-11-13",
+    "code": "11.13",
+    "lessonNumber": 13,
+    "chapterNumber": 6,
+    "grade": "11",
+    "examScopes": [
+      "11"
+    ],
+    "topicId": "topic-11-cd6",
+    "topicTitle": "Chủ đề 6: Lịch sử bảo vệ chủ quyền, các quyền và lợi ích hợp pháp của Việt Nam ở Biển Đông",
+    "order": 13,
+    "title": "Bài 13: Việt Nam và Biển Đông",
+    "wordCount": 515,
+    "estimatedMinutes": 8,
+    "oneLineHook": "Việt Nam xác lập chủ quyền Hoàng Sa – Trường Sa liên tục từ sớm và kiên trì bảo vệ bằng biện pháp hòa bình.",
+    "memoryFormula": "Bờ biển 3.260 km (QP–AN & 4 ngành KT biển) → Chủ quyền liên tục 4 chặng (TK XVII Đội Hoàng Sa/Bắc Hải → 1884–1954 → 1954–1975 [Phước Tuy] → 1975–nay) → Hòa bình (UNCLOS 1982 · Luật Biển 2012 · DOC).",
+    "step1Overview": "Giáp Biển Đông ở ba phía với bờ biển dài 3.260 km, Biển Đông giữ vai trò sống còn đối với quốc phòng – an ninh và các ngành kinh tế trọng điểm của Việt Nam.\nViệt Nam là quốc gia đầu tiên khai phá, xác lập và thực thi chủ quyền liên tục đối với Hoàng Sa, Trường Sa từ thế kỷ XVII (Đội Hoàng Sa, Bắc Hải) qua thời Tây Sơn, nhà Nguyễn, thời Pháp thuộc, 1954–1975 đến nay.\nNhà nước Việt Nam kiên trì bảo vệ chủ quyền và giải quyết tranh chấp bằng biện pháp hòa bình dựa trên UNCLOS 1982, Luật Biển Việt Nam 2012 và Tuyên bố DOC.",
+    "step2CoreAxis": {
+      "context": "- Quốc phòng & Kinh tế trọng điểm: Giáp Biển Đông 3 phía (đông, nam, tây nam), bờ biển ~3.260 km, ~4.000 đảo là cửa ngõ phòng thủ từ xa và giao thương văn hóa.\n- Phát triển 4 mũi kinh tế biển: Hàng hải (cảng Hải Phòng, Đà Nẵng, Sài Gòn), khai khoáng (dầu khí bể Cửu Long, Nam Côn Sơn; titan), thủy sản (trữ lượng cá 3–4 triệu tấn), du lịch (Hạ Long, Non Nước, Phú Quốc).",
+      "policy": "- Xác lập chủ quyền GĐ TK XVII – trước 1884: Chúa Nguyễn lập Đội Hoàng Sa (TK XVII), Nguyễn Phúc Chu lập Đội Bắc Hải (đầu TK XVIII); Tây Sơn duy trì (1786 cử Hội Đức hầu; lập đội Quế Hương, Đại Mạo, Hải Ba); nhà Nguyễn tái lập (1803, đội Trường Đà), vua Minh Mạng đo vẽ bản đồ, dựng miếu, lập bia chủ quyền.\n- GĐ 1884–1954: Pháp đại diện dựng cột mốc, hải đăng, trạm khí tượng; ngày 8/3/1949 (Hiệp định Ê-ly-dê) chuyển giao cho Chính phủ Quốc gia Việt Nam.",
+      "turningPoint": "- GĐ 1954–1975: VNCH quản lý liên tục, đồn trú, dựng bia; về hành chính Hoàng Sa thuộc tỉnh Quảng Nam, Trường Sa thuộc tỉnh Phước Tuy (nay thuộc Bà Rịa – Vũng Tàu).\n- GĐ 1975 – nay: Tháng 4/1975 Hải quân và Quân khu 5 giải phóng Trường Sa; Nhà nước CHXHCN Việt Nam quản lý hành chính, ký phân định biển với láng giềng (CPC 1982, Thái Lan 1997, TQ vịnh Bắc Bộ 2000, In-đô-nê-xi-a 2003), nộp báo cáo CLCS.",
+      "outcome": "- Chủ trương nhất quán: Giải quyết mọi tranh chấp trên Biển Đông bằng biện pháp hòa bình, phù hợp luật pháp quốc tế gắn với chiến lược phát triển kinh tế biển và lực lượng thực thi pháp luật biển.\n- Công cụ pháp lý cốt lõi: Công ước Liên hợp quốc về Luật Biển (UNCLOS 1982), Luật Biển Việt Nam năm 2012 (hiệu lực 1/1/2013), Hiến pháp 2013 và thực hiện đầy đủ Tuyên bố DOC."
+    },
+    "step3DeepAnalysis": {
+      "capCum": {
+        "nature": "- Bằng chứng lịch sử – pháp lý khẳng định chủ quyền Việt Nam hội tụ đủ 3 tính chất theo luật quốc tế: quốc gia đầu tiên xác lập, thực thi nhà nước liên tục qua mọi thời kỳ và bằng phương thức hòa bình.",
+        "leadershipArt": "- Kết hợp đồng bộ sức mạnh pháp lý (nội địa hóa UNCLOS 1982 bằng Luật Biển 2012), ngoại giao đa phương (DOC, đàm phán COC), thực lực chấp pháp trên biển và ngư dân bám biển.",
+        "significance": "- Giữ vững môi trường hòa bình, ổn định để phát triển đất nước và đóng góp vào an ninh, thịnh vượng chung của khu vực châu Á – Thái Bình Dương."
+      },
+      "capTinh": {
+        "deepAnalysis": "- Mối quan hệ giữa UNCLOS 1982 (320 Điều, 9 Phụ lục, hiệu lực 16/11/1994) và Luật Biển Việt Nam 2012: UNCLOS tạo trật tự pháp lý quốc tế phân định chủ quyền, quyền chủ quyền, quyền tài phán; Luật Biển 2012 nội địa hóa thống nhất và luật hóa minh bạch chủ quyền Hoàng Sa, Trường Sa.",
+        "contemporaryLink": "- Trách nhiệm công dân và học sinh: Nắm chắc sử liệu – pháp lý biển đảo, đấu tranh phản bác luận điệu xâm phạm chủ quyền và hưởng ứng thiết thực các phong trào \"Vì Trường Sa thân yêu\", \"Góp đá xây Trường Sa\"."
+      }
+    },
+    "step4BaremTraps": {
+      "keywords": [
+        "Đường bờ biển dài khoảng 3.260 km",
+        "Đội Hoàng Sa (TK XVII) và Đội Bắc Hải (đầu TK XVIII)",
+        "Chính quyền Tây Sơn cử Hội Đức hầu (1786)",
+        "Vua Minh Mạng đo vẽ bản đồ, dựng miếu, lập bia chủ quyền",
+        "Hiệp định Ê-ly-dê (8/3/1949)",
+        "Hoàng Sa thuộc Quảng Nam, Trường Sa thuộc tỉnh Phước Tuy (1954–1975)",
+        "Giải phóng quần đảo Trường Sa (4/1975)",
+        "Giải quyết tranh chấp bằng biện pháp hòa bình",
+        "Công ước Luật Biển UNCLOS 1982",
+        "Luật Biển Việt Nam năm 2012 & Tuyên bố DOC"
+      ],
+      "traps": [
+        {
+          "mistake": "Sai: Ghi giai đoạn 1954–1975 quần đảo Trường Sa thuộc \"tỉnh Tuy Phước\".",
+          "correction": "Đúng: Giai đoạn 1954–1975, quần đảo Trường Sa thuộc tỉnh Phước Tuy (nay thuộc tỉnh Bà Rịa – Vũng Tàu); còn Hoàng Sa thuộc tỉnh Quảng Nam. (Tuy Phước là huyện của Bình Định, không phải tỉnh Phước Tuy!).",
+          "whyImportant": "Lỗi gõ đảo chữ cực kỳ nguy hiểm trong đề cương thô đã được hiệu đính chuẩn."
+        },
+        {
+          "mistake": "Sai: Bỏ sót giai đoạn chính quyền Tây Sơn (1786) hoặc giai đoạn 1884–1975 khi chứng minh tính liên tục chủ quyền.",
+          "correction": "Đúng: Phải nêu đủ mạch thực thi nhà nước liên tục qua 4 chặng: Chúa Nguyễn – Tây Sơn (Hội Đức hầu 1786) – Triều Nguyễn → Pháp đại diện (1884–1954) → VNCH (1954–1975) → CHXHCN Việt Nam (1975–nay).",
+          "whyImportant": "Tính \"liên tục không đứt quãng\" là lập luận pháp lý quốc tế cốt tử để ăn điểm tối đa."
+        }
+      ]
+    },
+    "examApplication": {
+      "question": "Phân tích ý nghĩa sự ra đời của Luật Biển Việt Nam năm 2012 trong cuộc đấu tranh bảo vệ chủ quyền Biển Đông.",
+      "sampleParagraph": {
+        "layer1Keyword": "Luật Biển Việt Nam được Quốc hội thông qua năm 2012 (hiệu lực từ 1/1/2013) là văn bản pháp lý tối cao nội địa hóa UNCLOS 1982 và tạo điểm tựa vững chắc bảo vệ chủ quyền biển đảo.",
+        "layer2Evidence": "Bộ luật đã luật hóa minh bạch phạm vi các vùng biển, khẳng định chủ quyền đối với Hoàng Sa và Trường Sa; tạo cơ sở pháp lý cho Hải quân, Cảnh sát biển, Kiểm ngư thực thi nhiệm vụ và bảo vệ ngư dân bám biển; đồng thời mở hành lang pháp lý phát triển kinh tế biển bền vững.",
+        "layer3Significance": "Qua đó, Việt Nam khẳng định trách nhiệm quốc tế, kiên trì giải quyết mọi tranh chấp trên Biển Đông bằng biện pháp hòa bình dựa trên luật pháp quốc tế."
+      }
+    },
+    "cheatSheet": {
+      "corePoints": [
+        "Tầm quan trọng với VN: Giáp Biển Đông 3 phía, bờ biển {{~3.260 km}} → lá chắn phòng thủ từ xa + 4 ngành kinh tế trọng điểm (hàng hải, dầu khí bể {{Cửu Long – Nam Côn Sơn}}, thủy sản, du lịch).",
+        "Xác lập chủ quyền sớm & liên tục: Chúa Nguyễn lập {{Đội Hoàng Sa (TK XVII)}}, {{Đội Bắc Hải (đầu TK XVIII)}} → Tây Sơn cử {{Hội Đức hầu (1786)}} → Triều Nguyễn tái lập (1803), {{Minh Mạng}} đo vẽ bản đồ, dựng bia.",
+        "Thực thi cận – hiện đại: Pháp đại diện & chuyển giao qua {{Hiệp định Ê-ly-dê (8/3/1949)}} → 1954–1975 VNCH quản lý (Hoàng Sa thuộc Quảng Nam, Trường Sa thuộc {{tỉnh Phước Tuy}}) → {{4/1975}} giải phóng Trường Sa.",
+        "Chủ trương nhất quán: Đấu tranh bằng {{biện pháp hòa bình}} dựa trên {{UNCLOS 1982}}, {{Luật Biển Việt Nam 2012}}, {{Tuyên bố DOC}} và các hiệp định phân định biển với láng giềng."
+      ],
+      "examPatterns": [
+        "Trình bày quá trình Việt Nam xác lập, thực thi và bảo vệ chủ quyền liên tục đối với Hoàng Sa, Trường Sa từ thế kỷ XVII đến nay.",
+        "Nêu nội dung, ý nghĩa của Công ước UNCLOS 1982 và ý nghĩa của Luật Biển Việt Nam năm 2012.",
+        "Liên hệ trách nhiệm và đóng góp cụ thể của công dân, học sinh trong bảo vệ chủ quyền Biển Đông."
+      ]
+    },
+    "visualFlow": [
+      {
+        "step": "01",
+        "phase": "Bối cảnh",
+        "headline": "Quốc gia biển với 3.260 km bờ biển",
+        "detail": "Giáp Biển Đông 3 phía; trụ cột an ninh từ xa và 4 ngành kinh tế biển mũi nhọn."
+      },
+      {
+        "step": "02",
+        "phase": "Nước đi / Nội dung",
+        "headline": "Đội Hoàng Sa – Bắc Hải (TK XVII–XIX)",
+        "detail": "Chúa Nguyễn lập hải đội, Tây Sơn cử Hội Đức hầu (1786), Minh Mạng đo vẽ bản đồ, dựng bia."
+      },
+      {
+        "step": "03",
+        "phase": "Bước ngoặt",
+        "headline": "Thực thi liên tục 1884–1975 & Nay",
+        "detail": "Pháp quản lý (Ê-ly-dê 1949) → VNCH (Hoàng Sa–Quảng Nam, Trường Sa–Phước Tuy) → 4/1975 giải phóng Trường Sa."
+      },
+      {
+        "step": "04",
+        "phase": "Kết quả / Ý nghĩa",
+        "headline": "Đấu tranh hòa bình & Pháp lý quốc tế",
+        "detail": "Dựa trên UNCLOS 1982, Luật Biển Việt Nam 2012, DOC và phân định biển hòa bình với láng giềng."
       }
     ]
   },
@@ -616,7 +1439,7 @@
     "grade": "12",
     "topicId": "topic-12-world",
     "topicTitle": "Thế giới sau 1945 & Cộng đồng ASEAN",
-    "order": 7,
+    "order": 14,
     "title": "Liên hợp quốc và Trật tự thế giới trong & sau Chiến tranh lạnh",
     "wordCount": 562,
     "estimatedMinutes": 9,
@@ -710,6 +1533,9 @@
         "headline": "Trật tự đa cực cạnh tranh công nghệ",
         "detail": "Nhiều trung tâm quyền lực cùng hợp tác và cạnh tranh chiến lược gay gắt."
       }
+    ],
+    "examScopes": [
+      "12"
     ]
   },
   {
@@ -718,7 +1544,7 @@
     "grade": "12",
     "topicId": "topic-12-world",
     "topicTitle": "Thế giới sau 1945 & Cộng đồng ASEAN",
-    "order": 8,
+    "order": 15,
     "title": "Hiệp hội các quốc gia Đông Nam Á (ASEAN) và Cộng đồng ASEAN",
     "wordCount": 530,
     "estimatedMinutes": 8,
@@ -812,6 +1638,9 @@
         "headline": "ASEAN 11 giữ vai trò trung tâm khu vực",
         "detail": "Kết nạp Timor-Leste (26/10/2025), vận hành 3 trụ cột hướng tới Tầm nhìn 2045."
       }
+    ],
+    "examScopes": [
+      "12"
     ]
   },
   {
@@ -820,7 +1649,7 @@
     "grade": "12",
     "topicId": "topic-12-wars",
     "topicTitle": "Cách mạng tháng Tám & Các cuộc Kháng chiến (1945–nay)",
-    "order": 9,
+    "order": 16,
     "title": "Cách mạng tháng Tám năm 1945",
     "wordCount": 530,
     "estimatedMinutes": 8,
@@ -914,6 +1743,9 @@
         "headline": "Tổng khởi nghĩa thắng lợi trong 15 ngày",
         "detail": "Giành chính quyền toàn quốc ít đổ máu, đọc Tuyên ngôn Độc lập ngày 2/9/1945."
       }
+    ],
+    "examScopes": [
+      "12"
     ]
   },
   {
@@ -922,7 +1754,7 @@
     "grade": "12",
     "topicId": "topic-12-wars",
     "topicTitle": "Cách mạng tháng Tám & Các cuộc Kháng chiến (1945–nay)",
-    "order": 10,
+    "order": 17,
     "title": "Cuộc kháng chiến chống thực dân Pháp (1945–1954)",
     "wordCount": 637,
     "estimatedMinutes": 10,
@@ -1016,6 +1848,9 @@
         "headline": "Điện Biên Phủ (1954) và Giơ-ne-vơ",
         "detail": "Đập tan chủ nghĩa thực dân cũ, giải phóng hoàn toàn miền Bắc Việt Nam."
       }
+    ],
+    "examScopes": [
+      "12"
     ]
   },
   {
@@ -1024,7 +1859,7 @@
     "grade": "12",
     "topicId": "topic-12-wars",
     "topicTitle": "Cách mạng tháng Tám & Các cuộc Kháng chiến (1945–nay)",
-    "order": 11,
+    "order": 18,
     "title": "Cuộc kháng chiến chống Mỹ, cứu nước (1954–1975)",
     "wordCount": 643,
     "estimatedMinutes": 10,
@@ -1118,6 +1953,9 @@
         "headline": "Chiến dịch Hồ Chí Minh (30/4/1975) toàn thắng",
         "detail": "Giải phóng hoàn toàn miền Nam, thống nhất đất nước, sụp đổ thực dân mới."
       }
+    ],
+    "examScopes": [
+      "12"
     ]
   },
   {
@@ -1126,7 +1964,7 @@
     "grade": "12",
     "topicId": "topic-12-wars",
     "topicTitle": "Cách mạng tháng Tám & Các cuộc Kháng chiến (1945–nay)",
-    "order": 12,
+    "order": 19,
     "title": "Cuộc đấu tranh bảo vệ Tổ quốc từ sau tháng 4/1975 đến nay",
     "wordCount": 585,
     "estimatedMinutes": 9,
@@ -1220,6 +2058,9 @@
         "headline": "Giữ vững toàn vẹn lãnh thổ và hòa bình",
         "detail": "Tạo môi trường ổn định để đất nước bước vào công cuộc Đổi mới và hội nhập."
       }
+    ],
+    "examScopes": [
+      "12"
     ]
   },
   {
@@ -1228,7 +2069,7 @@
     "grade": "12",
     "topicId": "topic-12-modern",
     "topicTitle": "Đổi mới 1986, Đối ngoại & Hồ Chí Minh",
-    "order": 13,
+    "order": 20,
     "title": "Công cuộc Đổi mới ở Việt Nam từ năm 1986 đến nay",
     "wordCount": 577,
     "estimatedMinutes": 9,
@@ -1322,6 +2163,9 @@
         "headline": "Bứt phá kỷ nguyên số 2024–2026",
         "detail": "Ban hành Nghị quyết 57-NQ/TW và Đại hội XIV (1/2026) hướng tới kinh tế số 30% GDP."
       }
+    ],
+    "examScopes": [
+      "12"
     ]
   },
   {
@@ -1330,7 +2174,7 @@
     "grade": "12",
     "topicId": "topic-12-modern",
     "topicTitle": "Đổi mới 1986, Đối ngoại & Hồ Chí Minh",
-    "order": 14,
+    "order": 21,
     "title": "Lịch sử đối ngoại Việt Nam thời cận - hiện đại và Tiến trình hội nhập quốc tế",
     "wordCount": 547,
     "estimatedMinutes": 8,
@@ -1424,6 +2268,9 @@
         "headline": "Vị thế quốc tế cao nhất lịch sử (2026)",
         "detail": "Quan hệ với 195 quốc gia, 16 Đối tác CLTD, chủ động đóng góp hòa bình toàn cầu."
       }
+    ],
+    "examScopes": [
+      "12"
     ]
   },
   {
@@ -1432,7 +2279,7 @@
     "grade": "12",
     "topicId": "topic-12-modern",
     "topicTitle": "Đổi mới 1986, Đối ngoại & Hồ Chí Minh",
-    "order": 15,
+    "order": 22,
     "title": "Hồ Chí Minh trong lịch sử Việt Nam",
     "wordCount": 549,
     "estimatedMinutes": 8,
@@ -1526,6 +2373,9 @@
         "headline": "Di sản tư tưởng và tầm vóc UNESCO",
         "detail": "Lãnh đạo hai cuộc kháng chiến vĩ đại, được thế giới tôn vinh là Nhà văn hóa kiệt xuất."
       }
+    ],
+    "examScopes": [
+      "12"
     ]
   },
   {
@@ -1534,7 +2384,7 @@
     "grade": "10",
     "topicId": "topic-10-vn",
     "topicTitle": "Văn minh Đại Việt & Cộng đồng các Dân tộc",
-    "order": 16,
+    "order": 23,
     "title": "Văn minh Đại Việt (Và nền tảng Văn minh Cổ trên đất nước Việt Nam)",
     "wordCount": 525,
     "estimatedMinutes": 8,
@@ -1627,6 +2477,9 @@
         "headline": "Kho tàng di sản UNESCO trường tồn",
         "detail": "Kết hợp Sử học và Du lịch để bảo tồn, phát huy giá trị văn hóa dân tộc."
       }
+    ],
+    "examScopes": [
+      "10"
     ]
   },
   {
@@ -1635,7 +2488,7 @@
     "grade": "10",
     "topicId": "topic-10-vn",
     "topicTitle": "Văn minh Đại Việt & Cộng đồng các Dân tộc",
-    "order": 17,
+    "order": 24,
     "title": "Cộng đồng các dân tộc Việt Nam và Truyền thống đại đoàn kết",
     "wordCount": 527,
     "estimatedMinutes": 8,
@@ -1728,6 +2581,9 @@
         "headline": "Khối thống nhất vững bền 54 dân tộc",
         "detail": "Thực hiện nhất quán chính sách bình đẳng, tôn trọng và cùng phát triển."
       }
+    ],
+    "examScopes": [
+      "10"
     ]
   },
   {
@@ -1736,7 +2592,7 @@
     "grade": "10",
     "topicId": "topic-10-adv",
     "topicTitle": "Cách mạng Công nghiệp & Chuyên đề Nâng cao",
-    "order": 18,
+    "order": 25,
     "title": "Các cuộc Cách mạng công nghiệp trong lịch sử",
     "wordCount": 514,
     "estimatedMinutes": 8,
@@ -1829,6 +2685,9 @@
         "headline": "Kỷ nguyên số và trách nhiệm thích ứng",
         "detail": "Tăng năng suất vượt bậc nhưng đòi hỏi quản trị an ninh mạng và đào tạo lại nhân lực."
       }
+    ],
+    "examScopes": [
+      "10"
     ]
   },
   {
@@ -1837,7 +2696,7 @@
     "grade": "10",
     "topicId": "topic-10-adv",
     "topicTitle": "Cách mạng Công nghiệp & Chuyên đề Nâng cao",
-    "order": 19,
+    "order": 26,
     "title": "Nhà nước, Pháp luật và Danh nhân trong lịch sử Việt Nam",
     "wordCount": 515,
     "estimatedMinutes": 8,
@@ -1931,6 +2790,9 @@
         "headline": "Hoàn thiện Nhà nước pháp quyền XHCN",
         "detail": "Thượng tôn pháp luật, đề cao quyền con người và phát huy nguồn lực nhân tài."
       }
+    ],
+    "examScopes": [
+      "10"
     ]
   }
 ]

@@ -36,13 +36,12 @@ import GlossaryHighlighter from '../components/GlossaryHighlighter';
 import ClozeText from '../components/ClozeText';
 import { extractClozeIdsFromList } from '../utils/cloze';
 import VisualFlowchart from '../components/VisualFlowchart';
-
-const SCOPE_TABS = [
-  { id: '11', label: 'Lớp 11 (Trọng tâm 1)' },
-  { id: '12', label: 'Lớp 12' },
-  { id: '10', label: 'Lớp 10 & Nâng cao' },
-  { id: 'ALL', label: 'Tất cả 19 bài' },
-];
+import {
+  EXAM_SCOPE_TABS,
+  getItemScopeBadges,
+  getScopeMeta,
+  matchesExamScope,
+} from '../utils/scopeFilter';
 
 const VIEW_MODES = [
   { id: 'study', label: '📖 Học hiểu', desc: 'Đầy đủ sơ đồ & phân tích phân tầng' },
@@ -83,7 +82,7 @@ function gradePillClass(grade) {
 }
 
 function gradeActiveChipClass(id) {
-  if (id === '11') return 'grade-11-active';
+  if (id === '11' || id === 'TRUONG_0601' || id === 'CUM_2702') return 'grade-11-active';
   if (id === '12') return 'grade-12-active';
   if (id === '10') return 'grade-10-active';
   return 'bg-[var(--accent)] font-bold text-[var(--accent-on)]';
@@ -150,7 +149,7 @@ export default function MicroLessonsModule({
 
   const scopeLessons = useMemo(() => {
     return [...microLessons]
-      .filter((l) => (examScope === 'ALL' ? true : l.grade === examScope))
+      .filter((l) => matchesExamScope(l, examScope))
       .sort((a, b) => a.order - b.order);
   }, [examScope]);
 
@@ -409,6 +408,16 @@ export default function MicroLessonsModule({
                 <span className={`${gradePillClass(activeLesson.grade)} font-mono-archival rounded px-2.5 py-0.5 text-xs font-bold`}>
                   Bài {activeLesson.code} • Lớp {activeLesson.grade}
                 </span>
+                {getItemScopeBadges(activeLesson).map((b) => (
+                  <span
+                    key={b.id}
+                    className={`${
+                      b.id === 'TRUONG_0601' ? 'brass-pill' : 'accent-pill'
+                    } font-mono-archival rounded px-2 py-0.5 text-[11px] font-bold`}
+                  >
+                    {b.label}
+                  </span>
+                ))}
                 <span className="text-xs font-medium text-[var(--text-muted)]">
                   {activeLesson.topicTitle}
                 </span>
@@ -589,10 +598,10 @@ export default function MicroLessonsModule({
 
                   <div className="grid gap-3.5 md:grid-cols-2">
                     {[
-                      { key: 'context', num: '01', title: 'Bối cảnh lịch sử' },
-                      { key: 'policy', num: '02', title: 'Chủ trương / Quyết sách' },
-                      { key: 'turningPoint', num: '03', title: 'Diễn biến / Bước ngoặt cốt lõi' },
-                      { key: 'outcome', num: '04', title: 'Kết quả bước đầu' },
+                      { key: 'context', num: '01', title: 'Bối cảnh' },
+                      { key: 'policy', num: '02', title: 'Nước đi / Nội dung' },
+                      { key: 'turningPoint', num: '03', title: 'Bước ngoặt' },
+                      { key: 'outcome', num: '04', title: 'Kết quả / Ý nghĩa' },
                     ].map((box) => (
                       <div
                         key={box.key}
@@ -1148,8 +1157,7 @@ export default function MicroLessonsModule({
   // EXAM-EVE CHEAT-SHEET & PDF PRINT VIEW
   // ============================================================
   if (printSheetMode) {
-    const scopeLabel =
-      SCOPE_TABS.find((t) => t.id === examScope)?.label || 'Tất cả 19 bài';
+    const scopeLabel = getScopeMeta(examScope).label;
     return (
       <div className="space-y-6">
         {/* Print Action Bar (hidden when printing) */}
@@ -1297,8 +1305,11 @@ export default function MicroLessonsModule({
               )}
             </div>
             <h2 className="font-serif-editorial text-2xl font-bold tracking-tight text-[var(--text-primary)] sm:text-3xl">
-              Thư viện 19 Bài học nhỏ &amp; Hệ thống Ôn SRS
+              Thư viện {microLessons.length} Bài học cốt lõi &amp; Hệ thống Ôn SRS
             </h2>
+            <p className="text-xs font-semibold text-[var(--accent-text)]">
+              Đang lọc: <strong>{getScopeMeta(examScope).label}</strong> — {getScopeMeta(examScope).subtitle}
+            </p>
             {readiness && (
               <p className="font-mono-archival text-xs text-[var(--text-secondary)] tabular-nums">
                 Sẵn sàng tổng thể:{' '}
@@ -1313,20 +1324,21 @@ export default function MicroLessonsModule({
             )}
           </div>
 
-          {/* Color-Coded Grade Scope Switcher */}
+          {/* Color-Coded Grade & Exam Scope Switcher */}
           <div
             className="flex flex-wrap items-center gap-1.5 rounded-lg border border-[var(--border)] bg-[var(--bg-surface)]/85 p-1"
             role="group"
-            aria-label="Chọn phạm vi khối lớp"
+            aria-label="Chọn phạm vi thi và khối lớp"
           >
-            {SCOPE_TABS.map((tab) => {
+            {EXAM_SCOPE_TABS.map((tab) => {
               const active = examScope === tab.id;
               return (
                 <button
                   key={tab.id}
                   type="button"
                   onClick={() => setExamScope?.(tab.id)}
-                  className={`cursor-pointer rounded-md px-3 py-1.5 text-xs font-semibold whitespace-nowrap transition ${
+                  title={tab.subtitle}
+                  className={`cursor-pointer rounded-md px-2.5 py-1.5 text-xs font-semibold whitespace-nowrap transition ${
                     active
                       ? gradeActiveChipClass(tab.id)
                       : 'text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--text-primary)]'
@@ -1557,10 +1569,20 @@ export default function MicroLessonsModule({
                     >
                       <div className="space-y-2.5">
                         <div className="flex flex-wrap items-center justify-between gap-2">
-                          <div className="flex items-center gap-1.5">
+                          <div className="flex flex-wrap items-center gap-1.5">
                             <span className={`${gradePillClass(lesson.grade)} font-mono-archival rounded px-2.5 py-0.5 text-xs font-bold`}>
                               Bài {lesson.code}
                             </span>
+                            {getItemScopeBadges(lesson).map((b) => (
+                              <span
+                                key={b.id}
+                                className={`${
+                                  b.id === 'TRUONG_0601' ? 'brass-pill' : 'accent-pill'
+                                } font-mono-archival rounded px-1.5 py-0.5 text-[10px] font-bold`}
+                              >
+                                {b.id === 'TRUONG_0601' ? 'Trường 06/01' : 'Cụm 27/02'}
+                              </span>
+                            ))}
                             {srsDue && (
                               <span className="crit-pill font-mono-archival rounded px-1.5 py-0.5 text-[10px] font-bold">
                                 Đến hạn SRS
